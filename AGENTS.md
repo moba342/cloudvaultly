@@ -2,7 +2,7 @@
 
 ## Project Structure & Module Organization
 
-A Next.js App Router marketplace using TypeScript, Tailwind CSS, Framer Motion, and Lucide. Routes live in `app/`; shared client interfaces live in `components/`. Keep catalog records in `lib/catalog.ts` and request state validation in `lib/request.mjs`. Executable animations and declarations live in `lib/animations/`; their styles live in `styles/animations/`. Fonts, provider marks, and compatibility assets belong in `public/`. Design decisions and verification reports live in `docs/`; tests live in `tests/`.
+Next.js App Router marketplace with TypeScript, Tailwind CSS, Framer Motion, and Phosphor Icons. Routes: `app/`; UI: `components/`; catalog/state: `lib/`; animations: `lib/animations/`; animation CSS: `styles/animations/`; static assets: `public/`; tests: `tests/`; design and verification notes: `docs/`.
 
 ## Build, Test, and Development Commands
 
@@ -22,9 +22,13 @@ Set `NEXT_PUBLIC_SITE_URL` to the production origin when building canonical URLs
 
 Use two-space indentation, strict TypeScript, and descriptive names. Export components in PascalCase; use kebab-case URL slugs such as `aws-cloud-compute`. Prefer Server Components for routes and metadata; limit Client Components to interactive interfaces. Keep one catalog source and central design tokens in `app/globals.css`. Run `npm run format` to apply Prettier. No standalone lint configuration is installed.
 
+## Iconography
+
+Use `@phosphor-icons/react` for new and updated UI icons; migrate existing Lucide icons when editing their components. Prefer named imports, `weight="regular"`, and existing icon sizes. Server Components must import from `@phosphor-icons/react/ssr`. Avoid namespace imports. Preserve layouts, animations, accessible control labels, and official provider logos.
+
 ## Testing Guidelines
 
-Run `tests/*.test.mjs` with Node and `tests/browser/*.spec.ts` with Playwright. Test state transitions and untrusted persisted data, including invalid variations, quantity limits, and duplicate configurations. No coverage threshold is configured. Verify changed purchase flows manually and check responsive layouts, focus states, and reduced motion before shipping.
+Run `tests/*.test.mjs` with Node and `tests/browser/*.spec.ts` with Playwright. Cover state transitions, invalid persisted data, variation identity, and quantity limits. Verify changed purchase flows, responsive layouts, focus, and reduced motion. No coverage threshold is configured.
 
 ## Commit & Pull Request Guidelines
 

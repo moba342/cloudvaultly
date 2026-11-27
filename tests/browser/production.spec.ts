@@ -140,7 +140,7 @@ test("pinned chapters scroll and remount after client navigation", async ({
     await expect(page).toHaveURL(/\/catalog\/$/);
     await page
       .getByRole("banner")
-      .getByRole("link", { name: "Saphry home" })
+      .getByRole("link", { name: "Saphry home", exact: true })
       .click();
     await expect(page).toHaveURL(`${baseURL}/`);
   }

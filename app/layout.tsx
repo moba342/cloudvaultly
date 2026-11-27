@@ -45,6 +45,15 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       data-buttons="solid"
       data-motion="on"
     >
+      <head>
+        <link
+          rel="preload"
+          href="/fonts/outfit-0.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body>
         <StoreProvider>
           <Header />

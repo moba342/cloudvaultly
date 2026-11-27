@@ -20,6 +20,7 @@ import {
 import { providers, faqs } from "@/lib/catalog";
 import { ProviderIcon } from "./shell";
 import { Catalog } from "./catalog";
+import { BackgroundPaths } from "./ui/background-paths";
 export function Infrastructure() {
   return (
     <div
@@ -120,6 +121,7 @@ export function Home() {
   return (
     <>
       <section className="hero" data-enter aria-labelledby="hero-title">
+        <BackgroundPaths />
         <div className="wrap">
           <div className="hero-grid">
             <motion.div

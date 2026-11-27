@@ -13,6 +13,7 @@
     "check:format": "prettier --check app components lib tests next.config.ts playwright.config.ts styles"
   },
   "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
     "framer-motion": "latest",
     "lucide-react": "latest",
     "next": "latest",

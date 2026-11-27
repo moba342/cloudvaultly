@@ -5,6 +5,7 @@ import {
   useState,
   useEffect,
   useCallback,
+  useMemo,
   type ReactNode,
 } from "react";
 import { products } from "@/lib/catalog";
@@ -19,7 +20,6 @@ type Store = {
   lines: RequestLine[];
   compare: string[];
   ready: boolean;
-  notice: string;
   add: (slug: string, variation: string) => void;
   remove: (slug: string, variation: string) => void;
   quantity: (slug: string, variation: string, n: number) => void;
@@ -69,42 +69,54 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     setLines((l) => addLine(l, { slug, variation }));
     setNotice("Configuration added to your request");
   }, []);
-  const remove = (slug: string, variation: string) =>
-    setLines((l) =>
-      l.filter(
-        (i) => lineKey(i.slug, i.variation) !== lineKey(slug, variation),
+  const remove = useCallback(
+    (slug: string, variation: string) =>
+      setLines((l) =>
+        l.filter(
+          (i) => lineKey(i.slug, i.variation) !== lineKey(slug, variation),
+        ),
       ),
-    );
-  const quantity = (slug: string, variation: string, n: number) =>
-    setLines((l) =>
-      l.map((i) =>
-        lineKey(i.slug, i.variation) === lineKey(slug, variation)
-          ? { ...i, quantity: Math.max(1, Math.min(99, n)) }
-          : i,
+    [],
+  );
+  const quantity = useCallback(
+    (slug: string, variation: string, n: number) =>
+      setLines((l) =>
+        l.map((i) =>
+          lineKey(i.slug, i.variation) === lineKey(slug, variation)
+            ? { ...i, quantity: Math.max(1, Math.min(99, n)) }
+            : i,
+        ),
       ),
-    );
-  const toggleCompare = (slug: string) => {
-    if (compare.includes(slug)) setCompare((c) => c.filter((s) => s !== slug));
-    else if (compare.length < 3) {
-      setCompare((c) => [...c, slug]);
-      setNotice("Service added to comparison");
-    } else
-      setNotice("Compare up to three services. Remove one to add another.");
-  };
+    [],
+  );
+  const toggleCompare = useCallback(
+    (slug: string) => {
+      if (compare.includes(slug))
+        setCompare((c) => c.filter((s) => s !== slug));
+      else if (compare.length < 3) {
+        setCompare((c) => [...c, slug]);
+        setNotice("Service added to comparison");
+      } else
+        setNotice("Compare up to three services. Remove one to add another.");
+    },
+    [compare],
+  );
+  const clear = useCallback(() => setLines([]), []);
+  const value = useMemo(
+    () => ({
+      lines,
+      compare,
+      ready,
+      add,
+      remove,
+      quantity,
+      toggleCompare,
+      clear,
+    }),
+    [lines, compare, ready, add, remove, quantity, toggleCompare, clear],
+  );
   return (
-    <Context.Provider
-      value={{
-        lines,
-        compare,
-        ready,
-        notice,
-        add,
-        remove,
-        quantity,
-        toggleCompare,
-        clear: () => setLines([]),
-      }}
-    >
+    <Context.Provider value={value}>
       {children}
       <div className={`toast ${notice ? "visible" : ""}`} role="status">
         {notice}
