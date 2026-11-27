@@ -17,6 +17,10 @@ import {
 } from "lucide-react";
 import { products, providers } from "@/lib/catalog";
 import { useStore } from "./store";
+import {
+  matchesProductSearch,
+  productCategoryLabel,
+} from "@/lib/product-categories";
 export function Logo() {
   return (
     <Link prefetch={false} href="/" className="logo" aria-label="Saphry home">
@@ -105,7 +109,7 @@ export function Header() {
             <button
               className="search-trigger"
               onClick={() => setSearch(true)}
-              aria-label="Search services"
+              aria-label="Search products"
             >
               <Search size={16} />
               <span>Search</span>
@@ -166,7 +170,7 @@ export function Header() {
               id="global-search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search cloud services, providers, and APIs…"
+              placeholder="Search cloud products, providers, and configurations…"
             />
             <button
               className="icon-button"
@@ -181,11 +185,7 @@ export function Header() {
           </p>
           <div className="search-results">
             {products
-              .filter((p) =>
-                `${p.name} ${p.category} ${p.description} ${p.provider}`
-                  .toLowerCase()
-                  .includes(query.toLowerCase()),
-              )
+              .filter((p) => matchesProductSearch(p, query))
               .map((p) => (
                 <Link
                   prefetch={false}
@@ -196,17 +196,13 @@ export function Header() {
                   <ProviderIcon id={p.provider} />
                   <span>
                     {p.name}
-                    <small>{p.category}</small>
+                    <small>{productCategoryLabel(p)}</small>
                   </span>
                 </Link>
               ))}
-            {!products.some((p) =>
-              `${p.name} ${p.category} ${p.description} ${p.provider}`
-                .toLowerCase()
-                .includes(query.toLowerCase()),
-            ) && (
+            {!products.some((p) => matchesProductSearch(p, query)) && (
               <p className="empty">
-                No matching services. Try “hosting” or “AI”.
+                No matching products. Try “AWS” or “Azure”.
               </p>
             )}
           </div>
@@ -268,13 +264,13 @@ export function Footer() {
           <div>
             <h3>Marketplace</h3>
             <Link prefetch={false} href="/catalog/">
-              All services
+              All Products
             </Link>
-            <Link prefetch={false} href="/catalog/?category=GPU+infrastructure">
-              GPU infrastructure
+            <Link prefetch={false} href="/catalog/?category=aws">
+              AWS
             </Link>
-            <Link prefetch={false} href="/catalog/?category=AI+%26+APIs">
-              AI & APIs
+            <Link prefetch={false} href="/catalog/?category=azure">
+              Microsoft Azure
             </Link>
             <Link prefetch={false} href="/compare/">
               Compare services

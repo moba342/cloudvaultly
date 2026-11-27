@@ -1,0 +1,82 @@
+[
+  {
+    "id": "aws",
+    "label": "AWS",
+    "icon": "aws"
+  },
+  {
+    "id": "azure",
+    "label": "Microsoft Azure",
+    "icon": "azure"
+  },
+  {
+    "id": "google-cloud",
+    "label": "Google Cloud",
+    "icon": "google-cloud"
+  },
+  {
+    "id": "digital-ocean",
+    "label": "DigitalOcean",
+    "icon": "digital-ocean"
+  },
+  {
+    "id": "hetzner",
+    "label": "Hetzner",
+    "icon": "hetzner"
+  },
+  {
+    "id": "kamatera",
+    "label": "Kamatera",
+    "icon": "kamatera"
+  },
+  {
+    "id": "linode",
+    "label": "Linode",
+    "icon": "linode"
+  },
+  {
+    "id": "oracle-cloud",
+    "label": "Oracle Cloud",
+    "icon": "oracle-cloud"
+  },
+  {
+    "id": "ovhcloud",
+    "label": "OVHcloud",
+    "icon": "ovhcloud"
+  },
+  {
+    "id": "amazon-ses",
+    "label": "Amazon SES",
+    "icon": "aws"
+  },
+  {
+    "id": "upcloud",
+    "label": "UpCloud",
+    "icon": "upcloud"
+  },
+  {
+    "id": "ibm",
+    "label": "IBM Cloud",
+    "icon": "ibm"
+  },
+  {
+    "id": "heroku",
+    "label": "Heroku",
+    "icon": "heroku"
+  },
+  {
+    "id": "vultr",
+    "label": "Vultr",
+    "icon": "vultr"
+  },
+  {
+    "id": "alibaba",
+    "label": "Alibaba Cloud",
+    "icon": null
+  },
+  {
+    "id": "atlantic",
+    "label": "Atlantic Cloud",
+    "icon": null
+  }
+]

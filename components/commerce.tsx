@@ -26,6 +26,7 @@ import { useStore } from "./store";
 import { ProviderIcon } from "./shell";
 import { ProductCard, serviceIcons } from "./catalog";
 import { CheckoutDisclosures } from "./checkout-disclosures";
+import { productCategoryLabel } from "@/lib/product-categories";
 import {
   formatUSD,
   linePrice,
@@ -91,7 +92,9 @@ export function ProductDetail({ product: p }: { product: Product }) {
                   <div className="detail-art-core">
                     <Icon size={100} strokeWidth={0.7} />
                   </div>
-                  <span className="detail-art-label">{p.category}</span>
+                  <span className="detail-art-label">
+                    {productCategoryLabel(p)}
+                  </span>
                   <ProviderIcon id={p.provider} />
                 </>
               )}
@@ -116,7 +119,7 @@ export function ProductDetail({ product: p }: { product: Product }) {
               <ProviderIcon id={p.provider} />
               {providerFor(p.provider).name}
             </Link>
-            <span className="eyebrow blue">{p.category}</span>
+            <span className="eyebrow blue">{productCategoryLabel(p)}</span>
             <h1>{p.name}</h1>
             <p className="detail-description">{p.description}</p>
             <div className="detail-price">
@@ -295,7 +298,7 @@ export function Comparison() {
                         {row === "Provider"
                           ? providerFor(p.provider).name
                           : row === "Category"
-                            ? p.category
+                            ? productCategoryLabel(p)
                             : row === "Pricing"
                               ? startingPrice(p)
                               : row === "Availability"

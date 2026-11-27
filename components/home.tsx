@@ -292,7 +292,7 @@ export function Home() {
             </div>
             <Link
               prefetch={false}
-              href="/catalog/?category=Setup+%26+consulting"
+              href="/products/authorized-cloud-setup/"
               className="btn secondary"
             >
               See consulting services{" "}

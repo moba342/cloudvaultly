@@ -4,7 +4,7 @@ export const metadata = {
   title: "Cloud services marketplace",
   alternates: { canonical: "/catalog/" },
   description:
-    "Browse cloud compute, AI API services, GPU infrastructure, hosting, and setup consulting. Filter by category and cloud provider.",
+    "Browse all published cloud products by AWS, Microsoft Azure, Google Cloud, Amazon SES, and other product categories.",
 };
 export default function Page() {
   return (

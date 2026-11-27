@@ -1,6 +1,15 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { motion, useReducedMotion } from "framer-motion";
+import {
+  productCategories,
+  productCategoryId,
+  productCategoryLabel,
+  resolveProductCategory,
+  matchesProductSearch,
+} from "@/lib/product-categories";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -15,13 +24,7 @@ import {
   Check,
   X,
 } from "lucide-react";
-import {
-  products,
-  categories,
-  providers,
-  providerFor,
-  type Product,
-} from "@/lib/catalog";
+import { products, providers, providerFor, type Product } from "@/lib/catalog";
 import { ProviderIcon } from "./shell";
 import { useStore } from "./store";
 import { startingPrice } from "@/lib/pricing";
@@ -69,7 +72,7 @@ export function ProductCard({ product: p }: { product: Product }) {
         )}
       </div>
       <div className="product-info">
-        <span className="eyebrow">{p.category}</span>
+        <span className="eyebrow">{productCategoryLabel(p)}</span>
         <h3>
           <Link prefetch={false} href={`/products/${p.slug}/`}>
             {p.name}
@@ -111,6 +114,21 @@ export function ProductCard({ product: p }: { product: Product }) {
     </article>
   );
 }
+function CategoryLocation({ onChange }: { onChange: (value: string) => void }) {
+  const params = useSearchParams();
+  useEffect(() => {
+    const sync = () =>
+      onChange(
+        resolveProductCategory(
+          new URLSearchParams(location.search).get("category"),
+        )?.id || "all",
+      );
+    sync();
+    window.addEventListener("popstate", sync);
+    return () => window.removeEventListener("popstate", sync);
+  }, [params, onChange]);
+  return null;
+}
 export function Catalog({
   compact = false,
   provider,
@@ -118,50 +136,66 @@ export function Catalog({
   compact?: boolean;
   provider?: string;
 }) {
-  const [category, setCategory] = useState("All services");
+  const [category, setCategory] = useState("all");
   const [query, setQuery] = useState("");
   const [sort, setSort] = useState("featured");
   const [selectedProvider, setSelectedProvider] = useState(provider || "all");
   const { compare } = useStore();
-  useEffect(() => {
-    const c = new URLSearchParams(location.search).get("category");
-    if (c && categories.includes(c as (typeof categories)[number]))
-      setCategory(c);
-  }, []);
+  const reduceMotion = useReducedMotion();
+  const categoryName =
+    productCategories.find((c) => c.id === category)?.label || "All Products";
+  function selectCategory(id: string) {
+    setCategory(id);
+    const url = new URL(location.href);
+    if (id === "all") url.searchParams.delete("category");
+    else url.searchParams.set("category", id);
+    const target = url.pathname + url.search + url.hash;
+    if (target !== location.pathname + location.search + location.hash)
+      history.pushState(null, "", target);
+  }
   const filtered = products
     .filter(
       (p) =>
-        (category === "All services" || p.category === category) &&
+        (category === "all" || productCategoryId(p) === category) &&
         (selectedProvider === "all" || p.provider === selectedProvider) &&
-        `${p.name} ${p.description} ${p.tags.join(" ")} ${providerFor(p.provider).name}`
-          .toLowerCase()
-          .includes(query.toLowerCase()),
+        matchesProductSearch(p, query),
     )
     .sort((a, b) => (sort === "name" ? a.name.localeCompare(b.name) : 0));
   return (
     <>
-      <div className="catalog-tabs" aria-label="Service categories">
-        {["All services", ...categories].map((c, i) => (
+      <Suspense fallback={null}>
+        <CategoryLocation onChange={setCategory} />
+      </Suspense>
+      <div
+        className="catalog-tabs"
+        role="group"
+        aria-label="Product categories"
+      >
+        {[
+          { id: "all", label: "All Products", icon: null },
+          ...productCategories,
+        ].map((c) => (
           <button
-            key={c}
-            className={category === c ? "active" : ""}
-            onClick={() => setCategory(c)}
-            aria-pressed={category === c}
+            key={c.id}
+            className={category === c.id ? "active" : ""}
+            onClick={(event) => {
+              selectCategory(c.id);
+              event.currentTarget.scrollIntoView({
+                block: "nearest",
+                inline: "nearest",
+                behavior: reduceMotion ? "instant" : "smooth",
+              });
+            }}
+            aria-pressed={category === c.id}
           >
-            {i === 0 ? (
+            {c.icon ? (
+              <ProviderIcon id={c.icon} />
+            ) : c.id === "all" ? (
               <SlidersHorizontal size={14} />
-            ) : i === 1 ? (
-              <Cloud size={14} />
-            ) : i === 2 ? (
-              <Sparkles size={14} />
-            ) : i === 3 ? (
-              <Cpu size={14} />
-            ) : i === 4 ? (
-              <Server size={14} />
             ) : (
-              <ShieldCheck size={14} />
-            )}{" "}
-            {c}
+              <Cloud size={14} />
+            )}
+            {c.label}
           </button>
         ))}
       </div>
@@ -170,13 +204,13 @@ export function Catalog({
           <div className="inline-search">
             <Search size={17} />
             <label className="sr-only" htmlFor="catalog-search">
-              Search services
+              Search products
             </label>
             <input
               id="catalog-search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search services or providers"
+              placeholder="Search products or providers"
             />
           </div>
           {!provider && (
@@ -206,26 +240,35 @@ export function Catalog({
       )}
       <div className="catalog-status">
         <span>
-          {filtered.length} services{" "}
-          {category !== "All services" && `in ${category}`}
+          {filtered.length} {filtered.length === 1 ? "product" : "products"}{" "}
+          {category !== "all" && `in ${categoryName}`}
         </span>
         <span>Scope first. Pricing before payment.</span>
       </div>
-      <div className="product-grid">
-        {(compact ? filtered.slice(0, 3) : filtered).map((p) => (
+      <motion.div
+        className="product-grid"
+        key={category}
+        initial={false}
+        animate={reduceMotion ? {} : { opacity: [0.8, 1] }}
+        transition={{ duration: 0.18 }}
+      >
+        {filtered.map((p) => (
           <ProductCard key={p.slug} product={p} />
         ))}
-      </div>
+      </motion.div>
       {filtered.length === 0 && (
         <div className="empty-state">
           <Search size={32} />
-          <h3>No services found</h3>
-          <p>Try a different category, provider, or search term.</p>
+          <h3>No products found</h3>
+          <p>
+            No published products match these filters. Try another category or
+            clear your search.
+          </p>
           <button
             className="btn secondary"
             onClick={() => {
               setQuery("");
-              setCategory("All services");
+              selectCategory("all");
               setSelectedProvider(provider || "all");
             }}
           >
@@ -235,10 +278,18 @@ export function Catalog({
       )}
       {compact && (
         <div className="catalog-more">
-          <Link prefetch={false} className="text-link" href="/catalog/">
+          <Link
+            prefetch={false}
+            className="text-link"
+            href={
+              category === "all"
+                ? "/catalog/"
+                : `/catalog/?category=${category}`
+            }
+          >
             View the complete marketplace{" "}
           </Link>
-          <span>Cloud computing · AI · Hosting · Consulting</span>
+          <span>Browse cloud products by platform</span>
         </div>
       )}
       {compare.length > 0 && !compact && (

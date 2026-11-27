@@ -4900,3 +4900,27 @@ summary {
     height: calc(100svh - 69px);
   }
 }
+
+/* Product-family category navigation keeps the existing button treatment. */
+.catalog-tabs {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  max-width: 100%;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+}
+.catalog-tabs > button {
+  flex-shrink: 0;
+}
+.catalog-tabs .provider-icon {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  min-height: 16px;
+  font-size: 7px;
+  border-radius: 4px;
+}
+.catalog-tabs .provider-icon img {
+  max-width: 16px;
+  max-height: 16px;
+}

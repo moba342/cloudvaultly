@@ -3,6 +3,12 @@ import { readFileSync } from "node:fs";
 import { captureVisualContract, viewports } from "./visual-contract";
 import { accountProducts } from "../../lib/account-catalog";
 import { formatUSD, requestPricing } from "../../lib/pricing";
+import { products } from "../../lib/catalog";
+import {
+  productCategories,
+  productCategoryId,
+  matchesProductSearch,
+} from "../../lib/product-categories";
 
 const test = base.extend<{ runtimeAudit: void }>({
   runtimeAudit: [
@@ -57,9 +63,50 @@ for (const viewport of viewports) {
     const baseline = JSON.parse(
       readFileSync("tests/fixtures/visual-baseline.json", "utf8"),
     );
-    expect(layoutOnly(await captureVisualContract(page))).toEqual(
-      layoutOnly(baseline[viewport.width]),
-    );
+    const actual = layoutOnly(await captureVisualContract(page));
+    const expected = layoutOnly(baseline[viewport.width]);
+    // This task intentionally replaces the marketplace's six filters and three-card
+    // preview with a scrolling product-category strip and the complete catalog.
+    // Keep the hero and all unrelated section dimensions/relative positions strict.
+    const marketplace = actual[".marketplace-section"];
+    const oldMarketplace = expected[".marketplace-section"];
+    const shift = marketplace.height - oldMarketplace.height;
+    expect(marketplace.height).toBeGreaterThanOrEqual(oldMarketplace.height);
+    for (const [selector, bounds] of Object.entries(expected)) {
+      if (selector === ".marketplace-section") {
+        expect({ ...marketplace, height: bounds.height }).toEqual(bounds);
+      } else if (selector === ".product-card") {
+        expect({ ...actual[selector], y: bounds.y }).toEqual(bounds);
+        const grid = await page
+          .locator(".marketplace-section .product-grid")
+          .boundingBox();
+        const card = await page
+          .locator(".marketplace-section .product-card")
+          .first()
+          .boundingBox();
+        expect(card!.y).toBeCloseTo(grid!.y, 0);
+      } else {
+        const adjusted =
+          bounds.y >= oldMarketplace.y + oldMarketplace.height
+            ? { ...bounds, y: Math.round((bounds.y + shift) * 4) / 4 }
+            : bounds;
+        if (adjusted === bounds)
+          expect(actual[selector], selector).toEqual(bounds);
+        else {
+          expect({ ...actual[selector], y: adjusted.y }, selector).toEqual(
+            adjusted,
+          );
+          // Each captured bound is rounded independently to a quarter pixel.
+          expect(
+            Math.abs(actual[selector].y - adjusted.y),
+            selector,
+          ).toBeLessThanOrEqual(0.25);
+        }
+      }
+    }
+    await expect(
+      page.locator(".marketplace-section .product-card"),
+    ).toHaveCount(products.length);
     await expect(page.locator("body")).toHaveCSS(
       "background-color",
       "rgb(0, 0, 0)",
@@ -170,7 +217,7 @@ test("mobile search, configurations, comparison, cart, and quote download work",
     .locator('nav[aria-label="Main navigation"] a[href="/catalog/"]')
     .click();
   await expect(page.getByRole("button", { name: "Open menu" })).toBeVisible();
-  await page.getByRole("button", { name: "Search services" }).click();
+  await page.getByRole("button", { name: "Search products" }).click();
   const dialog = page.getByRole("dialog", { name: "Search the marketplace" });
   await expect(dialog).toBeVisible();
   await page
@@ -467,13 +514,15 @@ for (const width of [1440, 1024, 390]) {
       await expect(
         page.getByRole("button", { name: "Open menu", exact: true }),
       ).toBeVisible();
-    await expect(page.locator(".directory-grid > a")).toHaveCount(5);
+    await expect(page.locator(".directory-grid > a")).toHaveCount(
+      productCategories.length,
+    );
     await page
       .locator(".directory-grid")
-      .getByRole("link", { name: /AI & APIs/ })
+      .getByRole("link", { name: /Microsoft Azure/ })
       .click();
     await expect(page.locator(".catalog-tabs button.active")).toHaveText(
-      "AI & APIs",
+      "Microsoft Azure",
     );
     await page.goto("/guides/", { waitUntil: "networkidle" });
     await expect(page.locator("h1")).toHaveText(
@@ -482,3 +531,133 @@ for (const width of [1440, 1024, 390]) {
     await expect(page.locator(".policy-content section")).toHaveCount(3);
   });
 }
+
+test("product categories partition the published catalog without exposing internal additions", () => {
+  expect(productCategories.map((c) => c.label)).toEqual([
+    "AWS",
+    "Microsoft Azure",
+    "Google Cloud",
+    "DigitalOcean",
+    "Hetzner",
+    "Kamatera",
+    "Linode",
+    "Oracle Cloud",
+    "OVHcloud",
+    "Amazon SES",
+    "UpCloud",
+    "IBM Cloud",
+    "Heroku",
+    "Vultr",
+    "Alibaba Cloud",
+    "Atlantic Cloud",
+  ]);
+  expect(productCategories.reduce((sum, c) => sum + c.productCount, 0)).toBe(
+    products.length,
+  );
+  expect(
+    productCategoryId(products.find((p) => p.slug === "amazon-ses-accounts")!),
+  ).toBe("amazon-ses");
+  expect(productCategories.find((c) => c.id === "alibaba")?.productCount).toBe(
+    0,
+  );
+  expect(productCategories.find((c) => c.id === "atlantic")?.productCount).toBe(
+    0,
+  );
+  expect(
+    products.every((p) =>
+      productCategories.some((c) => c.id === productCategoryId(p)),
+    ),
+  ).toBe(true);
+  expect(
+    matchesProductSearch(
+      products.find((p) => p.slug === "aws-vcpu-accounts")!,
+      "1920vCPUs",
+    ),
+  ).toBe(true);
+});
+
+test("every product category filters correctly, persists in URLs, and resets to all products", async ({
+  page,
+}) => {
+  await page.goto("/catalog/", { waitUntil: "networkidle" });
+  const nav = page.getByRole("group", {
+    name: "Product categories",
+    exact: true,
+  });
+  await expect(nav.getByRole("button")).toHaveCount(17);
+  await expect(page.locator(".product-card")).toHaveCount(products.length);
+  for (const category of productCategories) {
+    await nav
+      .getByRole("button", { name: category.label, exact: true })
+      .click();
+    await expect(page.locator(".catalog-tabs button.active")).toContainText(
+      category.label,
+    );
+    await expect(page.locator(".product-card")).toHaveCount(
+      category.productCount,
+    );
+    expect(new URL(page.url()).searchParams.get("category")).toBe(category.id);
+    const names = products
+      .filter((p) => productCategoryId(p) === category.id)
+      .map((p) => p.name);
+    expect(await page.locator(".product-info h3").allTextContents()).toEqual(
+      names,
+    );
+    if (!category.productCount)
+      await expect(
+        page.getByRole("heading", { name: "No products found" }),
+      ).toBeVisible();
+  }
+  await nav.getByRole("button", { name: "All Products", exact: true }).click();
+  await expect(page.locator(".product-card")).toHaveCount(products.length);
+  await page.goto("/catalog/?category=amazon-ses", {
+    waitUntil: "networkidle",
+  });
+  await expect(page.locator(".product-info h3")).toHaveText(
+    "Amazon SES Account",
+  );
+  await page
+    .getByRole("textbox", { name: "Search products", exact: true })
+    .fill("50K");
+  await expect(page.locator(".product-card")).toHaveCount(1);
+  await page.reload({ waitUntil: "networkidle" });
+  await expect(page.locator(".catalog-tabs button.active")).toHaveText(
+    "Amazon SES",
+  );
+  await nav
+    .getByRole("button", { name: "Microsoft Azure", exact: true })
+    .click();
+  await expect(page.locator(".catalog-tabs button.active")).toContainText(
+    "Microsoft Azure",
+  );
+  await page.waitForLoadState("networkidle");
+  await page.goBack({ waitUntil: "networkidle" });
+  await expect(page.locator(".catalog-tabs button.active")).toHaveText(
+    "Amazon SES",
+  );
+});
+
+for (const width of [820, 390])
+  test(`product category navigation scrolls horizontally at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/catalog/", { waitUntil: "networkidle" });
+    const nav = page.locator(".catalog-tabs");
+    expect(await nav.evaluate((el) => el.scrollWidth > el.clientWidth)).toBe(
+      true,
+    );
+    await nav
+      .getByRole("button", { name: "Atlantic Cloud", exact: true })
+      .click();
+    await expect(page.locator(".catalog-tabs button.active")).toHaveText(
+      "Atlantic Cloud",
+    );
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    await page.getByRole("button", { name: "Reset filters" }).click();
+    await expect(page.locator(".product-card")).toHaveCount(products.length);
+  });

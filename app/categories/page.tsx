@@ -1,11 +1,12 @@
 import Link from "next/link";
-import { categories, products } from "@/lib/catalog";
+import { productCategories } from "@/lib/product-categories";
+import { ProviderIcon } from "@/components/shell";
 import { Breadcrumb, PageHeading } from "@/components/commerce";
 
 export const metadata = {
   title: "Product categories",
   description:
-    "Explore cloud computing, AI APIs, GPU infrastructure, hosting, and setup services by category.",
+    "Browse AWS, Microsoft Azure, Google Cloud, Amazon SES, and other cloud product categories.",
   alternates: { canonical: "/categories/" },
 };
 export default function Page() {
@@ -15,23 +16,37 @@ export default function Page() {
       <PageHeading
         label="FIND YOUR FOCUS"
         title="A category for your next build."
-        description="Browse by workload, then compare providers and configurations."
+        description="Browse by product platform, then compare configurations and exact catalog prices."
       />
       <div className="provider-grid directory-grid">
-        {categories.map((category) => (
+        {productCategories.map((category) => (
           <Link
-            key={category}
+            key={category.id}
             className="provider-card card"
             prefetch={false}
-            href={`/catalog/?category=${encodeURIComponent(category)}`}
+            href={`/catalog/?category=${category.id}`}
           >
+            {category.icon ? (
+              <ProviderIcon id={category.icon} />
+            ) : (
+              <span
+                className="provider-icon provider-monogram"
+                aria-hidden="true"
+              >
+                {category.label
+                  .split(" ")
+                  .map((word) => word[0])
+                  .join("")}
+              </span>
+            )}
             <span className="eyebrow">
-              {products.filter((p) => p.category === category).length} products
+              {category.productCount} published products
             </span>
-            <h2>{category}</h2>
+            <h2>{category.label}</h2>
             <p>
-              Explore the listed services, configurations, and pricing in this
-              category.
+              {category.productCount
+                ? "Explore published products, configurations, and catalog pricing."
+                : "No published products in this category yet."}
             </p>
             <span className="provider-card-link">Browse products</span>
           </Link>

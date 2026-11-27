@@ -1,6 +1,10 @@
 import Link from "next/link";
 import { Layers, ShieldCheck, Clock3, ArrowUpRight } from "lucide-react";
 import { products, providerFor, type Product } from "@/lib/catalog";
+import {
+  productCategoryId,
+  productCategoryLabel,
+} from "@/lib/product-categories";
 import { configurationFacts } from "@/lib/product-configuration.mjs";
 import { formatUSD } from "@/lib/pricing";
 import { Breadcrumb } from "@/components/commerce";
@@ -23,9 +27,9 @@ export function ConfigurationStudio({ product }: { product: Product }) {
     .sort(
       (a, b) =>
         Number(b.provider === product.provider) * 2 +
-        Number(b.category === product.category) -
+        Number(productCategoryId(b) === productCategoryId(product)) -
         (Number(a.provider === product.provider) * 2 +
-          Number(a.category === product.category)),
+          Number(productCategoryId(a) === productCategoryId(product))),
     )
     .slice(0, 3);
   const faqs = [
@@ -69,7 +73,8 @@ export function ConfigurationStudio({ product }: { product: Product }) {
               <ArrowUpRight size={13} />
             </Link>
             <p className={styles.eyebrow}>
-              CONFIGURATION STUDIO <span>/ {product.category}</span>
+              CONFIGURATION STUDIO{" "}
+              <span>/ {productCategoryLabel(product)}</span>
             </p>
             <h1 id="studio-title">{product.name}</h1>
             <p className={styles.description}>{product.description}</p>
