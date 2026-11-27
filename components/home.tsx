@@ -174,13 +174,13 @@ export function Home() {
               </div>
               <div className="hero-categories">
                 <div>
-                  <strong>Cloud compute</strong>
+                  <strong>AWS accounts</strong>
                 </div>
                 <div>
-                  <strong>AI & APIs</strong>
+                  <strong>Azure AI</strong>
                 </div>
                 <div>
-                  <strong>GPU infrastructure</strong>
+                  <strong>Google Cloud</strong>
                 </div>
               </div>
             </motion.div>
@@ -319,9 +319,9 @@ function Process() {
                 label: "SERVICE SELECTION",
                 value: "A platform for your workload.",
                 items: [
-                  "Cloud computing",
-                  "AI & API services",
-                  "GPU infrastructure",
+                  "AWS vCPU Accounts",
+                  "Azure GPT AI Accounts",
+                  "Google Cloud Accounts",
                 ],
               },
               {

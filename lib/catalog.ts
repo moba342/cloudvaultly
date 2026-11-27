@@ -1,11 +1,7 @@
 import { accountProducts, accountProviders } from "./account-catalog";
 
 export type Category =
-  | "Cloud computing"
-  | "AI & APIs"
-  | "GPU infrastructure"
-  | "Cloud hosting"
-  | "Setup & consulting";
+  "Cloud computing" | "AI & APIs" | "Cloud hosting" | "Setup & consulting";
 export type Product = {
   slug: string;
   name: string;
@@ -23,13 +19,6 @@ export type Product = {
   }[];
   specs: [string, string][];
 };
-export const categories: Category[] = [
-  "Cloud computing",
-  "AI & APIs",
-  "GPU infrastructure",
-  "Cloud hosting",
-  "Setup & consulting",
-];
 export const providers = [
   {
     slug: "aws",
@@ -37,7 +26,7 @@ export const providers = [
     short: "AWS",
     icon: "aws",
     description:
-      "Compute, hosting, and authorized account setup for your AWS workloads.",
+      "AWS vCPU account configurations, credit account options, and Bedrock AI account products.",
   },
   {
     slug: "azure",
@@ -45,14 +34,15 @@ export const providers = [
     short: "Azure",
     icon: "azure",
     description:
-      "Cloud infrastructure and AI service planning for the Microsoft ecosystem.",
+      "Azure account configurations and GPT AI account options for Microsoft cloud workloads.",
   },
   {
     slug: "google-cloud",
     name: "Google Cloud",
     short: "Google Cloud",
     icon: "google-cloud",
-    description: "Compute and AI infrastructure planning on Google Cloud.",
+    description:
+      "Google Cloud account and VT Gemini AI account configurations.",
   },
   {
     slug: "ibm",
@@ -65,98 +55,6 @@ export const providers = [
   ...accountProviders,
 ];
 export const products: Product[] = [
-  {
-    slug: "aws-cloud-compute",
-    image: "/assets/products/aws-vcpu-accounts.webp",
-    name: "AWS cloud compute",
-    provider: "aws",
-    category: "Cloud computing",
-    description:
-      "Plan cloud compute around your application, region, and expected workload.",
-    icon: "cloud",
-    tags: ["vCPU compute", "Region selection"],
-    variations: [
-      {
-        id: "general",
-        name: "General purpose",
-        description: "Balanced application and development workloads.",
-      },
-      {
-        id: "compute",
-        name: "Compute focused",
-        description: "CPU-intensive application requirements.",
-      },
-      {
-        id: "memory",
-        name: "Memory focused",
-        description: "Data-heavy workloads and in-memory processing.",
-      },
-    ],
-    specs: [
-      ["Platform", "Amazon Web Services"],
-      ["Compute", "vCPU configuration on request"],
-      ["Region", "Selected during consultation"],
-      ["Billing", "Confirmed in your quote"],
-    ],
-  },
-  {
-    slug: "azure-ai-api",
-    image: "/assets/products/azure-gpt-ai-accounts.webp",
-    name: "Azure AI & API services",
-    provider: "azure",
-    category: "AI & APIs",
-    description:
-      "Choose AI API access and integration support around your use case.",
-    icon: "sparkles",
-    tags: ["AI integration", "API services"],
-    variations: [
-      {
-        id: "api",
-        name: "API consultation",
-        description: "Model access, region, and workload planning.",
-      },
-      {
-        id: "integration",
-        name: "Integration support",
-        description: "Application integration and usage planning.",
-      },
-    ],
-    specs: [
-      ["Platform", "Microsoft Azure"],
-      ["Service", "AI API consultation"],
-      ["Model access", "Subject to provider eligibility"],
-      ["Usage limits", "Confirmed in your quote"],
-    ],
-  },
-  {
-    slug: "gpu-infrastructure",
-    image: "/assets/products/gcp-gemini-ai-accounts.webp",
-    name: "GPU infrastructure",
-    provider: "google-cloud",
-    category: "GPU infrastructure",
-    description:
-      "Scope GPU capacity for AI inference, training, and accelerated computing.",
-    icon: "cpu",
-    tags: ["GPU compute", "AI workloads"],
-    variations: [
-      {
-        id: "inference",
-        name: "Inference workload",
-        description: "Serving and running AI models.",
-      },
-      {
-        id: "training",
-        name: "Training workload",
-        description: "Model training and experimentation.",
-      },
-    ],
-    specs: [
-      ["Platform", "Google Cloud"],
-      ["Accelerator", "Selected for your workload"],
-      ["Capacity", "Subject to provider availability"],
-      ["Region", "Confirmed in your quote"],
-    ],
-  },
   {
     slug: "cloud-hosting",
     image: "/assets/products/digital-ocean-accounts.webp",
@@ -184,35 +82,6 @@ export const products: Product[] = [
       ["Workload", "Website or application"],
       ["Storage", "Scoped to your requirements"],
       ["Delivery", "Confirmed before purchase"],
-    ],
-  },
-  {
-    slug: "authorized-cloud-setup",
-    image: "/assets/products/azure-accounts.webp",
-    name: "Authorized account setup",
-    provider: "azure",
-    category: "Setup & consulting",
-    description:
-      "Get guidance on legitimate cloud account creation and provider requirements.",
-    icon: "shield",
-    tags: ["Account guidance", "Eligibility review"],
-    variations: [
-      {
-        id: "setup",
-        name: "Account setup",
-        description: "Customer-owned cloud account configuration.",
-      },
-      {
-        id: "review",
-        name: "Eligibility review",
-        description: "Review provider requirements and documentation.",
-      },
-    ],
-    specs: [
-      ["Platform", "Microsoft Azure"],
-      ["Ownership", "Customer-owned account"],
-      ["Eligibility", "Provider rules apply"],
-      ["Credentials", "Never shared through this website"],
     ],
   },
   {

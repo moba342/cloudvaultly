@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: "%s | Saphry",
   },
   description:
-    "Compare cloud computing, AI API services, GPU infrastructure, hosting, and authorized account setup consulting across leading cloud platforms.",
+    "Compare cloud accounts, vCPU configurations, AI account products, and cloud credit options across leading providers.",
   openGraph: {
     type: "website",
     siteName: "Saphry",

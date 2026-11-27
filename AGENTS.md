@@ -20,7 +20,7 @@ Set `NEXT_PUBLIC_SITE_URL` to the production origin when building canonical URLs
 
 ## Coding Style & Naming Conventions
 
-Use two-space indentation, strict TypeScript, and descriptive names. Export components in PascalCase; use kebab-case URL slugs such as `aws-cloud-compute`. Prefer Server Components for routes and metadata; limit Client Components to interactive interfaces. Keep one catalog source and central design tokens in `app/globals.css`. Run `npm run format` to apply Prettier. No standalone lint configuration is installed.
+Use two-space indentation, strict TypeScript, and descriptive names. Export components in PascalCase; use kebab-case URL slugs such as `aws-vcpu-accounts`. Prefer Server Components for routes and metadata; limit Client Components to interactive interfaces. Keep one catalog source and central design tokens in `app/globals.css`. Run `npm run format` to apply Prettier. No standalone lint configuration is installed.
 
 ## Iconography
 
@@ -52,7 +52,7 @@ Collect only required checkout information. Show concise purchase, delivery, can
 
 ## Master Catalog Reconciliation
 
-The 90-record account reconciliation is in `data/internal/master-catalog.json`: 68 owner-confirmed priced variations plus 22 repository additions from Appendix B of the supplied `AGENTS (1).md`. Exact prices, source IDs, and source specifications are retained. The six existing quote-only service groups remain outside this account-record count. The runtime catalog is still `lib/catalog.ts` and `lib/account-catalog.ts`; do not create a second editable storefront catalog.
+The 90-record account reconciliation is in `data/internal/master-catalog.json`: 68 owner-confirmed priced variations plus 22 repository additions from Appendix B of the supplied `AGENTS (1).md`. Exact prices, source IDs, and source specifications are retained. The two retained quote-only service groups (cloud hosting and IBM cloud credit consulting) remain outside this account-record count. Four generic service groups were explicitly retired by the owner. The runtime catalog is still `lib/catalog.ts` and `lib/account-catalog.ts`; do not create a second editable storefront catalog.
 
 The 22 additions are explicitly internal and not cleared for publication. Never import the internal reconciliation into client components, public assets, product routes, or the sitemap. Source claims are not verified inventory, provider authorization, entitlements, or delivery guarantees. Activate an entry only after documented publication clearance and real eligibility/inventory verification; preserve its recorded identity and price. See `docs/launch-reconciliation.md` for the reconciliation and outstanding launch integrations.
 
@@ -67,3 +67,10 @@ Use `lib/product-categories.ts` for category membership, published product count
 The homepage uses the existing palette and hero motion with a product-led, long-form section flow. Homepage-specific cards select exact catalog variations and add through the existing store; do not alter catalog data or product-detail layouts for presentation changes. Keep payment and availability claims accurate.
 
 Keep six role-specific testimonial drafts in `data/internal/testimonial-drafts.json`, never imported into public code. Publish only approved, permission-backed customer copy in `data/testimonials.json`; `lib/testimonials.ts` filters public entries. Ratings need supplied evidence; verified badges need independent verification. Until then, show factual marketplace benefits under the requested customer-proof heading. Never invent identities, quotes, ratings, inventory, delivery or uptime figures.
+
+
+## Retired Generic Services
+
+Never recreate AWS Cloud Compute (`aws-cloud-compute`), Azure AI & API Services (`azure-ai-api`), Authorized Account Setup (`authorized-cloud-setup`), or GPU Infrastructure (`gpu-infrastructure`) as products, category filters, duplicate detail pages, SEO entries or recommendations. Keep approved AWS vCPU, AWS Bedrock, Azure GPT AI and other master account products unchanged. Public categories come only from the shared product-category system, not the removed legacy service-category list.
+
+`lib/product-redirects.ts` retains only redirects to approved replacements: AWS Cloud Compute → AWS vCPU Accounts; Azure AI & API Services → Azure GPT AI Accounts; Authorized Account Setup → Azure Accounts. The static Next.js export emits immediate permanent meta redirects, canonical replacement URLs and noindex metadata, without product UI or structured data. GPU Infrastructure has no equivalent approved offering and returns 404; never misrepresent AI access as GPU capacity. Redirect aliases stay out of the sitemap, search and catalog. Persisted cart/comparison entries for deleted products must be discarded while valid account selections remain unchanged.

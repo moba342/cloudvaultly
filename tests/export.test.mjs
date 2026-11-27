@@ -29,6 +29,12 @@ test("all user-facing route targets and local assets exist in the export", () =>
 });
 test("service pages contain structured data without unapproved prices", () => {
   for (const dir of fs.readdirSync(path.join(root, "products"))) {
+    if (
+      ["aws-cloud-compute", "azure-ai-api", "authorized-cloud-setup"].includes(
+        dir,
+      )
+    )
+      continue; // Redirect-only aliases are asserted separately.
     const f = path.join(root, "products", dir, "index.html");
     if (!fs.existsSync(f)) continue;
     const html = fs.readFileSync(f, "utf8");

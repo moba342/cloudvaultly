@@ -265,10 +265,10 @@ test("mobile search, configurations, comparison, cart, and quote download work",
   await expect(dialog).toBeVisible();
   await page
     .getByRole("textbox", { name: "Search the marketplace" })
-    .fill("AWS cloud compute");
-  await dialog.getByRole("link", { name: /AWS cloud compute/ }).click();
+    .fill("AWS vCPU Accounts");
+  await dialog.getByRole("link", { name: /AWS vCPU Accounts/ }).click();
   await page
-    .getByRole("radio", { name: "Compute focused", exact: true })
+    .getByRole("radio", { name: "AWS 64vCPUs accounts", exact: true })
     .check();
   await page
     .getByRole("button", { name: "Add to request", exact: true })
@@ -278,7 +278,7 @@ test("mobile search, configurations, comparison, cart, and quote download work",
     .first()
     .click();
   await page
-    .getByRole("radio", { name: "General purpose", exact: true })
+    .getByRole("radio", { name: "AWS Free Trial accounts", exact: true })
     .check();
   await page
     .getByRole("button", { name: "Add to request", exact: true })
@@ -286,7 +286,7 @@ test("mobile search, configurations, comparison, cart, and quote download work",
   await page.locator('header a[href="/cart/"]').click();
   await expect(page.locator(".cart-line")).toHaveCount(2);
   await page
-    .getByRole("button", { name: "Increase AWS cloud compute quantity" })
+    .getByRole("button", { name: "Increase AWS vCPU Accounts quantity" })
     .first()
     .click();
   await page.reload({ waitUntil: "networkidle" });
@@ -311,10 +311,12 @@ test("mobile search, configurations, comparison, cart, and quote download work",
   const file = await download.path();
   expect(file).not.toBeNull();
   if (!file) throw new Error("Quote download file missing");
-  expect(readFileSync(file, "utf8")).toContain("Compute focused / Quantity: 2");
+  expect(readFileSync(file, "utf8")).toContain(
+    "AWS 64vCPUs accounts / Quantity: 2",
+  );
   await page.goto("/compare/", { waitUntil: "networkidle" });
   await expect(page.locator(".comparison-table")).toContainText(
-    "AWS cloud compute",
+    "AWS vCPU Accounts",
   );
 });
 
@@ -373,7 +375,7 @@ test("all owner-supplied account variations retain their confirmed USD prices", 
   expect(
     requestPricing([
       { slug: "aws-vcpu-accounts", variation: "option-02", quantity: 2 },
-      { slug: "aws-cloud-compute", variation: "general", quantity: 1 },
+      { slug: "cloud-hosting", variation: "website", quantity: 1 },
     ]),
   ).toEqual({ subtotalCents: 5000, quoteRequired: true });
   expect(formatUSD(109900)).toBe("$1,099");
@@ -739,11 +741,11 @@ test("homepage configuration cards add the selected exact-price variations to th
       exact: true,
     }),
   ).toContainText("Added to Cart");
-  const unpriced = products.find((p) => p.slug === "aws-cloud-compute")!;
+  const unpriced = products.find((p) => p.slug === "cloud-hosting")!;
   const quoteCard = page.locator(".marketplace-section .product-card").filter({
     has: page.getByRole("heading", { name: unpriced.name, exact: true }),
   });
-  await quoteCard.getByRole("combobox").selectOption("compute");
+  await quoteCard.getByRole("combobox").selectOption("application");
   await expect(
     quoteCard.getByText("Request a quote", { exact: true }),
   ).toBeVisible();
@@ -757,7 +759,7 @@ test("homepage configuration cards add the selected exact-price variations to th
   await expect(page).toHaveURL(/\/cart\/$/);
   await expect(page.getByText(variation.name, { exact: true })).toBeVisible();
   await expect(
-    page.getByText("Compute focused", { exact: true }),
+    page.getByText("Application hosting", { exact: true }),
   ).toBeVisible();
   await expect(
     page.getByText(
@@ -772,7 +774,7 @@ test("homepage factual proof, metrics, FAQ and provider navigation stay accurate
 }) => {
   await page.goto("/", { waitUntil: "networkidle" });
   const metrics = page.locator("#catalog-at-a-glance");
-  await expect(metrics.locator("strong")).toHaveText(["13", "24", "81", "68"]);
+  await expect(metrics.locator("strong")).toHaveText(["13", "20", "72", "68"]);
   const proof = page.locator("#marketplace-trust");
   await expect(
     proof.getByRole("heading", { name: "Trusted by Builders & Innovators" }),
@@ -827,4 +829,142 @@ test("homepage remains usable at 320px with full-width product actions", async (
   }
   const proof = page.locator("#marketplace-trust");
   await expect(proof.locator("article")).toHaveCount(6);
+});
+
+test("retired services disappear from discovery while approved equivalents remain", async ({
+  page,
+  request,
+}) => {
+  const retired = [
+    "aws-cloud-compute",
+    "azure-ai-api",
+    "authorized-cloud-setup",
+    "gpu-infrastructure",
+  ];
+  expect(products).toHaveLength(20);
+  for (const slug of retired)
+    expect(products.some((p) => p.slug === slug)).toBe(false);
+  await page.goto("/catalog/", { waitUntil: "networkidle" });
+  await expect(page.locator(".product-card")).toHaveCount(20);
+  for (const slug of retired)
+    await expect(page.locator(`a[href='/products/${slug}/']`)).toHaveCount(0);
+  for (const name of [
+    "AWS cloud compute",
+    "Azure AI & API services",
+    "Authorized account setup",
+    "GPU infrastructure",
+  ]) {
+    await page
+      .getByRole("textbox", { name: "Search products", exact: true })
+      .fill(name);
+    await expect(page.locator(".product-card")).toHaveCount(0);
+  }
+  await page
+    .getByRole("button", { name: "Search products", exact: true })
+    .click();
+  const dialog = page.getByRole("dialog", { name: "Search the marketplace" });
+  const search = dialog.getByRole("textbox", {
+    name: "Search the marketplace",
+  });
+  for (const name of [
+    "AWS cloud compute",
+    "Azure AI & API services",
+    "Authorized account setup",
+    "GPU infrastructure",
+  ]) {
+    await search.fill(name);
+    await expect(dialog.getByRole("link")).toHaveCount(0);
+  }
+  await search.fill("AWS vCPU Accounts");
+  await expect(
+    dialog.getByRole("link", { name: /AWS vCPU Accounts/ }),
+  ).toHaveCount(1);
+  const xml = await (await request.get("/sitemap.xml")).text();
+  for (const slug of retired) expect(xml).not.toContain(`/products/${slug}/`);
+  expect((await request.get("/products/gpu-infrastructure/")).status()).toBe(
+    404,
+  );
+});
+
+test("retired aliases reach approved replacements with and without JavaScript", async ({
+  browser,
+  baseURL,
+}) => {
+  const redirects = {
+    "aws-cloud-compute": "aws-vcpu-accounts",
+    "azure-ai-api": "azure-gpt-ai-accounts",
+    "authorized-cloud-setup": "azure-accounts",
+  };
+  for (const javaScriptEnabled of [true, false]) {
+    const context = await browser.newContext({ javaScriptEnabled });
+    try {
+      const page = await context.newPage();
+      const errors: string[] = [];
+      page.on("pageerror", (e) => errors.push(e.message));
+      for (const [old, replacement] of Object.entries(redirects)) {
+        await page.goto(`${baseURL}/products/${old}/`);
+        await expect(page).toHaveURL(`${baseURL}/products/${replacement}/`);
+        await expect(page.locator("h1")).toHaveText(
+          products.find((p) => p.slug === replacement)!.name,
+        );
+        await page.waitForLoadState("networkidle");
+      }
+      expect(errors).toEqual([]);
+    } finally {
+      await context.close();
+    }
+  }
+});
+
+test("persisted retired cart and comparison entries are discarded without changing approved selections", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    localStorage.setItem(
+      "saphry-request-v1",
+      JSON.stringify([
+        { slug: "aws-cloud-compute", variation: "general", quantity: 1 },
+        { slug: "azure-ai-api", variation: "api", quantity: 1 },
+        { slug: "authorized-cloud-setup", variation: "setup", quantity: 1 },
+        { slug: "gpu-infrastructure", variation: "training", quantity: 1 },
+        { slug: "aws-vcpu-accounts", variation: "option-04", quantity: 2 },
+      ]),
+    );
+    localStorage.setItem(
+      "saphry-compare",
+      JSON.stringify([
+        "aws-cloud-compute",
+        "azure-ai-api",
+        "authorized-cloud-setup",
+        "gpu-infrastructure",
+        "aws-vcpu-accounts",
+      ]),
+    );
+  });
+  await page.goto("/cart/", { waitUntil: "networkidle" });
+  await expect(page.locator(".cart-line")).toHaveCount(1);
+  await expect(
+    page.getByText("AWS 64vCPUs accounts", { exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByText("$110 each · $220", { exact: true }),
+  ).toBeVisible();
+  await expect
+    .poll(() =>
+      page.evaluate(() =>
+        JSON.parse(localStorage.getItem("saphry-request-v1")!),
+      ),
+    )
+    .toEqual([
+      { slug: "aws-vcpu-accounts", variation: "option-04", quantity: 2 },
+    ]);
+  await page.goto("/compare/", { waitUntil: "networkidle" });
+  await expect(page.locator(".comparison-table")).toContainText(
+    "AWS vCPU Accounts",
+  );
+  await expect
+    .poll(() =>
+      page.evaluate(() => JSON.parse(localStorage.getItem("saphry-compare")!)),
+    )
+    .toEqual(["aws-vcpu-accounts"]);
 });
