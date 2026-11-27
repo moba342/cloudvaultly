@@ -214,7 +214,6 @@ test("mobile search, configurations, comparison, cart, and quote download work",
     .fill(
       "Verify configured service request download without submitting an order.",
     );
-  await page.getByRole("checkbox").check();
   const downloadPromise = page.waitForEvent("download");
   await page.getByRole("button", { name: "Download quote request" }).click();
   const download = await downloadPromise;
@@ -320,7 +319,6 @@ test("account selection updates prices, cart quantities, and downloaded request"
   await page
     .getByRole("textbox", { name: "Project requirements" })
     .fill("Please confirm region and availability for this configuration.");
-  await page.getByRole("checkbox").check();
   const downloadPromise = page.waitForEvent("download");
   await page.getByRole("button", { name: "Download quote request" }).click();
   const download = await downloadPromise;
@@ -354,4 +352,37 @@ test("new product illustrations load and long account labels fit on mobile", asy
   await page.goto("/providers/digital-ocean/");
   await expect(page.locator("h1")).toContainText("DigitalOcean");
   await expect(page.locator(".product-card")).toHaveCount(1);
+});
+
+test("request drafts do not require contact information or manual confirmation", async ({
+  page,
+}) => {
+  await page.goto("/products/aws-vcpu-accounts/");
+  await page
+    .getByRole("button", { name: "Add to request", exact: true })
+    .click();
+  await page.goto("/checkout/");
+  await expect(
+    page.getByRole("textbox", { name: "Full name" }),
+  ).not.toHaveAttribute("required", "");
+  await expect(
+    page.getByRole("textbox", { name: "Email address" }),
+  ).not.toHaveAttribute("required", "");
+  await expect(
+    page.getByRole("textbox", { name: "Project requirements" }),
+  ).not.toHaveAttribute("required", "");
+  await expect(page.getByRole("checkbox")).toHaveCount(0);
+  await expect(page.locator("#purchase-terms")).toContainText(
+    "refund eligibility",
+  );
+  const downloadPromise = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Download quote request" }).click();
+  const download = await downloadPromise;
+  const file = await download.path();
+  expect(file).toBeTruthy();
+  const text = readFileSync(file!, "utf8");
+  expect(text).toContain("Name: Not provided");
+  expect(text).toContain("Email: Not provided");
+  expect(text).toContain("Unit: $15 USD / Line: $15 USD");
+  expect(text).toContain("No payment has been collected");
 });

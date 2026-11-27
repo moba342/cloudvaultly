@@ -41,3 +41,11 @@ There is no established project Git history yet. Use short imperative subjects, 
 ## Commerce & Agent Instructions
 
 Apply design-taste-frontend while respecting explicit owner direction. Use `DESIGN.md` as a visual reference; preserve existing layout and motion unless the owner explicitly requests changes. Preserve authentic provider marks and independent-marketplace disclosures. Never fabricate prices, inventory, partnerships, credit approvals, or successful payments. Downloaded requests are local drafts. Connect approved pricing, server-side order validation, payment webhooks, and real support channels before enabling transactions. Preserve `.openai/hosting.json` identity when publishing with Sites.
+
+## Direct Purchasing Workflow
+
+Direct purchasing is the default for future brands: select a product and variation, Buy Now or Add to Cart, checkout, secure payment, then verified order confirmation and tracking. Eligible, available, fixed-price offerings must not require a quote, manual approval, or support contact. Preserve catalog prices and IDs. Never turn an unpriced service into a free item.
+
+Connect authoritative inventory and provider-authorization records before enabling purchase actions. Reserve stock and validate prices, quantities, eligibility, taxes, and service scope on the server. Use a real payment processor; verify signed webhooks and process them idempotently. A redirect, client flag, or downloaded draft is not proof of payment. Authorize access to order tracking and keep credentials server-side. Missing integrations must remain explicitly unavailable, never simulated.
+
+Collect only required checkout information. Show concise purchase, delivery, cancellation/refund, and provider disclosures at checkout. Remove standalone policies only after confirming jurisdictional, contractual, and processor requirements; retain the privacy notice and mandatory protections. Do not change homepage or product-page designs to alter the purchase flow. Run type checking, production build, unit tests, browser tests, and real processor sandbox tests before claiming direct purchasing works.

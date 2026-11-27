@@ -25,6 +25,7 @@ import { products, providerFor, type Product, faqs } from "@/lib/catalog";
 import { useStore } from "./store";
 import { ProviderIcon } from "./shell";
 import { ProductCard, serviceIcons } from "./catalog";
+import { CheckoutDisclosures } from "./checkout-disclosures";
 import {
   formatUSD,
   linePrice,
@@ -528,22 +529,18 @@ export function Checkout() {
     const name = String(data.get("name") || "").trim();
     const email = String(data.get("email") || "").trim();
     const requirements = String(data.get("requirements") || "").trim();
-    if (name.length < 2) {
+    if (name && name.length < 2) {
       setError("Name: enter at least two characters.");
       return;
     }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       setError("Email: enter a valid email address.");
-      return;
-    }
-    if (requirements.length < 10) {
-      setError("Project requirements: enter at least ten characters.");
       return;
     }
     const body = [
       "Saphry — Quote request draft",
-      `Name: ${name}`,
-      `Email: ${email}`,
+      `Name: ${name || "Not provided"}`,
+      `Email: ${email || "Not provided"}`,
       `Company: ${data.get("company") || "Not provided"}`,
       "",
       ...lines.map((l) => {
@@ -552,7 +549,7 @@ export function Checkout() {
         return `${p.name} / ${p.variations.find((v) => v.id === l.variation)?.name} / Quantity: ${l.quantity} / ${price === undefined ? "Quote required" : `Unit: ${formatUSD(price)} USD / Line: ${formatUSD(price * l.quantity)} USD`}`;
       }),
       "",
-      `Requirements: ${requirements}`,
+      `Requirements: ${requirements || "Not provided"}`,
       "",
       `Listed configuration subtotal: ${formatUSD(requestPricing(lines).subtotalCents)} USD. ${requestPricing(lines).quoteRequired ? "Additional services require a quote. " : ""}Usage, tax, availability, and delivery require confirmation. No payment has been collected.`,
       "This is a downloaded local draft. It has not been sent or accepted.",
@@ -583,17 +580,12 @@ export function Checkout() {
             <h2>Your project details</h2>
             <div className="form-row">
               <label>
-                Full name
-                <input name="name" required minLength={2} autoComplete="name" />
+                Full name <span className="muted">(optional)</span>
+                <input name="name" minLength={2} autoComplete="name" />
               </label>
               <label>
-                Email address
-                <input
-                  name="email"
-                  type="email"
-                  required
-                  autoComplete="email"
-                />
+                Email address <span className="muted">(optional)</span>
+                <input name="email" type="email" autoComplete="email" />
               </label>
             </div>
             <label>
@@ -601,11 +593,9 @@ export function Checkout() {
               <input name="company" autoComplete="organization" />
             </label>
             <label>
-              Project requirements
+              Project requirements <span className="muted">(optional)</span>
               <textarea
                 name="requirements"
-                minLength={10}
-                required
                 rows={5}
                 placeholder="Workload, preferred region, capacity, and delivery requirements"
               />
@@ -614,24 +604,7 @@ export function Checkout() {
               Keep passwords, API keys, and identity documents out of your
               request.
             </p>
-            <label className="checkbox-label">
-              <input type="checkbox" required />
-              <span>
-                I understand that pricing and delivery require confirmation. I
-                have read the{" "}
-                <Link prefetch={false} href="/policies/terms/">
-                  service terms
-                </Link>
-                .
-              </span>
-            </label>
-            <div className="notice-panel">
-              <FileText size={20} />
-              <p>
-                Online submission and payment are not connected. Download your
-                request for review; this does not create an order.
-              </p>
-            </div>
+            <CheckoutDisclosures />
             {error && (
               <p role="alert" className="form-error">
                 {error}
