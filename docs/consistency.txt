@@ -1,0 +1,3 @@
+Initial full check was aborted when an intermediate rebuild removed its temporary crop directory. This is not a completed verification result. Completed quick-consistency results are included in gate-check.txt; five-size layout results are in layout-check.txt.
+
+consistency: 1024px gave ENOENT: no such file or directory, open '/Users/mobarak/premium-cloud-marketplace/out/.taste-skill/consistency/1024-01-empty-visual.jpg'; trying it once more

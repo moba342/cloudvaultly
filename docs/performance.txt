@@ -1,0 +1,54 @@
+
+perf out/index.html @ 1440px
+  WARN  host CPU load (before/after)               98/96 %        busy host: timing verdicts capped at WARN, rerun when idle
+  PASS  total transfer                             404.9 KiB      html 9.3K  css 24.8K  js 212.7K  font 141.3K  img 7.1K  other 9.7K
+  PASS  requests                                   26             25 by load
+  PASS  images bytes                               7.1 KiB        4 files
+  PASS  largest image                              3.2 KiB        icons/aws.svg
+  WARN  JS parsed                                  672.4 KiB      13 files, 212.7K gz
+  PASS  CSS                                        24.8 KiB       3 files
+  PASS  font families                              1              Outfit
+  PASS  font files                                 3              141.3K
+  PASS  font bytes                                 141.3 KiB      
+  PASS  images without width+height                0              
+  PASS  below-fold images not lazy                 0              
+  PASS  oversized images (natural > 2.2x shown)    0              
+  PASS  WebGL live at load                         0              
+  PASS  WebGL live at bottom                       0              
+  PASS  WebGL peak live                            0              0 contexts made in all
+  PASS  long tasks                                 0              runs 3, 0..0, busy host, max 0ms
+  PASS  blocking time                              0 ms           runs 3, 0..0, busy host ms; at load 0ms
+  PASS  FCP (CPU, relative)                        76 ms          runs 3, 68..132, busy host
+  PASS  LCP (CPU, relative)                        76 ms          runs 3, 68..132, busy host, h1
+  PASS  layout shift                               0.000          runs 3, 0.000..0.000; at load 0.000
+  PASS  modules loaded, never mounted              0              
+  PASS  broken requests                            0              
+  PASS  page height                                6.9 screens    DOM 785 nodes
+
+perf out/index.html @ 390px
+  WARN  host CPU load (before/after)               98/96 %        busy host: timing verdicts capped at WARN, rerun when idle
+  PASS  total transfer                             404.4 KiB      html 9.3K  css 24.8K  js 212.7K  font 141.3K  img 7.1K  other 9.3K
+  PASS  requests                                   25             24 by load
+  PASS  images bytes                               7.1 KiB        4 files
+  PASS  largest image                              3.2 KiB        icons/aws.svg
+  WARN  JS parsed                                  672.4 KiB      13 files, 212.7K gz
+  PASS  CSS                                        24.8 KiB       3 files
+  PASS  font families                              1              Outfit
+  PASS  font files                                 3              141.3K
+  PASS  font bytes                                 141.3 KiB      
+  PASS  images without width+height                0              
+  PASS  below-fold images not lazy                 0              
+  PASS  oversized images (natural > 2.2x shown)    0              
+  PASS  WebGL live at load                         0              
+  PASS  WebGL live at bottom                       0              
+  PASS  WebGL peak live                            0              0 contexts made in all
+  PASS  long tasks                                 0              runs 3, 0..0, busy host, max 0ms
+  PASS  blocking time                              0 ms           runs 3, 0..0, busy host ms; at load 0ms
+  PASS  FCP (CPU, relative)                        76 ms          runs 3, 60..80, busy host
+  PASS  LCP (CPU, relative)                        76 ms          runs 3, 60..80, busy host, span
+  PASS  layout shift                               0.000          runs 3, 0.000..0.000; at load 0.000
+  PASS  modules loaded, never mounted              0              
+  PASS  broken requests                            0              
+  PASS  page height                                10.3 screens   DOM 785 nodes
+
+SUMMARY out/index.html: 0 FAIL, 4 WARN  -> WARN

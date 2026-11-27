@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.tsbuildinfo
+.taste-skill/chrome*
+shots/
+.taste-skill/*profile*/
+.taste-skill/consistency/
+.taste-skill/gate/

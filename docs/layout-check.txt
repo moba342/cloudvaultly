@@ -1,0 +1,123 @@
+
+1440x900  lines x 100 and 1340, nav 80px, one screen 820px
+  hero 820 tall; h1 66.96px/1.09, 2 lines, 608x146 at 100,211; lead 17/29.75, 2 lines, 460 wide; buttons 2 x 48; visual 608x545 at 732,170
+  section section.hero.is-still section.hero.is-still "THE CLOUD, ON Y y    80  h   820  content 659
+  section #marketplace section.marketplace-section "THE MARKETPLACEThe y   900  h  1039  content 858
+  section section.providers-section section.providers-section "YOUR CL y  1939  h   900  content 597
+  section section.process-section.section section.process-section.sect y  2839  h  1800  content 1800
+  section section.faq-section section.faq-section "BEFORE YOU BUILDGoo y  4639  h   675  content 399
+  section section.closing-section section.closing-section "YOUR NEXT C y  5314  h   427  content 245
+  edge-left        section.hero.is-still div.hero-art.hero__art "INFRASTRUCTURE, CONNECTE: starts at x 732; the lines are 100 and the column starts
+  edge-right       #marketplace article.product-card.card "On requestCloud computingAWS c: ends at x 500; the right line is 1340
+  edge-left        #marketplace article.product-card.card "On requestGPU infrastructureGP: starts at x 940; the lines are 100 and the column starts
+  edge-right       section.providers-section a.provider-card.card "Amazon AWSCompute, hos: ends at x 397.3; the right line is 1340
+  edge-left        section.providers-section a.provider-card.card "Microsoft AzureCloud i: starts at x 414.3; the lines are 100 and the column starts
+  edge-right       section.providers-section a.provider-card.card "Microsoft AzureCloud i: ends at x 711.5; the right line is 1340
+  edge-left        section.providers-section a.provider-card.card "Google CloudCompute an: starts at x 728.5; the lines are 100 and the column starts
+  edge-right       section.providers-section a.provider-card.card "Google CloudCompute an: ends at x 1025.8; the right line is 1340
+  edge-left        section.providers-section a.provider-card.card "IBM CloudInfrastructur: starts at x 1042.8; the lines are 100 and the column starts
+  edge-left        section.faq-section div.faq-list "How does purchasing work?+Select": starts at x 732; the lines are 100 and the column starts
+  screen-height    #marketplace section.marketplace-section "THE MARKETPLACEThe building : 1039px, 1.27 screens; a section is exactly one or two (--h)
+  screen-height    section.providers-section section.providers-section "YOUR CLOUD. YOUR : 900px, 1.10 screens; a section is exactly one or two (--h)
+  screen-height    section.process-section.section section.process-section.section "FROM : 1800px, 2.20 screens; a section is exactly one or two (--h)
+  screen-short     section.faq-section section.faq-section "BEFORE YOU BUILDGood question: 675px tall; one screen under the nav is 820px
+  screen-height    section.faq-section section.faq-section "BEFORE YOU BUILDGood question: 675px, 0.82 screens; a section is exactly one or two (--h)
+  neighbour        section.faq-section section.faq-section "BEFORE YOU BUILDGood question: framed, 35px of section.closing-section section.closing-section "YOUR NEXT CHAPTER STARTS HEREMak" shows
+  screen-short     section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: 427px tall; one screen under the nav is 820px
+  screen-height    section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: 427px, 0.52 screens; a section is exactly one or two (--h)
+  neighbour        section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: framed, 393px of the footer shows
+
+1024x768  lines x 40 and 984, nav 80px, one screen 688px
+  hero 688 tall; h1 47.104px/1.09, 2 lines, 460x103 at 40,180; lead 16/28, 2 lines, 460 wide; buttons 2 x 48; visual 460x450 at 524,139
+  section section.hero.is-still section.hero.is-still "THE CLOUD, ON Y y    80  h   688  content 564
+  section #marketplace section.marketplace-section "THE MARKETPLACEThe y   768  h  1110  content 929
+  section section.providers-section section.providers-section "YOUR CL y  1878  h   784  content 603
+  section section.process-section.section section.process-section.sect y  2662  h  1536  content 1536
+  section section.faq-section section.faq-section "BEFORE YOU BUILDGoo y  4198  h   576  content 427
+  section section.closing-section section.closing-section "YOUR NEXT C y  4774  h   427  content 245
+  edge-left        section.hero.is-still div.hero-art.hero__art "INFRASTRUCTURE, CONNECTE: starts at x 524; the lines are 40 and the column starts
+  edge-right       #marketplace article.product-card.card "On requestCloud computingAWS c: ends at x 341.3; the right line is 984
+  edge-left        #marketplace article.product-card.card "On requestGPU infrastructureGP: starts at x 682.7; the lines are 40 and the column starts
+  edge-right       section.providers-section a.provider-card.card "Amazon AWSCompute, hos: ends at x 266.3; the right line is 984
+  edge-left        section.providers-section a.provider-card.card "Microsoft AzureCloud i: starts at x 279.3; the lines are 40 and the column starts
+  edge-right       section.providers-section a.provider-card.card "Microsoft AzureCloud i: ends at x 505.5; the right line is 984
+  edge-left        section.providers-section a.provider-card.card "Google CloudCompute an: starts at x 518.5; the lines are 40 and the column starts
+  edge-right       section.providers-section a.provider-card.card "Google CloudCompute an: ends at x 744.8; the right line is 984
+  edge-left        section.providers-section a.provider-card.card "IBM CloudInfrastructur: starts at x 757.8; the lines are 40 and the column starts
+  edge-left        section.faq-section div.faq-list "How does purchasing work?+Select": starts at x 524; the lines are 40 and the column starts
+  neighbour        #marketplace section.marketplace-section "THE MARKETPLACEThe building : framed, 44px of section.providers-section section.providers-section "YOUR CLOUD. YOUR CHOICE.Cloud pl" shows
+  screen-height    section.process-section.section section.process-section.section "FROM : 1536px, 2.23 screens; a section is exactly one or two (--h)
+  screen-short     section.faq-section section.faq-section "BEFORE YOU BUILDGood question: 576px tall; one screen under the nav is 688px
+  neighbour        section.faq-section section.faq-section "BEFORE YOU BUILDGood question: framed, 26px of section.closing-section section.closing-section "YOUR NEXT CHAPTER STARTS HEREMak" shows
+  screen-short     section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: 427px tall; one screen under the nav is 688px
+  neighbour        section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: framed, 261px of the footer shows
+
+820x1180  lines x 32 and 788, nav 80px, one screen 1100px
+  hero 1100 tall; h1 40px/1.09, 2 lines, 366x87 at 32,373; lead 15/26.25, 2 lines, 366 wide; buttons 2 x 48; visual 366x455 at 422,332
+  section section.hero.is-still section.hero.is-still "THE CLOUD, ON Y y    80  h  1100  content 608
+  section #marketplace section.marketplace-section "THE MARKETPLACEThe y  1180  h  1038  content 907
+  section section.providers-section section.providers-section "YOUR CL y  2218  h   980  content 849
+  section section.process-section.section section.process-section.sect y  3198  h  1791  content 1649
+  section section.faq-section section.faq-section "BEFORE YOU BUILDGoo y  4989  h   446  content 444
+  section section.closing-section section.closing-section "YOUR NEXT C y  5435  h   427  content 245
+  edge-left        section.hero.is-still div.hero-art.hero__art "INFRASTRUCTURE, CONNECTE: starts at x 422; the lines are 32 and the column starts
+  edge-right       #marketplace article.product-card.card "On requestCloud computingAWS c: ends at x 274.7; the right line is 788
+  edge-left        #marketplace article.product-card.card "On requestGPU infrastructureGP: starts at x 545.3; the lines are 32 and the column starts
+  edge-right       section.providers-section a.provider-card.card "Amazon AWSCompute, hos: ends at x 402; the right line is 788
+  edge-left        section.providers-section a.provider-card.card "Microsoft AzureCloud i: starts at x 418; the lines are 32 and the column starts
+  edge-right       section.providers-section a.provider-card.card "Google CloudCompute an: ends at x 402; the right line is 788
+  edge-left        section.providers-section a.provider-card.card "IBM CloudInfrastructur: starts at x 418; the lines are 32 and the column starts
+  edge-left        section.faq-section div.faq-list "How does purchasing work?+Select": starts at x 422; the lines are 32 and the column starts
+  screen-short     #marketplace section.marketplace-section "THE MARKETPLACEThe building : 1038px tall; one screen under the nav is 1100px
+  screen-short     section.providers-section section.providers-section "YOUR CLOUD. YOUR : 980px tall; one screen under the nav is 1100px
+  neighbour        section.providers-section section.providers-section "YOUR CLOUD. YOUR : framed, 30px of section.process-section.section section.process-section.section "FROM IDEA TO INFRASTRUCTUREA bet" shows
+  neighbour        section.process-section.section section.process-section.section "FROM : framed, 140px of section.faq-section section.faq-section "BEFORE YOU BUILDGood questions.C" shows
+  screen-short     section.faq-section section.faq-section "BEFORE YOU BUILDGood question: 446px tall; one screen under the nav is 1100px
+  neighbour        section.faq-section section.faq-section "BEFORE YOU BUILDGood question: framed, 48px of section.closing-section section.closing-section "YOUR NEXT CHAPTER STARTS HEREMak" shows
+  neighbour        section.faq-section section.faq-section "BEFORE YOU BUILDGood question: framed, 227px of the footer shows
+  screen-short     section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: 427px tall; one screen under the nav is 1100px
+  neighbour        section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: framed, 69px of section.faq-section section.faq-section "BEFORE YOU BUILDGood questions.C" shows
+  neighbour        section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: framed, 445px of the footer shows
+
+768x1024  lines x 32 and 736, nav 80px, one screen 944px
+  hero 944 tall; h1 40px/1.09, 2 lines, 340x87 at 32,295; lead 15/26.25, 2 lines, 340 wide; buttons 2 x 48; visual 340x455 at 396,254
+  section section.hero.is-still section.hero.is-still "THE CLOUD, ON Y y    80  h   944  content 608
+  section #marketplace section.marketplace-section "THE MARKETPLACEThe y  1024  h  1110  content 979
+  section section.providers-section section.providers-section "YOUR CL y  2134  h   980  content 849
+  section section.process-section.section section.process-section.sect y  3114  h  1791  content 1649
+  section section.faq-section section.faq-section "BEFORE YOU BUILDGoo y  4905  h   446  content 444
+  section section.closing-section section.closing-section "YOUR NEXT C y  5351  h   427  content 245
+  edge-left        section.hero.is-still div.hero-art.hero__art "INFRASTRUCTURE, CONNECTE: starts at x 396; the lines are 32 and the column starts
+  edge-right       #marketplace article.product-card.card "On requestCloud computingAWS c: ends at x 257.3; the right line is 736
+  edge-left        #marketplace article.product-card.card "On requestGPU infrastructureGP: starts at x 510.7; the lines are 32 and the column starts
+  edge-right       section.providers-section a.provider-card.card "Amazon AWSCompute, hos: ends at x 376; the right line is 736
+  edge-left        section.providers-section a.provider-card.card "Microsoft AzureCloud i: starts at x 392; the lines are 32 and the column starts
+  edge-right       section.providers-section a.provider-card.card "Google CloudCompute an: ends at x 376; the right line is 736
+  edge-left        section.providers-section a.provider-card.card "IBM CloudInfrastructur: starts at x 392; the lines are 32 and the column starts
+  edge-left        section.faq-section div.faq-list "How does purchasing work?+Select": starts at x 396; the lines are 32 and the column starts
+  neighbour        section.process-section.section section.process-section.section "FROM : framed, 25px of section.faq-section section.faq-section "BEFORE YOU BUILDGood questions.C" shows
+  screen-short     section.faq-section section.faq-section "BEFORE YOU BUILDGood question: 446px tall; one screen under the nav is 944px
+  neighbour        section.faq-section section.faq-section "BEFORE YOU BUILDGood question: framed, 48px of section.closing-section section.closing-section "YOUR NEXT CHAPTER STARTS HEREMak" shows
+  neighbour        section.faq-section section.faq-section "BEFORE YOU BUILDGood question: framed, 71px of the footer shows
+  screen-short     section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: 427px tall; one screen under the nav is 944px
+  neighbour        section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: framed, 69px of section.faq-section section.faq-section "BEFORE YOU BUILDGood questions.C" shows
+  neighbour        section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: framed, 445px of the footer shows
+
+390x844  lines x 20 and 370, nav 70px, one screen 774px
+  hero 774 tall; h1 36px/1.12, 2 lines, 350x81 at 20,139; lead 15/27, 2 lines, 350 wide; buttons 2 x 45; visual 350x280 at 20,421
+  section section.hero.is-still section.hero.is-still "THE CLOUD, ON Y y    70  h   774  content 695
+  section #marketplace section.marketplace-section "THE MARKETPLACEThe y   844  h  2276  content 2171
+  section section.providers-section section.providers-section "YOUR CL y  3120  h  1757  content 1652
+  section section.process-section.section section.process-section.sect y  4876  h  1879  content 1767
+  section section.faq-section section.faq-section "BEFORE YOU BUILDGoo y  6755  h   681  content 721
+  section section.closing-section section.closing-section "YOUR NEXT C y  7436  h   414  content 292
+  screen-height    #marketplace section.marketplace-section "THE MARKETPLACEThe building : 2276px, 2.94 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills
+  screen-height    section.providers-section section.providers-section "YOUR CLOUD. YOUR : 1757px, 2.27 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills
+  screen-height    section.process-section.section section.process-section.section "FROM : 1879px, 2.43 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills
+  screen-short     section.faq-section section.faq-section "BEFORE YOU BUILDGood question: 681px tall; one screen under the nav is 774px
+  screen-height    section.faq-section section.faq-section "BEFORE YOU BUILDGood question: 681px, 0.88 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills
+  neighbour        section.faq-section section.faq-section "BEFORE YOU BUILDGood question: framed, 32px of section.closing-section section.closing-section "YOUR NEXT CHAPTER STARTS HEREMak" shows
+  screen-short     section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: 414px tall; one screen under the nav is 774px
+  screen-height    section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: 414px, 0.54 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills
+  neighbour        section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: framed, 94px of section.faq-section section.faq-section "BEFORE YOU BUILDGood questions.C" shows
+  neighbour        section.closing-section section.closing-section "YOUR NEXT CHAPTER STA: framed, 360px of the footer shows

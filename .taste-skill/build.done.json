@@ -1,0 +1,11 @@
+{
+ "page": "out/index.html",
+ "url": null,
+ "root": "out",
+ "kind": "software",
+ "category": "cloud infrastructure marketplace",
+ "primary": "Browse services",
+ "rounds": 3,
+ "start": "2026-11-27T19:03:16.595Z",
+ "by": "gate.mjs --start"
+}

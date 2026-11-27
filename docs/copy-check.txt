@@ -1,0 +1,12 @@
+
+== out/index.html  (711 words)  0 FAIL, 1 WARN
+  WARN copy-eyebrows        11 eyebrow or kicker labels
+       fix: one or two a page; a heading that names the thing needs no label over it
+  INFO copy-two-fragment    two-fragment headings "X. Y.": 1 of 1
+       - Good questions. Clear answers.
+  INFO copy-triads          4 lists of three (about one in 178 words)
+       - Compute, hosting, and authorized
+       - availability, pricing, and delivery
+       - Pricing, availability, and delivery
+       - Never send passwords, API keys, or identity
+  INFO copy-rhythm          43 sentences, mean 11.2 words, spread 9.5, 26% of 4 words or fewer

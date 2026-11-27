@@ -1,0 +1,64 @@
+import type { Metadata, Viewport } from "next";
+import type { ReactNode } from "react";
+import { StoreProvider } from "@/components/store";
+import { Header, Footer } from "@/components/shell";
+import "./globals.css";
+const origin = process.env.NEXT_PUBLIC_SITE_URL;
+export const metadata: Metadata = {
+  ...(origin ? { metadataBase: new URL(origin) } : {}),
+  title: {
+    default: "Saphry — Cloud infrastructure for your next build",
+    template: "%s | Saphry",
+  },
+  description:
+    "Compare cloud computing, AI API services, GPU infrastructure, hosting, and authorized account setup consulting across leading cloud platforms.",
+  openGraph: {
+    type: "website",
+    siteName: "Saphry",
+    title: "Saphry — Cloud infrastructure for your next build",
+    description: "Find cloud services that fit the way you build.",
+    images: [
+      {
+        url: "/share.png",
+        width: 1200,
+        height: 630,
+        alt: "Saphry cloud infrastructure marketplace",
+      },
+    ],
+  },
+  twitter: { card: "summary_large_image" },
+  icons: { icon: "/icon.svg" },
+  other: { "page-type": "software", "site-kind": "software" },
+};
+export const viewport: Viewport = {
+  themeColor: "#080b12",
+  colorScheme: "dark",
+};
+export default function RootLayout({ children }: { children: ReactNode }) {
+  return (
+    <html
+      lang="en"
+      data-type="software"
+      data-radius="soft"
+      data-buttons="solid"
+      data-motion="on"
+    >
+      <head>
+        <link rel="stylesheet" href="/assets/motion/motion.css" />
+        <link
+          rel="stylesheet"
+          href="/assets/moments/pinned-chapters/moment.css"
+        />
+      </head>
+      <body>
+        <StoreProvider>
+          <Header />
+          <main id="main" tabIndex={-1}>
+            {children}
+          </main>
+          <Footer />
+        </StoreProvider>
+      </body>
+    </html>
+  );
+}
