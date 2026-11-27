@@ -9,3 +9,6 @@ shots/
 .taste-skill/*profile*/
 .taste-skill/consistency/
 .taste-skill/gate/
+
+playwright-report/
+test-results/

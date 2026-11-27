@@ -1,24 +1,18 @@
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/system.css">
-<link rel="stylesheet" href="assets/ui/cards.css">
-<link rel="stylesheet" href="assets/motion/motion.css">
-<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
-<link rel="stylesheet" href="assets/layout/layout.css">
-<link rel="stylesheet" href="assets/icons/icon.css">
-<!-- <html lang="en" data-radius="soft">; keep this <style> after the links: layout.css resets --ly-scale -->
-<style>
+/* Temporal Resonance Array: see DESIGN.md. Geometry and motion stay in their existing styles. */
 :root {
-  --p-bg: #080b12; --p-surface: #101827; --p-ink: #e5e9f2; --p-muted: #9aa8bc;
-  --p-accent: #4785ff; --p-accent-ink: #080b12; --p-action: #4785ff; --p-action-ink: #080b12;
-  --p-inv-bg: #e5e9f2; --p-inv-surface: #d3d7e0; --p-inv-ink: #080b12; --p-inv-muted: #51555d;
-  --p-inv-accent: #080b12; --p-inv-accent-ink: #e5e9f2; --p-inv-action: #080b12; --p-inv-action-ink: #e5e9f2;
-  --font-display: "Outfit", system-ui, sans-serif;
-  --font-text: "Outfit", system-ui, sans-serif;
-  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --display-weight: 400;
-  --display-tracking: -0.03em;
-  --display-tracking-xl: -0.04em;
+  --p-bg: #000000;
+  --p-surface: #1a1c23;
+  --p-ink: #ffffff;
+  --p-muted: #a1a1aa;
+  --p-accent: #ff7e00;
+  --p-accent-ink: #000000;
+  --p-action: #ff7e00;
+  --p-action-ink: #000000;
+  --temporal-cyan: #00f0ff;
+  --line: #2a2d38;
+  --font-display: "Inter", Outfit, system-ui, sans-serif;
+  --font-text: Outfit, system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+  --temporal-card-radius: 32px;
+  --temporal-control-radius: 32px;
 }
-</style>

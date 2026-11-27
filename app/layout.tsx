@@ -3,6 +3,8 @@ import type { ReactNode } from "react";
 import { StoreProvider } from "@/components/store";
 import { Header, Footer } from "@/components/shell";
 import "./globals.css";
+import "@/styles/animations/motion.css";
+import "@/styles/animations/pinned-chapters.css";
 const origin = process.env.NEXT_PUBLIC_SITE_URL;
 export const metadata: Metadata = {
   ...(origin ? { metadataBase: new URL(origin) } : {}),
@@ -31,7 +33,7 @@ export const metadata: Metadata = {
   other: { "page-type": "software", "site-kind": "software" },
 };
 export const viewport: Viewport = {
-  themeColor: "#080b12",
+  themeColor: "#000000",
   colorScheme: "dark",
 };
 export default function RootLayout({ children }: { children: ReactNode }) {
@@ -43,13 +45,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       data-buttons="solid"
       data-motion="on"
     >
-      <head>
-        <link rel="stylesheet" href="/assets/motion/motion.css" />
-        <link
-          rel="stylesheet"
-          href="/assets/moments/pinned-chapters/moment.css"
-        />
-      </head>
       <body>
         <StoreProvider>
           <Header />

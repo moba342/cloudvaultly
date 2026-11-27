@@ -30,9 +30,11 @@ export function Logo() {
 }
 export function Header() {
   useEffect(() => {
-    import(/* webpackIgnore: true */ String("/assets/motion/motion.js"))
+    import("@/lib/animations/vendor/motion.mjs")
       .then((module) => module.refresh())
-      .catch(() => {});
+      .catch((error: unknown) => {
+        console.error("Could not initialize the motion layer", error);
+      });
   }, []);
   const pathname = usePathname();
   const { lines, compare } = useStore();

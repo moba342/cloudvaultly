@@ -42,9 +42,9 @@ export function Infrastructure() {
       >
         <defs>
           <linearGradient id="circuit" x1="0" y1="0" x2="500" y2="500">
-            <stop stopColor="#163968" />
-            <stop offset=".5" stopColor="#6AA2FF" />
-            <stop offset="1" stopColor="#193860" />
+            <stop stopColor="#16444a" />
+            <stop offset=".5" stopColor="#00F0FF" />
+            <stop offset="1" stopColor="#183b40" />
           </linearGradient>
         </defs>
         <path
@@ -54,7 +54,7 @@ export function Infrastructure() {
         />
         <path
           d="M80 125H205V205H280M515 150H425V220H365M75 385H175V325H280"
-          stroke="#254775"
+          stroke="#28545a"
           strokeWidth=".5"
         />
         {[
@@ -65,7 +65,7 @@ export function Infrastructure() {
           [300, 80],
           [300, 440],
         ].map(([x, y], i) => (
-          <circle key={i} cx={x} cy={y} r="3" fill="#709FFF" />
+          <circle key={i} cx={x} cy={y} r="3" fill="#00F0FF" />
         ))}
       </svg>
       <div className="infra-platform">
@@ -349,13 +349,17 @@ function Process() {
     const host = root.current;
     let instance: { destroy?: () => void } | undefined;
     let active = true;
-    import(/* webpackIgnore: true */ String("/assets/moments/moments.js"))
+    import("@/lib/animations/pinned-chapters")
       .then(async (module) => {
         if (!active || !host) return;
-        instance = await module.mount(host);
+        instance = module.mountPinnedChapters(host);
         if (!active) instance?.destroy?.();
       })
-      .catch(() => {});
+      .catch((error: unknown) => {
+        if (!active || !host) return;
+        host.classList.add("mo-safe");
+        console.error("Could not initialize pinned-chapters animation", error);
+      });
     return () => {
       active = false;
       instance?.destroy?.();
