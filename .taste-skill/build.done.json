@@ -4,8 +4,8 @@
  "root": "out",
  "kind": "software",
  "category": "cloud infrastructure marketplace",
- "primary": "Browse services",
+ "primary": "Browse products",
  "rounds": 3,
- "start": "2026-11-27T19:03:16.595Z",
+ "start": "2026-11-27T23:23:52.809Z",
  "by": "gate.mjs --start"
 }

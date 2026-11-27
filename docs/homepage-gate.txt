@@ -1,0 +1,239 @@
+gate: checking out/index.html (software); this takes a few minutes on a CPU Chrome
+gate: 78 FAIL open
+  FAIL flush            main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)  [1440, 390]
+       its last line sits 0px above the lower edge of section.hero, where the ground changes to section#marketplace
+       fix: give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)
+  FAIL spill            div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-unit:nth-of-type(2  [1440, 390]
+       runs 55px past the bottom edge of the panel it sits on (div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-top)
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL spill            div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-unit:nth-of-type(3  [1440, 390]
+       runs 55px past the bottom edge of the panel it sits on (div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-unit:nth-of-type(2))
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL spill            div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-unit:nth-of-type(4  [1440, 390]
+       runs 55px past the bottom edge of the panel it sits on (div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-unit:nth-of-type(3))
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL spill            div.wrap > div.hero-grid > div.hero-art.hero__art > a.infra-floating "YOUR NEXT DEPLOYMENT  [1440, 390]
+       runs 63px past the right edge of the panel it sits on (div.hero-grid > div.hero-art.hero__art > div.infrastructure > div.infra-platform)
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL no-visual        section#marketplace-value "More clarity. Less cloud guesswork."  [1440, 390]
+       no picture, effect or mock in this section; a feature section needs a visual
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL card-layout      section#marketplace > div.wrap > div.product-grid "AWS Availability unverified AWS cloud c  [1440, 390]
+       24 of 24 cards drawn one way (one panel, ground, placement and fragment): copies of one card
+       fix: a card layout at most twice on a page: build the other sections another way
+  FAIL button-styles    div.hero-grid > div.hero-copy.hero__text > div.hero-actions > a.btn.primary "Browse produc  [1440]
+       one button style (pill, fill #ff7e00, outline #ff9b3d) with labels in 2 sizes: 11, 14px ("Browse products", "Add to Cart")
+       fix: one primary and one secondary button: one shape, one height per size, one label size
+  FAIL copy-headings    h2#marketplace-title "Your next configuration starts here."  [1440]
+       "Your next configuration starts here." names no product, part, place or section (5 headings like it; at most one brand line per page) (and 4 more like it: "Choose the capacity you ", "Built around a considere", "Real opt
+       fix: name the thing in every heading: the product, a part, the place or a section noun
+  FAIL heading-scale    article.product-card.card:nth-of-type(1) > div.product-info.KGiHjG_productBody > div.KGiHj  [1440, 390]
+       an h3 at 21px, as large as the smallest h2 (16px) or larger (and 2 more like it: "Azure AI & API services", "GPU infrastructure")
+       fix: size headings by level: the h1 largest, one size per level, each level below the one above
+  FAIL heading-scale    h2#closing-title "Find your cloud. Make your next move."  [1440, 390]
+       h2 headings in 4 sizes, 16px ("Real options. Counted, n") to 64px (x4.00)
+       fix: size headings by level: the h1 largest, one size per level, each level below the one above
+  FAIL heading-scale    div.wrap > div.KGiHjG_metrics > div:nth-of-type(1) > strong "13"  [1440, 390]
+       the figure "13" is set at 64px, larger than the section headings (h2 48px); 3 more like it
+       fix: set figures at the h2 size or under: a stat reads as data, not as the heading
+  FAIL off-grid         div.hero-grid > div.hero-copy.hero__text > div.hero-assurance > span "Clear scope. Transpa  [1440, 390]
+       left edge at 124px, 24px off the page margin at 100px (47 elements, like a.btn.primary)
+       fix: move it onto the page margin, or the column edge its section uses
+  FAIL off-grid         div.wrap > div.KGiHjG_reachLayout > div.KGiHjG_providerField > p.KGiHjG_reachNote "Platfor  [1440]
+       left edge at 919.5px, 6.5px off a common edge of its section at 926px (4 elements, like a.KGiHjG_providerTile:nth-of-type(11))
+       fix: move it onto the page margin, or the column edge its section uses
+  FAIL tilt             div.hero-grid > div.hero-art.hero__art > div.infrastructure > div.infra-grid  [1440, 390]
+       turned in 3D
+       fix: set it straight
+  FAIL tilt             div.hero-grid > div.hero-art.hero__art > div.infrastructure > div.infra-platform  [1440, 390]
+       skewed 30.0°
+       fix: set it straight
+  FAIL tilt             div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-top "COMPUTE"  [1440]
+       skewed -8.0°
+       fix: set it straight
+  FAIL effect-kind      main#main > div.KGiHjG_home > section.process-section.section  [1440]
+       1 [data-moment] mark that never runs: pinned-chapters on main#main > div.KGiHjG_home > section.process-section.section (assets/moments/pinned-chapters/moment.js was never loaded); a moment is judged as one only when it r
+       fix: load assets/moments/moments.js (system.js does it for a page with [data-moment]) and keep the dealt id, or take the data-moment mark off the section
+  FAIL motion-layer     html[data-motion]  [1440]
+       the page marks <html data-motion> but motion.css is not loaded: buttons, links, cards and photos answer nothing on hover
+       fix: link assets/motion/motion.css after cards.css and keep data-motion on <html> (both, or neither)
+  FAIL hero-enter       main#main > section.hero  [1440]
+       the hero does not enter on load: no head line setting html.m-enter (motion.md, The hero's entrance)
+       fix: put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter
+  FAIL section-height   main#main > div.KGiHjG_home "THE PRODUCT COLLECTIONYour next configur"  [1440]
+       the scene's section is 12941px tall (14.4 screens), 11141px over two screens (1800px): every section after the hero is one screen or two, 2px either way; a pinned scene is (hold + 1) screens tall, so write data-big-scene
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height   footer.site-footer "saphry.Cloud infrastructure.Considered f"  [1440]
+       the section is 445px tall (0.5 screens), 455px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-air      section#marketplace > div.wrap > div.catalog-tabs "All ProductsAWSMicrosoft AzureGoogle Cl  [1440]
+       a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)
+       fix: take the rule out: sections and their parts are parted by their ground and the air between them
+  FAIL section-air      section#marketplace-value "THE VALUE OF A CLEAR CHOICEMore clarity."  [1440]
+       a top border across 116% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)
+       fix: take the rule out: sections and their parts are parted by their ground and the air between them
+  FAIL section-air      section#home-faq "BEFORE YOU CHOOSEGood questions.Clear an"  [1440]
+       a top border across 116% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)
+       fix: take the rule out: sections and their parts are parted by their ground and the air between them
+  FAIL one-section      main#main > div.KGiHjG_home "THE PRODUCT COLLECTIONYour next configur"  [1440]
+       a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)
+       fix: put every block of <main> in a <section>, and give a band its own section instead of a ground inside one
+  FAIL one-section      section#catalog-at-a-glance "THE CATALOG, AT A GLANCEReal options. Co"  [1440]
+       a band: a box 100% of the section wide on a ground of its own that holds only text: the section's own ground is the band (SR-4)
+       fix: put every block of <main> in a <section>, and give a band its own section instead of a ground inside one
+  FAIL one-heading      h2#process-title "A cloud configurationthat fits your work"  [1440]
+       the section holds 9 h2 headings: one per section, first in its .wrap (SR-5)
+       fix: give each section one h2, first in its .wrap, and the hero only its h1
+  FAIL container-edges  a.skip-link "Skip to content"  [1440]
+       a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges  footer.site-footer "saphry.Cloud infrastructure.Considered f"  [1440]
+       a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 4 more like it: main#main > section.hero > div.hero-background-paths, "THE CLOUD, ON YOUR TERMS", "THE PRODUCT COLLECTION
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges  section#marketplace "THE PRODUCT COLLECTIONYour next configur"  [1440]
+       a box runs 0-1440px, outside the container lines of section 2 at 100-1340px: full width is for background layers and grounds only (SR-6)
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges  section#marketplace-value "THE VALUE OF A CLEAR CHOICEMore clarity."  [1440]
+       a box runs 0-1440px, outside the container lines of section 2 at 100-1340px: full width is for background layers and grounds only (and 6 more like it: "THE DETAILS THAT MATTERB", "THE CATALOG, AT A GLANCE", "YOUR CLOUD. 
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges  div.KGiHjG_faqList > details:nth-of-type(1) > summary > span "+"  [1440]
+       6 text blocks start on a left line at x 1328, 1228px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (also "+", "+", "+") (SR-6)
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL container-edges  h2#metrics-title "Real options. Counted, not claimed."  [1440]
+       the h2 starts 990px right of the container's left: every h1 and h2 starts on it, 2px either way (and 15 more like it: x 919, x 842, x 635) (SR-6)
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL container-edges  section#next-build > div.wrap > div.KGiHjG_closePanel > p.eyebrow "YOUR NEXT BUILD STARTS   [1440]
+       "YOUR NEXT BUILD STARTS WITH A CL" is set centred across 1182px, over half the 1240px container: text that wide is set left (and 8 more like it: "Find your cloud.Make you", "Explore the configuratio", "THE DETAILS THAT M
+       fix: set the text left (text-align: start)
+  FAIL container-edges  main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)  [1440]
+       a <svg> over half the container wide runs 0-1440px, not on the container's lines at 100-1340px (and 9 more like it: main#main > section.hero > div.hero-background-paths > svg:nth-of-type(2), "THE PRODUCT COLLECTIONYo", "
+       fix: run the picture or box from the container's left line to its right line, or put it in a row or a split
+  FAIL row-lines        section#marketplace > div.wrap > div.catalog-tabs "All ProductsAWSMicrosoft AzureGoogle Cl  [1440]
+       a sideways scroller: 849px of it hidden behind overflow-x: auto (SR-7)
+       fix: show every item inside the container, or stack them: no sideways scroller, no half-cut carousel
+  FAIL split-pair       section#marketplace-value > div.wrap > div.KGiHjG_valueLayout "THE VALUE OF A CLEAR CHOICE  [1440]
+       the two columns of the split start 47px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)
+       fix: top-align both columns of the split (align-items: start)
+  FAIL split-pair       section#provider-reach > div.wrap > div.KGiHjG_reachLayout "YOUR CLOUD. YOUR CHOICE.One ma  [1440]
+       the two columns of the split start 44px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)
+       fix: top-align both columns of the split (align-items: start)
+  FAIL split-pair       section#home-faq > div.wrap > div.KGiHjG_faqLayout "BEFORE YOU CHOOSEGood questions.Clear   [1440]
+       the split's columns are off the page's one pair of lines: its right column starts at x 656, the first split's at 732; its right column starts at x 656, on none of the split lines 627 (k=5), 732 (k=6), 837 (k=7) (SR-8)
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL empty-visual     div.catalog-tabs > button:nth-of-type(11) > span.provider-icon.aws > img "aws.svg"  [390]
+       the picture aws.svg never loaded: its frame shows empty
+       fix: make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame
+  FAIL empty-visual     div.catalog-tabs > button:nth-of-type(13) > span.provider-icon.ibm > img "ibm.svg"  [390]
+       the picture ibm.svg never loaded: its frame shows empty
+       fix: make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame
+  FAIL flush            section#next-build > div.wrap > div.KGiHjG_closePanel "YOUR NEXT BUILD STARTS WITH A CLEAR  [390]
+       its first line sits 0px under the top edge of section#next-build, where the ground changes
+       fix: give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)
+  FAIL row-gap          div.KGiHjG_reachLayout > div.KGiHjG_providerField > div.KGiHjG_providerTiles > a.KGiHjG_pr  [390]
+       fills 49% of its grid row and leaves 51% of it empty on the right
+       fix: fill the row at this width: span the columns, or stack the split
+  FAIL edge-left        section.hero.is-still div.hero-art.hero__art "INFRASTRUCTURE, CONNECTED 01 / C"  [1440]
+       starts at x 732; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       div.KGiHjG_home article.product-card.card "AWSAvailability unverifiedAWS cl"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        div.KGiHjG_home article.product-card.card "Google CloudAvailability unverif"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       div.KGiHjG_home article.product-card.card "AWSAvailability unverifiedCloud "  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        div.KGiHjG_home article.product-card.card "IBM CloudAvailability unverified"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       div.KGiHjG_home article.product-card.card "AWSAvailability unverifiedAWS vC"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        div.KGiHjG_home article.product-card.card "AWSAvailability unverifiedAWS Be"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       div.KGiHjG_home article.product-card.card "AzureAvailability unverifiedAzur"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        div.KGiHjG_home article.product-card.card "DODigitalOceanAvailability unver"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       div.KGiHjG_home article.product-card.card "Google CloudAvailability unverif"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        div.KGiHjG_home article.product-card.card "HZHetznerAvailability unverified"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       div.KGiHjG_home article.product-card.card "KAKamateraAvailability unverifie"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        div.KGiHjG_home article.product-card.card "OCOracle CloudAvailability unver"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       div.KGiHjG_home article.product-card.card "OVHOVHcloudAvailability unverifi"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        div.KGiHjG_home article.product-card.card "UPUpCloudAvailability unverified"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       div.KGiHjG_home article.product-card.card "IBM CloudAvailability unverified"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        div.KGiHjG_home article.product-card.card "VUVultrAvailability unverifiedVu"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home h3 "See the configuration price"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home p "Exact listed USD prices for pric"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home h3 "Choose the capacity you need"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home p "Review compute, credits, limits,"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home h3 "Know what the service includes"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home p "Check the technical scope and de"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home h3 "Configuration detail"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home p "Separate variations, technical f"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home h3 "Purchase transparency"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home p "Prepare a cart without sending c"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home h2 "Real options. Counted, not claim"  [1440]
+       starts at x 1089.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home p.KGiHjG_reachNote "Platform coverage, without a pro"  [1440]
+       starts at x 714.2; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home h3 "Compare AI configurations"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home p "Explore model-access labels, req"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home h3 "Keep requirements together"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        div.KGiHjG_home p "Collect selected configurations "  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL copy-two-fragment copy x5: "More clarity. Less cl...", "Real options. Counted...", "One marketp...
+       two-fragment headings "X. Y.": 5, budget 1 (a tic, not a device)
+       fix: spend it once where it lands hardest; give the other headings a plain label, a claim or the thing they name (references/copy-tells.md)
+  38 WARN (not blocking), first: cut-text div.mo-pc__visuals.frame > figure.mo-pc_; scroll-reveal main#main > div.KGiHjG_home > section.pr; pinned main#main > div.KGiHjG_home > section.pr; text-only section#home-faq "Good questions. Clear ; copy-headings article.product-card.card:nth-of-type(5)
+A FAIL you judge false: add {"check": "<id>", "target": "<its where, enough to name that one finding>", "reason": "<why, 12+ characters>"} to .taste-skill/waivers.json (one finding each, 5 at most, never for kit-edited or checker-gaming); it goes in your report. Never edit the kit's files or hide the page from the checker.
+GATE: FAIL 78 (round 1 of 3)

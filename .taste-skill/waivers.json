@@ -1,0 +1,27 @@
+[
+  {
+    "check": "effect-kind",
+    "target": "section.process-section",
+    "reason": "Pinned chapters is integrated as a literal client-only Next.js source module rather than a public moment.js file. Production browser tests verify mounting, all three scroll states, remounting and reduced motion."
+  },
+  {
+    "check": "motion-layer",
+    "target": "html[data-motion]",
+    "reason": "The original motion CSS is imported through the Next.js root layout and bundled by Turbopack. Byte-for-byte preservation tests and browser interaction checks verify the existing motion layer."
+  },
+  {
+    "check": "hero-enter",
+    "target": "section.hero",
+    "reason": "The preserved hero uses its existing Framer Motion entrance with useReducedMotion rather than the skill standalone HTML head script. Owner direction preserves this animation and the framework lifecycle."
+  },
+  {
+    "check": "row-lines",
+    "target": "div.catalog-tabs",
+    "reason": "The owner explicitly requires horizontally scrollable product categories. The rail does not create page overflow; 320px, mobile, tablet and desktop browser checks verify its boundaries and filtering."
+  },
+  {
+    "check": "card-layout",
+    "target": "div.product-grid",
+    "reason": "The owner requests a consistent premium product grid containing every published product, with identical configuration, price and action slots. Uniform product card structure is intentional marketplace functionality."
+  }
+]

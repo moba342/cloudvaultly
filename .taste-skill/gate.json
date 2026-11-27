@@ -1,33 +1,33 @@
 {
- "start": "2026-11-27T19:03:16.595Z",
+ "start": "2026-11-27T23:23:52.809Z",
  "round": 3,
  "idle": 0,
  "errors": 0,
  "status": "open",
  "history": [
   {
-   "at": "2026-11-27T19:30:55.719Z",
+   "at": "2026-11-27T23:32:10.128Z",
    "mode": "manual",
    "status": "fail",
-   "fails": 82,
+   "fails": 78,
    "round": 1,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-11-27T19:36:22.184Z",
+   "at": "2026-11-27T23:37:39.145Z",
    "mode": "manual",
    "status": "fail",
-   "fails": 50,
+   "fails": 92,
    "round": 2,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-11-27T19:40:56.989Z",
+   "at": "2026-11-27T23:42:02.394Z",
    "mode": "manual",
    "status": "open",
-   "fails": 45,
+   "fails": 85,
    "round": 3,
    "reused": false,
    "stopHookActive": false
@@ -40,35 +40,35 @@
   "root": "out",
   "kind": "software",
   "category": "cloud infrastructure marketplace",
-  "primary": "Browse services",
+  "primary": "Browse products",
   "rounds": 3,
-  "start": "2026-11-27T19:03:16.595Z",
+  "start": "2026-11-27T23:23:52.809Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "roundKey": "248343e4ff15c4e3:da39a3ee",
+ "roundKey": "48df5c3a4a13dc03:abe8e701",
  "roundFree": false,
  "idleFree": false,
  "blockKey": null,
- "fp": "248343e4ff15c4e3",
+ "fp": "48df5c3a4a13dc03",
  "page": "out/index.html",
  "found": {
   "fails": [
    {
-    "check": "empty-visual",
-    "where": "div.hero-grid > div.hero-art.hero__art > div.infrastructure > svg.circuit-lines",
-    "msg": "the picture shows nothing here: with it hidden the screen looks the same (the picture is there but invisible: faded out, clipped or covered), so the visitor sees only the ground behind it",
-    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "check": "flush",
+    "where": "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)",
+    "msg": "its last line sits 0px above the lower edge of section.hero, where the ground changes to section#marketplace",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
     "widths": [
      1440,
      390
     ],
     "from": "consistency",
     "ids": [
-     "empty-visual"
+     "flush"
     ],
     "wheres": [
-     "div.hero-grid > div.hero-art.hero__art > div.infrastructure > svg.circuit-lines"
+     "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)"
     ]
    },
    {
@@ -140,9 +140,26 @@
     ]
    },
    {
+    "check": "no-visual",
+    "where": "section#marketplace-value \"Clarity for your cloud investment.\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#marketplace-value \"Clarity for your cloud investment.\""
+    ]
+   },
+   {
     "check": "card-layout",
-    "where": "main#main > section.providers-section > div.wrap > div.provider-grid \"Amazon AWS Compute, hosting, and authori\"",
-    "msg": "4 of 4 cards drawn one way (one panel, ground, placement and fragment): copies of one card",
+    "where": "section#marketplace > div.wrap > div.product-grid \"AWS Availability unverified AWS vCPU Acc\"",
+    "msg": "24 of 24 cards drawn one way (one panel, ground, placement and fragment): copies of one card",
     "fix": "a card layout at most twice on a page: build the other sections another way",
     "widths": [
      1440,
@@ -153,13 +170,62 @@
      "card-layout"
     ],
     "wheres": [
-     "main#main > section.providers-section > div.wrap > div.provider-grid \"Amazon AWS Compute, hosting, and authori\""
+     "section#marketplace > div.wrap > div.product-grid \"AWS Availability unverified AWS vCPU Acc\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#marketplace-title \"Your next configuration starts here.\"",
+    "msg": "\"Your next configuration starts here.\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Choose the capacity you \", \"Built around a considere\", \"Trusted by Builders & In\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "h2#marketplace-title \"Your next configuration starts here.\""
+    ]
+   },
+   {
+    "check": "heading-scale",
+    "where": "h2#closing-title \"Your next build starts with the right cl\"",
+    "msg": "h2 headings in 4 sizes, 24px (\"Your cloud catalog in nu\") to 56px (x2.33)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "heading-scale"
+    ],
+    "wheres": [
+     "h2#closing-title \"Your next build starts with the right cl\""
+    ]
+   },
+   {
+    "check": "heading-scale",
+    "where": "div.wrap > div.KGiHjG_metrics > div:nth-of-type(1) > strong \"13\"",
+    "msg": "the figure \"13\" is set at 64px, larger than the section headings (h2 48px); 3 more like it",
+    "fix": "set figures at the h2 size or under: a stat reads as data, not as the heading",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "heading-scale"
+    ],
+    "wheres": [
+     "div.wrap > div.KGiHjG_metrics > div:nth-of-type(1) > strong \"13\""
     ]
    },
    {
     "check": "off-grid",
     "where": "div.hero-grid > div.hero-copy.hero__text > div.hero-assurance > span \"Clear scope. Transparent quotes. Custome\"",
-    "msg": "left edge at 124px, 24px off the page margin at 100px (28 elements, like a.btn.primary)",
+    "msg": "left edge at 124px, 24px off the page margin at 100px (47 elements, like a.btn.primary)",
     "fix": "move it onto the page margin, or the column edge its section uses",
     "widths": [
      1440,
@@ -171,6 +237,22 @@
     ],
     "wheres": [
      "div.hero-grid > div.hero-copy.hero__text > div.hero-assurance > span \"Clear scope. Transparent quotes. Custome\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "div.wrap > div.KGiHjG_reachLayout > div.KGiHjG_providerField > p.KGiHjG_reachNote \"Platform coverage, without a provider lo\"",
+    "msg": "left edge at 919.5px, 6.5px off a common edge of its section at 926px (4 elements, like a.KGiHjG_providerTile:nth-of-type(11))",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "div.wrap > div.KGiHjG_reachLayout > div.KGiHjG_providerField > p.KGiHjG_reachNote \"Platform coverage, without a provider lo\""
     ]
    },
    {
@@ -224,69 +306,83 @@
     ]
    },
    {
-    "check": "tilt",
-    "where": "div.product-grid > article.product-card.card:nth-of-type(1) > div.card-art > span.art-orbit.orbit-one",
-    "msg": "rotated -20.0° (and 8 more like it: span.art-orbit.orbit-three, div.art-core, span.art-orbit.orbit-one, span.art-orbit.orbit-three, ...)",
-    "fix": "set it straight",
-    "widths": [
-     1440,
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "tilt"
-    ],
-    "wheres": [
-     "div.product-grid > article.product-card.card:nth-of-type(1) > div.card-art > span.art-orbit.orbit-one"
-    ]
-   },
-   {
-    "check": "tilt",
-    "where": "div.product-grid > article.product-card.card:nth-of-type(1) > div.card-art > span.art-orbit.orbit-two",
-    "msg": "rotated 35.0° (and 2 more like it: span.art-orbit.orbit-two, span.art-orbit.orbit-two)",
-    "fix": "set it straight",
-    "widths": [
-     1440,
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "tilt"
-    ],
-    "wheres": [
-     "div.product-grid > article.product-card.card:nth-of-type(1) > div.card-art > span.art-orbit.orbit-two"
-    ]
-   },
-   {
-    "check": "section-gaps",
-    "where": "main#main > section.faq-section / main#main > section.closing-section",
-    "msg": "292px between these sections, +75% against the median 167px of gaps at a change of ground",
-    "fix": "use one gap between sections (all within 25% of each other)",
+    "check": "effect-kind",
+    "where": "main#main > section.process-section.section",
+    "msg": "1 [data-moment] mark that never runs: pinned-chapters on main#main > section.process-section.section (assets/moments/pinned-chapters/moment.js was never loaded); a moment is judged as one only when it runs",
+    "fix": "load assets/moments/moments.js (system.js does it for a page with [data-moment]) and keep the dealt id, or take the data-moment mark off the section",
     "widths": [
      1440
     ],
     "from": "consistency",
     "ids": [
-     "section-gaps"
+     "effect-kind"
     ],
     "wheres": [
-     "main#main > section.faq-section / main#main > section.closing-section"
+     "main#main > section.process-section.section"
     ]
    },
    {
-    "check": "empty-area",
-    "where": "main#main > section.closing-section \"Make room for your next build.\"",
-    "msg": "73% of the section is empty: 76% beside content that covers under half the container, in its 247px of rows (WARN over 35%, FAIL over 50%)",
-    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "check": "motion-layer",
+    "where": "html[data-motion]",
+    "msg": "the page marks <html data-motion> but motion.css is not loaded: buttons, links, cards and photos answer nothing on hover",
+    "fix": "link assets/motion/motion.css after cards.css and keep data-motion on <html> (both, or neither)",
     "widths": [
      1440
     ],
     "from": "consistency",
     "ids": [
-     "empty-area"
+     "motion-layer"
     ],
     "wheres": [
-     "main#main > section.closing-section \"Make room for your next build.\""
+     "html[data-motion]"
+    ]
+   },
+   {
+    "check": "section-tile",
+    "where": "section#marketplace-value \"Clarity for your cloud investment.\"",
+    "msg": "the section is 596px tall (0.66 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 516px of it and 304px of the next section, its heading \"Built around a considered deci\" on screen",
+    "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-tile"
+    ],
+    "wheres": [
+     "section#marketplace-value \"Clarity for your cloud investment.\""
+    ]
+   },
+   {
+    "check": "section-tile",
+    "where": "section#provider-reach \"Cloud platforms for the way you build.\"",
+    "msg": "the section is 690px tall (0.77 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 610px of it and 210px of the next section, its heading \"Trusted by Builders & Innovato\" on screen",
+    "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-tile"
+    ],
+    "wheres": [
+     "section#provider-reach \"Cloud platforms for the way you build.\""
+    ]
+   },
+   {
+    "check": "section-tile",
+    "where": "section#marketplace-trust \"Trusted by Builders & Innovators\"",
+    "msg": "the section is 989px tall (1.10 screens at 1440x900), not one screen or two: the screen one screen on from its top (scroll 12343px) shows 10px of it and 703px of the next section, its heading \"Good questions. Clear answers.\" on screen",
+    "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-tile"
+    ],
+    "wheres": [
+     "section#marketplace-trust \"Trusted by Builders & Innovators\""
     ]
    },
    {
@@ -307,27 +403,47 @@
    },
    {
     "check": "section-height",
-    "where": "main#main > section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMake room f\"",
-    "msg": "the section is 427px tall (0.5 screens), 473px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "where": "section#marketplace \"THE PRODUCT COLLECTIONYour next configur\"",
+    "msg": "the section is 6284px tall (7 screens), 4484px over two screens (1800px): every section after the hero is one screen or two, 2px either way (SR-2)",
     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
     "widths": [
-     1440
+     1440,
+     390
     ],
     "from": "consistency",
     "ids": [
-     "section-height"
+     "section-height",
+     "screen-height"
     ],
     "wheres": [
-     "main#main > section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMake room f\"",
-     "main#main > section.faq-section \"BEFORE YOU BUILDGood questions.Clear ans\"",
-     "main#main > section.providers-section \"YOUR CLOUD. YOUR CHOICE.Cloud platforms \"",
-     "main#main > section.process-section.section \"FROM IDEA TO INFRASTRUCTUREA better wayt\""
+     "section#marketplace \"THE PRODUCT COLLECTIONYour next configur\"",
+     "#marketplace section.marketplace-section.KGiHjG_home \"THE PRODUCT COLLECTIONYour next \""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#catalog-at-a-glance \"THE CATALOG, AT A GLANCEYour cloud catal\"",
+    "msg": "the section is 277px tall (0.3 screens), 623px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#catalog-at-a-glance \"THE CATALOG, AT A GLANCEYour cloud catal\"",
+     "#catalog-at-a-glance section.KGiHjG_metricsSection \"THE CATALOG, AT A GLANCEYour clo\""
     ]
    },
    {
     "check": "section-height",
     "where": "footer.site-footer \"saphry.Cloud infrastructure.Considered f\"",
-    "msg": "the section is 445px tall (0.5 screens), 455px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "msg": "the section is 445px tall (0.5 screens), 455px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 6 more like it: \"THE VALUE OF A CLEAR CHO\", \"YOUR CLOUD. YOUR CHOICE.\", \"YOUR NEXT BUILD STARTS W\") (SR-2)",
     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
     "widths": [
      1440
@@ -341,8 +457,28 @@
     ]
    },
    {
+    "check": "section-height",
+    "where": "section#next-build \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+    "msg": "the section starts at 13136px, 364px above the screen grid (15 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#next-build \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+     "#next-build section.KGiHjG_closing \"YOUR NEXT BUILD STARTS WITH A CL\""
+    ]
+   },
+   {
     "check": "section-air",
-    "where": "section#marketplace > div.wrap > div.catalog-tabs \"All services Cloud computing AI & APIs G\"",
+    "where": "section#marketplace > div.wrap > div.catalog-tabs \"All ProductsAWSMicrosoft AzureGoogle Clo\"",
     "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
     "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
     "widths": [
@@ -353,13 +489,33 @@
      "section-air"
     ],
     "wheres": [
-     "section#marketplace > div.wrap > div.catalog-tabs \"All services Cloud computing AI & APIs G\""
+     "section#marketplace > div.wrap > div.catalog-tabs \"All ProductsAWSMicrosoft AzureGoogle Clo\""
     ]
    },
    {
     "check": "one-section",
-    "where": "main#main > section.closing-section > div.wrap > h2 \"Make room for your next build.\"",
-    "msg": "the screen at scroll 4639px (the top of section 5) shows 225px of section 6 and the heading of section 6 whole and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "where": "section#next-build \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+    "msg": "the screen at scroll 13376px (the top of section 11) shows 376px of section 10 and the content of 2 sections, over 24px each beside section 11: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section",
+     "neighbour"
+    ],
+    "wheres": [
+     "section#next-build \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+     "section#next-build > div.wrap > div.KGiHjG_closePanel \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+     "#next-build section.KGiHjG_closing \"YOUR NEXT BUILD STARTS WITH A CL\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "h2#closing-title \"Your next buildstarts with the right clo\"",
+    "msg": "the screen at scroll 12600px (stride 14) shows 364px of section 10 and the heading of section 10 whole and the content of 2 sections, over 24px each beside section 9: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
     "widths": [
      1440
@@ -369,14 +525,13 @@
      "one-section"
     ],
     "wheres": [
-     "main#main > section.closing-section > div.wrap > h2 \"Make room for your next build.\"",
-     "main#main > section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMake room f\""
+     "h2#closing-title \"Your next buildstarts with the right clo\""
     ]
    },
    {
     "check": "one-section",
-    "where": "section#marketplace \"THE MARKETPLACEThe building blocks of yo\"",
-    "msg": "the screen at scroll 80px (the top of section 1) shows 80px of section 2 beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (and 2 more like it: scroll 1800px, scroll 2700px) (SR-4)",
+    "where": "section#marketplace-benefits > div.wrap > div.KGiHjG_heading > h2 \"Built around a considered decision.\"",
+    "msg": "the screen at scroll 9000px (stride 10) shows 320px of section 5 and the heading of section 5 whole and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (and 11 more like it: scroll 8984px, scroll 9900px, scroll 10800px) (SR-4)",
     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
     "widths": [
      1440
@@ -386,7 +541,23 @@
      "one-section"
     ],
     "wheres": [
-     "section#marketplace \"THE MARKETPLACEThe building blocks of yo\""
+     "section#marketplace-benefits > div.wrap > div.KGiHjG_heading > h2 \"Built around a considered decision.\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "section#marketplace-benefits > div.wrap > div.KGiHjG_heading > h2 \"Built around a considered decision.\"",
+    "msg": "headings of two sections show whole on one screen at 13 of 268 scroll positions (4.9%; at scroll 8900, 8950, 9000, 9050px), here with \"Clarity for yourcloud investment\": at most 3% on a desktop (SR-5)",
+    "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "section#marketplace-benefits > div.wrap > div.KGiHjG_heading > h2 \"Built around a considered decision.\""
     ]
    },
    {
@@ -408,7 +579,7 @@
    {
     "check": "container-edges",
     "where": "footer.site-footer \"saphry.Cloud infrastructure.Considered f\"",
-    "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 2 more like it: main#main > section.hero > div.hero-background-paths, \"THE CLOUD, ON YOUR TERMS\") (SR-6)",
     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
     "widths": [
      1440
@@ -423,24 +594,8 @@
    },
    {
     "check": "container-edges",
-    "where": "main#main > section.hero > div.wrap \"THE CLOUD, ON YOUR TERMS Cloud infrastru\"",
-    "msg": "the hero's .wrap holds 2 children, 0 of them .hero-text: one .hero-text and at most one strip (SR-6)",
-    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
-    "widths": [
-     1440
-    ],
-    "from": "consistency",
-    "ids": [
-     "container-edges"
-    ],
-    "wheres": [
-     "main#main > section.hero > div.wrap \"THE CLOUD, ON YOUR TERMS Cloud infrastru\""
-    ]
-   },
-   {
-    "check": "container-edges",
-    "where": "main#main > section.closing-section > div.wrap > p.eyebrow \"YOUR NEXT CHAPTER STARTS HERE\"",
-    "msg": "1 text block starts on a left line at x 624, 524px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (SR-6)",
+    "where": "div.KGiHjG_faqList > details:nth-of-type(1) > summary > span \"+\"",
+    "msg": "6 text blocks start on a left line at x 1328, 1228px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (also \"+\", \"+\", \"+\") (SR-6)",
     "fix": "start the text on the container's left, or on the one split line every split shares",
     "widths": [
      1440
@@ -450,13 +605,13 @@
      "container-edges"
     ],
     "wheres": [
-     "main#main > section.closing-section > div.wrap > p.eyebrow \"YOUR NEXT CHAPTER STARTS HERE\""
+     "div.KGiHjG_faqList > details:nth-of-type(1) > summary > span \"+\""
     ]
    },
    {
     "check": "container-edges",
-    "where": "main#main > section.closing-section > div.wrap > p:nth-of-type(2) \"Choose your services. Define your scope.\"",
-    "msg": "1 text block starts on a left line at x 542, 442px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (SR-6)",
+    "where": "h2#metrics-title \"Your cloud catalog in numbers.\"",
+    "msg": "the h2 starts 930px right of the container's left: every h1 and h2 starts on it, 2px either way (and 15 more like it: x 919, x 842, x 635) (SR-6)",
     "fix": "start the text on the container's left, or on the one split line every split shares",
     "widths": [
      1440
@@ -466,14 +621,14 @@
      "container-edges"
     ],
     "wheres": [
-     "main#main > section.closing-section > div.wrap > p:nth-of-type(2) \"Choose your services. Define your scope.\""
+     "h2#metrics-title \"Your cloud catalog in numbers.\""
     ]
    },
    {
     "check": "container-edges",
-    "where": "main#main > section.closing-section > div.wrap > h2 \"Make room for your next build.\"",
-    "msg": "1 text block starts on a left line at x 495, 395px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (and 3 more like it: \"Make room for your next \", x 207, x 126) (SR-6)",
-    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "where": "section#next-build > div.wrap > div.KGiHjG_closePanel > p.eyebrow \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+    "msg": "\"YOUR NEXT BUILD STARTS WITH A CL\" is set centred across 1182px, over half the 1240px container: text that wide is set left (SR-6)",
+    "fix": "set the text left (text-align: start)",
     "widths": [
      1440
     ],
@@ -482,7 +637,199 @@
      "container-edges"
     ],
     "wheres": [
-     "main#main > section.closing-section > div.wrap > h2 \"Make room for your next build.\""
+     "section#next-build > div.wrap > div.KGiHjG_closePanel > p.eyebrow \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "h2#closing-title \"Your next buildstarts with the right clo\"",
+    "msg": "\"Your next buildstarts with the r\" is set centred across 1182px, over half the 1240px container: text that wide is set left (and 7 more like it: \"Explore the configuratio\", \"THE DETAILS THAT MATTER\", \"Built around a considere\") (SR-6)",
+    "fix": "set the text left (text-align: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "h2#closing-title \"Your next buildstarts with the right clo\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)",
+    "msg": "a <svg> over half the container wide runs 0-1440px, not on the container's lines at 100-1340px (SR-6)",
+    "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)"
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(2)",
+    "msg": "a <svg> over half the container wide runs 0-1440px, not on the container's lines at 100-1340px (SR-6)",
+    "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(2)"
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#marketplace > div.wrap > div.catalog-tabs \"All ProductsAWSMicrosoft AzureGoogle Clo\"",
+    "msg": "a sideways scroller: 849px of it hidden behind overflow-x: auto (SR-7)",
+    "fix": "show every item inside the container, or stack them: no sideways scroller, no half-cut carousel",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#marketplace > div.wrap > div.catalog-tabs \"All ProductsAWSMicrosoft AzureGoogle Clo\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#marketplace-value > div.wrap > div.KGiHjG_valueLayout \"THE VALUE OF A CLEAR CHOICEClarity for y\"",
+    "msg": "the two columns of the split start 47px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#marketplace-value > div.wrap > div.KGiHjG_valueLayout \"THE VALUE OF A CLEAR CHOICEClarity for y\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#provider-reach > div.wrap > div.KGiHjG_reachLayout \"YOUR CLOUD. YOUR CHOICE.Cloud platforms \"",
+    "msg": "the two columns of the split start 44px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#provider-reach > div.wrap > div.KGiHjG_reachLayout \"YOUR CLOUD. YOUR CHOICE.Cloud platforms \""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#home-faq > div.wrap > div.KGiHjG_faqLayout \"BEFORE YOU CHOOSEGood questions.Clear an\"",
+    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 656, the first split's at 732; its right column starts at x 656, on none of the split lines 627 (k=5), 732 (k=6), 837 (k=7) (SR-8)",
+    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#home-faq > div.wrap > div.KGiHjG_faqLayout \"BEFORE YOU CHOOSEGood questions.Clear an\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "div.catalog-tabs > button:nth-of-type(11) > span.provider-icon.aws > img \"aws.svg\"",
+    "msg": "the picture aws.svg never loaded: its frame shows empty",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "div.catalog-tabs > button:nth-of-type(11) > span.provider-icon.aws > img \"aws.svg\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "div.catalog-tabs > button:nth-of-type(13) > span.provider-icon.ibm > img \"ibm.svg\"",
+    "msg": "the picture ibm.svg never loaded: its frame shows empty",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "div.catalog-tabs > button:nth-of-type(13) > span.provider-icon.ibm > img \"ibm.svg\""
+    ]
+   },
+   {
+    "check": "flush",
+    "where": "section#next-build > div.wrap > div.KGiHjG_closePanel \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+    "msg": "its first line sits 0px under the top edge of section#next-build, where the ground changes",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "flush"
+    ],
+    "wheres": [
+     "section#next-build > div.wrap > div.KGiHjG_closePanel \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\""
+    ]
+   },
+   {
+    "check": "row-gap",
+    "where": "div.KGiHjG_reachLayout > div.KGiHjG_providerField > div.KGiHjG_providerTiles > a.KGiHjG_providerTile:nth-of-type(13) \"VU Vultr\"",
+    "msg": "stretched alone across the last row (350px) while the 2 like it above are 170px",
+    "fix": "fill the row at this width: span the columns, or stack the split",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-gap"
+    ],
+    "wheres": [
+     "div.KGiHjG_reachLayout > div.KGiHjG_providerField > div.KGiHjG_providerTiles > a.KGiHjG_providerTile:nth-of-type(13) \"VU Vultr\""
+    ]
+   },
+   {
+    "check": "heading-scale",
+    "where": "h2#marketplace-title \"Your next configuration starts here.\"",
+    "msg": "h2 headings in 2 sizes, 22px (\"Your cloud catalog in nu\") to 32px (x1.45)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "heading-scale"
+    ],
+    "wheres": [
+     "h2#marketplace-title \"Your next configuration starts here.\""
     ]
    },
    {
@@ -503,8 +850,8 @@
    },
    {
     "check": "edge-right",
-    "where": "#marketplace article.product-card.card \"On requestCloud computingAWS clo\"",
-    "msg": "ends at x 500; the right line is 1340",
+    "where": "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS vC\"",
+    "msg": "ends at x 497.3; the right line is 1340",
     "fix": "end it on the .wrap right line",
     "widths": [
      1440
@@ -514,13 +861,13 @@
      "edge-right"
     ],
     "wheres": [
-     "#marketplace article.product-card.card \"On requestCloud computingAWS clo\""
+     "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS vC\""
     ]
    },
    {
     "check": "edge-left",
-    "where": "#marketplace article.product-card.card \"On requestGPU infrastructureGPU \"",
-    "msg": "starts at x 940; the lines are 100 and the column starts",
+    "where": "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS Be\"",
+    "msg": "starts at x 942.7; the lines are 100 and the column starts",
     "fix": "start it on the .wrap left line",
     "widths": [
      1440
@@ -530,13 +877,13 @@
      "edge-left"
     ],
     "wheres": [
-     "#marketplace article.product-card.card \"On requestGPU infrastructureGPU \""
+     "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS Be\""
     ]
    },
    {
     "check": "edge-right",
-    "where": "section.providers-section a.provider-card.card \"Amazon AWSCompute, hosting, and \"",
-    "msg": "ends at x 397.3; the right line is 1340",
+    "where": "#marketplace article.product-card.card \"AzureAvailability unverifiedAzur\"",
+    "msg": "ends at x 497.3; the right line is 1340",
     "fix": "end it on the .wrap right line",
     "widths": [
      1440
@@ -546,13 +893,13 @@
      "edge-right"
     ],
     "wheres": [
-     "section.providers-section a.provider-card.card \"Amazon AWSCompute, hosting, and \""
+     "#marketplace article.product-card.card \"AzureAvailability unverifiedAzur\""
     ]
    },
    {
     "check": "edge-left",
-    "where": "section.providers-section a.provider-card.card \"Microsoft AzureCloud infrastruct\"",
-    "msg": "starts at x 414.3; the lines are 100 and the column starts",
+    "where": "#marketplace article.product-card.card \"DODigitalOceanAvailability unver\"",
+    "msg": "starts at x 942.7; the lines are 100 and the column starts",
     "fix": "start it on the .wrap left line",
     "widths": [
      1440
@@ -562,13 +909,13 @@
      "edge-left"
     ],
     "wheres": [
-     "section.providers-section a.provider-card.card \"Microsoft AzureCloud infrastruct\""
+     "#marketplace article.product-card.card \"DODigitalOceanAvailability unver\""
     ]
    },
    {
     "check": "edge-right",
-    "where": "section.providers-section a.provider-card.card \"Microsoft AzureCloud infrastruct\"",
-    "msg": "ends at x 711.5; the right line is 1340",
+    "where": "#marketplace article.product-card.card \"Google CloudAvailability unverif\"",
+    "msg": "ends at x 497.3; the right line is 1340",
     "fix": "end it on the .wrap right line",
     "widths": [
      1440
@@ -578,13 +925,13 @@
      "edge-right"
     ],
     "wheres": [
-     "section.providers-section a.provider-card.card \"Microsoft AzureCloud infrastruct\""
+     "#marketplace article.product-card.card \"Google CloudAvailability unverif\""
     ]
    },
    {
     "check": "edge-left",
-    "where": "section.providers-section a.provider-card.card \"Google CloudCompute and AI infra\"",
-    "msg": "starts at x 728.5; the lines are 100 and the column starts",
+    "where": "#marketplace article.product-card.card \"HZHetznerAvailability unverified\"",
+    "msg": "starts at x 942.7; the lines are 100 and the column starts",
     "fix": "start it on the .wrap left line",
     "widths": [
      1440
@@ -594,13 +941,13 @@
      "edge-left"
     ],
     "wheres": [
-     "section.providers-section a.provider-card.card \"Google CloudCompute and AI infra\""
+     "#marketplace article.product-card.card \"HZHetznerAvailability unverified\""
     ]
    },
    {
     "check": "edge-right",
-    "where": "section.providers-section a.provider-card.card \"Google CloudCompute and AI infra\"",
-    "msg": "ends at x 1025.8; the right line is 1340",
+    "where": "#marketplace article.product-card.card \"KAKamateraAvailability unverifie\"",
+    "msg": "ends at x 497.3; the right line is 1340",
     "fix": "end it on the .wrap right line",
     "widths": [
      1440
@@ -610,13 +957,13 @@
      "edge-right"
     ],
     "wheres": [
-     "section.providers-section a.provider-card.card \"Google CloudCompute and AI infra\""
+     "#marketplace article.product-card.card \"KAKamateraAvailability unverifie\""
     ]
    },
    {
     "check": "edge-left",
-    "where": "section.providers-section a.provider-card.card \"IBM CloudInfrastructure selectio\"",
-    "msg": "starts at x 1042.8; the lines are 100 and the column starts",
+    "where": "#marketplace article.product-card.card \"OCOracle CloudAvailability unver\"",
+    "msg": "starts at x 942.7; the lines are 100 and the column starts",
     "fix": "start it on the .wrap left line",
     "widths": [
      1440
@@ -626,13 +973,29 @@
      "edge-left"
     ],
     "wheres": [
-     "section.providers-section a.provider-card.card \"IBM CloudInfrastructure selectio\""
+     "#marketplace article.product-card.card \"OCOracle CloudAvailability unver\""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "#marketplace article.product-card.card \"OVHOVHcloudAvailability unverifi\"",
+    "msg": "ends at x 497.3; the right line is 1340",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "#marketplace article.product-card.card \"OVHOVHcloudAvailability unverifi\""
     ]
    },
    {
     "check": "edge-left",
-    "where": "section.faq-section div.faq-list \"How does purchasing work?+Select\"",
-    "msg": "starts at x 732; the lines are 100 and the column starts",
+    "where": "#marketplace article.product-card.card \"UPUpCloudAvailability unverified\"",
+    "msg": "starts at x 942.7; the lines are 100 and the column starts",
     "fix": "start it on the .wrap left line",
     "widths": [
      1440
@@ -642,46 +1005,364 @@
      "edge-left"
     ],
     "wheres": [
-     "section.faq-section div.faq-list \"How does purchasing work?+Select\""
+     "#marketplace article.product-card.card \"UPUpCloudAvailability unverified\""
     ]
    },
    {
-    "check": "screen-height",
-    "where": "#marketplace section.marketplace-section \"THE MARKETPLACEThe building bloc\"",
-    "msg": "1039px, 1.27 screens; a section is exactly one or two (--h)",
-    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "check": "edge-right",
+    "where": "#marketplace article.product-card.card \"IBM CloudAvailability unverified\"",
+    "msg": "ends at x 497.3; the right line is 1340",
+    "fix": "end it on the .wrap right line",
     "widths": [
-     1440,
-     390
+     1440
     ],
     "from": "layout",
     "ids": [
-     "screen-height"
+     "edge-right"
     ],
     "wheres": [
-     "#marketplace section.marketplace-section \"THE MARKETPLACEThe building bloc\""
+     "#marketplace article.product-card.card \"IBM CloudAvailability unverified\""
     ]
    },
    {
-    "check": "screen-height",
-    "where": "section.providers-section section.providers-section \"YOUR CLOUD. YOUR CHOICE.Cloud pl\"",
-    "msg": "900px, 1.10 screens; a section is exactly one or two (--h)",
-    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "check": "edge-left",
+    "where": "#marketplace article.product-card.card \"VUVultrAvailability unverifiedVu\"",
+    "msg": "starts at x 942.7; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
     "widths": [
-     1440,
-     390
+     1440
     ],
     "from": "layout",
     "ids": [
-     "screen-height"
+     "edge-left"
     ],
     "wheres": [
-     "section.providers-section section.providers-section \"YOUR CLOUD. YOUR CHOICE.Cloud pl\""
+     "#marketplace article.product-card.card \"VUVultrAvailability unverifiedVu\""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS cl\"",
+    "msg": "ends at x 497.3; the right line is 1340",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS cl\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace article.product-card.card \"Google CloudAvailability unverif\"",
+    "msg": "starts at x 942.7; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace article.product-card.card \"Google CloudAvailability unverif\""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "#marketplace article.product-card.card \"AWSAvailability unverifiedCloud \"",
+    "msg": "ends at x 497.3; the right line is 1340",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "#marketplace article.product-card.card \"AWSAvailability unverifiedCloud \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace article.product-card.card \"IBM CloudAvailability unverified\"",
+    "msg": "starts at x 942.7; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace article.product-card.card \"IBM CloudAvailability unverified\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-value h3 \"See the configuration price\"",
+    "msg": "starts at x 842; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-value h3 \"See the configuration price\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-value p \"Exact listed USD prices for pric\"",
+    "msg": "starts at x 842; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-value p \"Exact listed USD prices for pric\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-value h3 \"Choose the capacity you need\"",
+    "msg": "starts at x 842; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-value h3 \"Choose the capacity you need\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-value p \"Review compute, credits, limits,\"",
+    "msg": "starts at x 842; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-value p \"Review compute, credits, limits,\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-value h3 \"Know what the service includes\"",
+    "msg": "starts at x 842; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-value h3 \"Know what the service includes\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-value p \"Check the technical scope and de\"",
+    "msg": "starts at x 842; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-value p \"Check the technical scope and de\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-benefits h3 \"Configuration detail\"",
+    "msg": "starts at x 131; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-benefits h3 \"Configuration detail\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-benefits p \"Separate variations, technical f\"",
+    "msg": "starts at x 131; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-benefits p \"Separate variations, technical f\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-benefits h3 \"Purchase transparency\"",
+    "msg": "starts at x 131; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-benefits h3 \"Purchase transparency\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-benefits p \"Prepare a cart without sending c\"",
+    "msg": "starts at x 131; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-benefits p \"Prepare a cart without sending c\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#catalog-at-a-glance h2 \"Your cloud catalog in numbers.\"",
+    "msg": "starts at x 1029.8; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#catalog-at-a-glance h2 \"Your cloud catalog in numbers.\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#provider-reach p.KGiHjG_reachNote \"Platform coverage, without a pro\"",
+    "msg": "starts at x 714.2; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#provider-reach p.KGiHjG_reachNote \"Platform coverage, without a pro\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-trust h3 \"Compare AI configurations\"",
+    "msg": "starts at x 131; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-trust h3 \"Compare AI configurations\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-trust p \"Explore model-access labels, req\"",
+    "msg": "starts at x 131; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-trust p \"Explore model-access labels, req\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-trust h3 \"Keep requirements together\"",
+    "msg": "starts at x 131; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-trust h3 \"Keep requirements together\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#marketplace-trust p \"Collect selected configurations \"",
+    "msg": "starts at x 131; the lines are 100 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#marketplace-trust p \"Collect selected configurations \""
     ]
    },
    {
     "check": "screen-height",
-    "where": "section.process-section.section section.process-section.section \"FROM IDEA TO INFRASTRUCTUREA bet\"",
+    "where": "section.process-section.section section.process-section.section \"FIND THE RIGHT ACCOUNTA cloud co\"",
     "msg": "1800px, 2.20 screens; a section is exactly one or two (--h)",
     "fix": "make the section exactly one or two screens (--h: 1 or 2)",
     "widths": [
@@ -693,30 +1374,46 @@
      "screen-height"
     ],
     "wheres": [
-     "section.process-section.section section.process-section.section \"FROM IDEA TO INFRASTRUCTUREA bet\""
+     "section.process-section.section section.process-section.section \"FIND THE RIGHT ACCOUNTA cloud co\""
     ]
    },
    {
     "check": "screen-short",
-    "where": "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\"",
-    "msg": "675px tall; one screen under the nav is 820px",
+    "where": "#marketplace-value section.KGiHjG_section \"THE VALUE OF A CLEAR CHOICEClari\"",
+    "msg": "596px tall; one screen under the nav is 820px",
     "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
     "widths": [
-     1440,
-     390
+     1440
     ],
     "from": "layout",
     "ids": [
-     "screen-short"
+     "screen-short",
+     "screen-height"
     ],
     "wheres": [
-     "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\""
+     "#marketplace-value section.KGiHjG_section \"THE VALUE OF A CLEAR CHOICEClari\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#marketplace-value section.KGiHjG_section \"THE VALUE OF A CLEAR CHOICEClari\"",
+    "msg": "framed, 54px of #marketplace-benefits section.KGiHjG_section.KGiHjG_surface \"THE DETAILS THAT MATTERBuilt aro\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#marketplace-value section.KGiHjG_section \"THE VALUE OF A CLEAR CHOICEClari\""
     ]
    },
    {
     "check": "screen-height",
-    "where": "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\"",
-    "msg": "675px, 0.82 screens; a section is exactly one or two (--h)",
+    "where": "#marketplace-benefits section.KGiHjG_section.KGiHjG_surface \"THE DETAILS THAT MATTERBuilt aro\"",
+    "msg": "897px, 1.09 screens; a section is exactly one or two (--h)",
     "fix": "make the section exactly one or two screens (--h: 1 or 2)",
     "widths": [
      1440,
@@ -727,13 +1424,13 @@
      "screen-height"
     ],
     "wheres": [
-     "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\""
+     "#marketplace-benefits section.KGiHjG_section.KGiHjG_surface \"THE DETAILS THAT MATTERBuilt aro\""
     ]
    },
    {
     "check": "neighbour",
-    "where": "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\"",
-    "msg": "framed, 35px of section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\" shows",
+    "where": "#catalog-at-a-glance section.KGiHjG_metricsSection \"THE CATALOG, AT A GLANCEYour clo\"",
+    "msg": "framed, 108px of #provider-reach section.KGiHjG_section.KGiHjG_reach \"YOUR CLOUD. YOUR CHOICE.Cloud pl\" shows",
     "fix": "keep the next section's heading and picture out of this screen",
     "widths": [
      1440,
@@ -744,30 +1441,47 @@
      "neighbour"
     ],
     "wheres": [
-     "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\""
+     "#catalog-at-a-glance section.KGiHjG_metricsSection \"THE CATALOG, AT A GLANCEYour clo\""
     ]
    },
    {
     "check": "screen-short",
-    "where": "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\"",
-    "msg": "427px tall; one screen under the nav is 820px",
+    "where": "#provider-reach section.KGiHjG_section.KGiHjG_reach \"YOUR CLOUD. YOUR CHOICE.Cloud pl\"",
+    "msg": "690px tall; one screen under the nav is 820px",
     "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "#provider-reach section.KGiHjG_section.KGiHjG_reach \"YOUR CLOUD. YOUR CHOICE.Cloud pl\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#provider-reach section.KGiHjG_section.KGiHjG_reach \"YOUR CLOUD. YOUR CHOICE.Cloud pl\"",
+    "msg": "framed, 16px of #marketplace-trust section.KGiHjG_section.KGiHjG_surface \"BUILT FOR YOUR KIND OF WORKTrust\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
     "widths": [
      1440,
      390
     ],
     "from": "layout",
     "ids": [
-     "screen-short"
+     "neighbour"
     ],
     "wheres": [
-     "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\""
+     "#provider-reach section.KGiHjG_section.KGiHjG_reach \"YOUR CLOUD. YOUR CHOICE.Cloud pl\""
     ]
    },
    {
     "check": "screen-height",
-    "where": "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\"",
-    "msg": "427px, 0.52 screens; a section is exactly one or two (--h)",
+    "where": "#marketplace-trust section.KGiHjG_section.KGiHjG_surface \"BUILT FOR YOUR KIND OF WORKTrust\"",
+    "msg": "989px, 1.21 screens; a section is exactly one or two (--h)",
     "fix": "make the section exactly one or two screens (--h: 1 or 2)",
     "widths": [
      1440,
@@ -778,32 +1492,48 @@
      "screen-height"
     ],
     "wheres": [
-     "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\""
+     "#marketplace-trust section.KGiHjG_section.KGiHjG_surface \"BUILT FOR YOUR KIND OF WORKTrust\""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "#home-faq section.KGiHjG_section.undefined \"BEFORE YOU CHOOSEGood questions.\"",
+    "msg": "703px tall; one screen under the nav is 820px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "#home-faq section.KGiHjG_section.undefined \"BEFORE YOU CHOOSEGood questions.\""
     ]
    },
    {
     "check": "neighbour",
-    "where": "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\"",
-    "msg": "framed, 393px of the footer shows",
+    "where": "#home-faq section.KGiHjG_section.undefined \"BEFORE YOU CHOOSEGood questions.\"",
+    "msg": "framed, 7px of #next-build section.KGiHjG_closing \"YOUR NEXT BUILD STARTS WITH A CL\" shows",
     "fix": "keep the next section's heading and picture out of this screen",
     "widths": [
-     1440,
-     390
+     1440
     ],
     "from": "layout",
     "ids": [
      "neighbour"
     ],
     "wheres": [
-     "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\""
+     "#home-faq section.KGiHjG_section.undefined \"BEFORE YOU CHOOSEGood questions.\""
     ]
    }
   ],
   "warns": [
    {
     "check": "cut-text",
-    "where": "div.mo-pc__visuals.frame > figure.mo-pc__visual:nth-of-type(1) > div.process-window > div.process-window-foot \"No payment before quote confirmation\"",
-    "msg": "cut 3px at the bottom by the overflow of div.wrap.mo-pc__grid > div.mo-pc__visuals.frame > figure.mo-pc__visual:nth-of-type(1) > div.process-window (inside a held section or scroll scene, whose motion --quick does not check) (and 1 more like it: \"No payment before quote \")",
+    "where": "div.mo-pc__visuals.frame > figure.mo-pc__visual:nth-of-type(2) > div.process-window > div.process-window-foot \"No payment before quote confirmation\"",
+    "msg": "cut 3px at the bottom by the overflow of div.wrap.mo-pc__grid > div.mo-pc__visuals.frame > figure.mo-pc__visual:nth-of-type(2) > div.process-window (inside a held section or scroll scene, whose motion --quick does not check) (and 1 more like it: \"No payment before quote \")",
     "fix": "give the text room: no overflow clipping a line, no line past its box",
     "widths": [
      1440
@@ -812,7 +1542,7 @@
    },
    {
     "check": "scroll-reveal",
-    "where": "main#main > section.process-section.section \"FROM IDEA TO INFRASTRUCTURE A better way\"",
+    "where": "main#main > section.process-section.section \"FIND THE RIGHT ACCOUNT A cloud configura\"",
     "msg": "starts \"border-left-color\" (0.3 s) the moment it is scrolled into view (an IntersectionObserver) on li.mo-pc__step:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
     "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
     "widths": [
@@ -822,7 +1552,7 @@
    },
    {
     "check": "pinned",
-    "where": "main#main > section.process-section.section > div.wrap.mo-pc__grid \"FROM IDEA TO INFRASTRUCTURE A better way\"",
+    "where": "main#main > section.process-section.section > div.wrap.mo-pc__grid \"FIND THE RIGHT ACCOUNT A cloud configura\"",
     "msg": "held on screen for 1 screen of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)",
     "fix": "let the section scroll with the page",
     "widths": [
@@ -831,19 +1561,8 @@
     "from": "consistency"
    },
    {
-    "check": "no-visual",
-    "where": "section#marketplace \"The building blocks of your next idea.\"",
-    "msg": "pictures, effects and mocks cover 16% of this section; a feature section needs a visual (about 25% or more)",
-    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
-    "widths": [
-     1440,
-     390
-    ],
-    "from": "consistency"
-   },
-   {
     "check": "text-only",
-    "where": "main#main > section.faq-section \"Good questions. Clear answers.\"",
+    "where": "section#home-faq \"Good questions. Clear answers.\"",
     "msg": "the section is only text: no picture, icon, mock or effect in it",
     "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
     "widths": [
@@ -854,8 +1573,8 @@
    },
    {
     "check": "copy-headings",
-    "where": "h2#marketplace-title \"The building blocks of your next idea.\"",
-    "msg": "\"The building blocks of your next idea.\" names no product, part, place or section (the one brand line a page may have)",
+    "where": "article.product-card.card:nth-of-type(1) > div.product-info.KGiHjG_productBody > div.KGiHjG_productTitle > h3 \"AWS vCPU Accounts\"",
+    "msg": "the card title \"AWS vCPU Accounts\" names no product, part, place or section (8 card titles like it) (and 7 more like it: \"Authorized account setup\", \"Configuration detail\", \"Purchase transparency\", \"Inspect the technical sc\", ...)",
     "fix": "name the thing in every heading: the product, a part, the place or a section noun",
     "widths": [
      1440
@@ -864,8 +1583,8 @@
    },
    {
     "check": "copy-buttons",
-    "where": "div.hero-grid > div.hero-copy.hero__text > div.hero-actions > a.btn.primary \"Browse services\"",
-    "msg": "\"Browse services\" does not start with a verb (book, buy, try, start, get, see...)",
+    "where": "div.hero-grid > div.hero-copy.hero__text > div.hero-actions > a.btn.primary \"Browse products\"",
+    "msg": "\"Browse products\" does not start with a verb (book, buy, try, start, get, see...) (and 10 more like it: \"AWS\", \"Azure\", \"DO DigitalOcean\", \"HZ Hetzner\", ...)",
     "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
     "widths": [
      1440
@@ -873,9 +1592,71 @@
     "from": "consistency"
    },
    {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "15 different button labels on the page (at most 10)",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "div.wrap > div.KGiHjG_metrics > div:nth-of-type(1) > strong \"13\"",
+    "msg": "figures in 2 sizes, 25, 64px (\"$15\" at 25px, \"13\" at 64px)",
+    "fix": "set the page's figures (stats, measures, prices) in one or two sizes",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "off-grid",
+    "where": "h2#metrics-title \"Your cloud catalog in numbers.\"",
+    "msg": "the section's heading starts at 1030px, 930px off the page margin (100px), and no other section starts there",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "col-edge",
+    "where": "section#home-faq > div.wrap > div.KGiHjG_faqLayout > div.KGiHjG_faqList \"How does purchasing work? + Are you affi\"",
+    "msg": "the second column starts at 4 places: 656px (section#home-faq), 714px (section#provider-reach), 732px (section.hero), 765px (section.process-section.section, section#marketplace-value)",
+    "fix": "start the second column of every split on the same one or two grid columns",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "body-size",
+    "where": "section#marketplace > div.wrap > p.KGiHjG_cartNote \"Your cart collects selected configuratio\"",
+    "msg": "3 of 4 paragraphs of running text are set under 16px (13, 14px)",
+    "fix": "set running text at 16px or more",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "section-gaps",
-    "where": "section#marketplace / main#main > section.providers-section",
-    "msg": "257px between these sections, -32% against the median 377px",
+    "where": "main#main > section.hero / section#marketplace",
+    "msg": "107px between these sections, -28% against the median 150px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#marketplace / main#main > section.process-section.section",
+    "msg": "361px between these sections, +40% against the median 258px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440
@@ -884,12 +1665,11 @@
    },
    {
     "check": "section-gaps",
-    "where": "main#main > section.faq-section / main#main > section.closing-section",
-    "msg": "uneven space at the edge of a band: 206px outside its edge, 86px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "where": "main#main > section.process-section.section / section#marketplace-value",
+    "msg": "uneven space at the edge of a band: 105px outside its edge, 195px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
-     1440,
-     390
+     1440
     ],
     "from": "consistency"
    },
@@ -905,10 +1685,10 @@
     "from": "consistency"
    },
    {
-    "check": "heading-align",
-    "where": "main#main > section.closing-section > div.wrap > h2 \"Make room for your next build.\"",
-    "msg": "3 section headings sit on the left, 1 centred: \"Make room for your next \"",
-    "fix": "set every section heading in one place: all on the left grid, or all centred",
+    "check": "stranded-action",
+    "where": "div.KGiHjG_reachLayout > div.KGiHjG_providerField > div.KGiHjG_providerTiles > a.KGiHjG_providerTile:nth-of-type(1) \"AWS\"",
+    "msg": "stands 324px down from the nearest text of its block (\"Platform coverage, without a p\") (and 5 more like it: \"Azure\", \"Google Cloud\", \"IBM Cloud\", \"DO DigitalOcean\", ...)",
+    "fix": "put the button under or beside the text it belongs to",
     "widths": [
      1440,
      390
@@ -927,8 +1707,8 @@
    },
    {
     "check": "copy-length",
-    "where": "main#main > section.faq-section \"Good questions. Clear answers.\"",
-    "msg": "3 sections over 90 words a screen outside the UI mocks (\"Good questions. Clear an\" 125, \"The building blocks of y\" 112, \"Cloud platforms you know\" 93); 79 words a screen across the page (566 words in 7.2 screens): a tech page says it in about 80 or fewer",
+    "where": "section#home-faq \"Good questions. Clear answers.\"",
+    "msg": "5 sections over 90 words a screen outside the UI mocks (\"Good questions. Clear an\" 176, \"Your next configuration \" 149, \"Trusted by Builders & In\" 145); 112 words a screen across the page (1909 words in 17.1 screens): a tech page says it in about 80 or fewer",
     "fix": "cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences",
     "widths": [
      1440
@@ -936,9 +1716,52 @@
     "from": "consistency"
    },
    {
+    "check": "photo-repeat",
+    "where": "div.product-grid > article.product-card.card:nth-of-type(19) > a.KGiHjG_art > img \"aws-vcpu-accounts.webp\"",
+    "msg": "the photograph aws-vcpu-accounts.webp is shown 2 times on the page: a picture the visitor has already seen",
+    "fix": "show each photograph once: a different picture of what this section names, or none",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-repeat",
+    "where": "div.product-grid > article.product-card.card:nth-of-type(23) > a.KGiHjG_art > img \"azure-accounts.webp\"",
+    "msg": "the photograph azure-accounts.webp is shown 2 times on the page: a picture the visitor has already seen",
+    "fix": "show each photograph once: a different picture of what this section names, or none",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-repeat",
+    "where": "div.product-grid > article.product-card.card:nth-of-type(20) > a.KGiHjG_art > img \"azure-gpt-ai-accounts.webp\"",
+    "msg": "the photograph azure-gpt-ai-accounts.webp is shown 2 times on the page: a picture the visitor has already seen",
+    "fix": "show each photograph once: a different picture of what this section names, or none",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "split-align",
+    "where": "section#provider-reach > div.wrap > div.KGiHjG_reachLayout \"Cloud platforms for the way you build.\"",
+    "msg": "the splits sit two ways: 2 to the top of the taller side (\"THE CLOUD, ON YOUR TER\", \"A cloud configuration \"); 1 to the middle of the taller side (\"Cloud platforms for th\")",
+    "fix": "set every split one way: the text to the top of its visual, or every one centred on it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "one-screen",
-    "where": "main#main > section.closing-section \"Make room for your next build.\"",
-    "msg": "1 section is shorter than the screen, so the next one's heading or picture shows with it: \"Make room for your next build.\" is 427px of the 820px under the nav, and \"Marketplace\" shows below it",
+    "where": "section#marketplace-value \"Clarity for your cloud investment.\"",
+    "msg": "2 sections are shorter than the screen, so the next one's heading or picture shows with them: \"Clarity for your cloud investment.\" is 596px of the 820px under the nav, and \"Built around a considered deci\" shows below it (\"Your next build star\")",
     "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
     "widths": [
      1440
@@ -957,10 +1780,10 @@
     "from": "consistency"
    },
    {
-    "check": "section-air",
-    "where": "main#main > section.faq-section \"BEFORE YOU BUILDGood questions.Clear ans\"",
-    "msg": "the content fills 42.5% of the section's height (287 of 675px): 55% or more (40% WARN) (SR-3)",
-    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "check": "empty-area",
+    "where": "section#next-build \"Your next build starts with the right cl\"",
+    "msg": "39% of the section is empty: 48px above its first content, 48px under its last (svg), 23% beside content that covers under half the container, in its 592px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
     "widths": [
      1440
     ],
@@ -968,19 +1791,9 @@
    },
    {
     "check": "section-air",
-    "where": "main#main > section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMake room f\"",
-    "msg": "the content fills 43% of the section's height (184 of 427px): 55% or more (40% WARN) (SR-3)",
+    "where": "section#next-build \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+    "msg": "the content fills 51.4% of the section's height (358 of 696px): 55% or more (40% WARN) (SR-3)",
     "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
-    "widths": [
-     1440
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "split-pair",
-    "where": "main#main > section.process-section.section > div.wrap.mo-pc__grid \"FROM IDEA TO INFRASTRUCTUREA better wayt\"",
-    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 765, the first split's at 732; its right column starts at x 765, on none of the split lines 627 (k=5), 732 (k=6), 837 (k=7) (it is in a scroll scene: told as a WARN) (SR-8)",
-    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
     "widths": [
      1440
     ],
@@ -988,8 +1801,8 @@
    },
    {
     "check": "tap-size",
-    "where": "section#marketplace > div.wrap > div.section-heading > a.text-link \"View all services\"",
-    "msg": "a 86x36px tap target: under the 44px a phone needs",
+    "where": "section#marketplace > div.wrap > div.section-heading > a.text-link \"Explore all products\"",
+    "msg": "a 132x36px tap target: under the 44px a phone needs",
     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
     "widths": [
      390,
@@ -999,8 +1812,8 @@
    },
    {
     "check": "tap-size",
-    "where": "article.product-card.card:nth-of-type(1) > div.product-info > h3 > a \"AWS cloud compute\"",
-    "msg": "a 193x26px tap target (and 1 more like it on this screen): under the 44px a phone needs",
+    "where": "div.product-info.KGiHjG_productBody > div.KGiHjG_productTitle > h3 > a \"AWS vCPU Accounts\"",
+    "msg": "a 181x26px tap target: under the 44px a phone needs",
     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
     "widths": [
      390,
@@ -1009,10 +1822,10 @@
     "from": "consistency"
    },
    {
-    "check": "heading-scale",
-    "where": "div.wrap > div.provider-grid > a.provider-card.card:nth-of-type(1) > h3 \"Amazon AWS\"",
-    "msg": "h3 headings in 3 sizes, 20px (\"Cloud accounts, set up t\") to 25px (x1.25)",
-    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "check": "cta",
+    "where": "section#marketplace-benefits \"Built around a considered decision.\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
     "widths": [
      390
     ],
@@ -1020,8 +1833,8 @@
    },
    {
     "check": "heading-scale",
-    "where": "div.product-grid > article.product-card.card:nth-of-type(1) > div.product-info > h3 \"AWS cloud compute\"",
-    "msg": "the h3s (24px) are only 1.25x smaller than the h2s (30px): one level a clear step (1.3x or more) below the other",
+    "where": "article.product-card.card:nth-of-type(1) > div.product-info.KGiHjG_productBody > div.KGiHjG_productTitle > h3 \"AWS vCPU Accounts\"",
+    "msg": "h3 headings in 4 sizes, 18px (\"See the configuration pr\") to 21px (x1.17)",
     "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
     "widths": [
      390
@@ -1033,6 +1846,46 @@
     "where": "div.wrap > div.hero-grid > div.hero-art.hero__art > a.infra-floating \"YOUR NEXT DEPLOYMENT Find your cloud con\"",
     "msg": "its right edge stops 11px short of the content's right edge (370px), which div.infrastructure reaches",
     "fix": "end it on the content's right edge, like the other blocks of its section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "body-size",
+    "where": "div.wrap > div.KGiHjG_valueLayout > div:nth-of-type(1) > p.KGiHjG_lead \"Put the configuration, the cost, and the\"",
+    "msg": "3 of 3 paragraphs of running text are set under 16px (14px)",
+    "fix": "set running text at 16px or more",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#catalog-at-a-glance / section#provider-reach",
+    "msg": "129px between these sections, +30% against the median 100px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-align",
+    "where": "h2#closing-title \"Your next build starts with the right cl\"",
+    "msg": "7 section headings sit on the left, 1 centred: \"Your next build starts w\"",
+    "fix": "set every section heading in one place: all on the left grid, or all centred",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "orphan",
+    "where": "div.wrap > div.section-heading > div > p:nth-of-type(2) \"Choose a platform. Explore the details. \"",
+    "msg": "its last line holds only \"fit.\"",
+    "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word",
     "widths": [
      390
     ],
@@ -1059,8 +1912,17 @@
     "from": "consistency"
    },
    {
+    "check": "copy-stat-strip",
+    "msg": "stat strip x1",
+    "fix": "a strip only of figures the brief gives (a price, hours, a count); otherwise put each number in the sentence it proves, or leave it out (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x1: \"13 / 24 / 81 / 68\"",
+    "exact": false
+   },
+   {
     "check": "copy-eyebrows",
-    "msg": "11 eyebrow or kicker labels",
+    "msg": "12 eyebrow or kicker labels",
     "fix": "one or two a page; a heading that names the thing needs no label over it (references/copy-tells.md)",
     "widths": [],
     "from": "copy",
@@ -1070,26 +1932,26 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 109,
-   "layout": 14
+   "consistency": 215,
+   "layout": 13
   }
  },
  "open": [
   {
-   "check": "empty-visual",
-   "where": "div.hero-grid > div.hero-art.hero__art > div.infrastructure > svg.circuit-lines",
-   "msg": "the picture shows nothing here: with it hidden the screen looks the same (the picture is there but invisible: faded out, clipped or covered), so the visitor sees only the ground behind it",
-   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "check": "flush",
+   "where": "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)",
+   "msg": "its last line sits 0px above the lower edge of section.hero, where the ground changes to section#marketplace",
+   "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
    "widths": [
     1440,
     390
    ],
    "from": "consistency",
    "ids": [
-    "empty-visual"
+    "flush"
    ],
    "wheres": [
-    "div.hero-grid > div.hero-art.hero__art > div.infrastructure > svg.circuit-lines"
+    "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)"
    ]
   },
   {
@@ -1161,26 +2023,75 @@
    ]
   },
   {
-   "check": "card-layout",
-   "where": "main#main > section.providers-section > div.wrap > div.provider-grid \"Amazon AWS Compute, hosting, and authori\"",
-   "msg": "4 of 4 cards drawn one way (one panel, ground, placement and fragment): copies of one card",
-   "fix": "a card layout at most twice on a page: build the other sections another way",
+   "check": "no-visual",
+   "where": "section#marketplace-value \"Clarity for your cloud investment.\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
    "widths": [
     1440,
     390
    ],
    "from": "consistency",
    "ids": [
-    "card-layout"
+    "no-visual"
    ],
    "wheres": [
-    "main#main > section.providers-section > div.wrap > div.provider-grid \"Amazon AWS Compute, hosting, and authori\""
+    "section#marketplace-value \"Clarity for your cloud investment.\""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "h2#marketplace-title \"Your next configuration starts here.\"",
+   "msg": "\"Your next configuration starts here.\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Choose the capacity you \", \"Built around a considere\", \"Trusted by Builders & In\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "h2#marketplace-title \"Your next configuration starts here.\""
+   ]
+  },
+  {
+   "check": "heading-scale",
+   "where": "h2#closing-title \"Your next build starts with the right cl\"",
+   "msg": "h2 headings in 4 sizes, 24px (\"Your cloud catalog in nu\") to 56px (x2.33)",
+   "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "heading-scale"
+   ],
+   "wheres": [
+    "h2#closing-title \"Your next build starts with the right cl\""
+   ]
+  },
+  {
+   "check": "heading-scale",
+   "where": "div.wrap > div.KGiHjG_metrics > div:nth-of-type(1) > strong \"13\"",
+   "msg": "the figure \"13\" is set at 64px, larger than the section headings (h2 48px); 3 more like it",
+   "fix": "set figures at the h2 size or under: a stat reads as data, not as the heading",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "heading-scale"
+   ],
+   "wheres": [
+    "div.wrap > div.KGiHjG_metrics > div:nth-of-type(1) > strong \"13\""
    ]
   },
   {
    "check": "off-grid",
    "where": "div.hero-grid > div.hero-copy.hero__text > div.hero-assurance > span \"Clear scope. Transparent quotes. Custome\"",
-   "msg": "left edge at 124px, 24px off the page margin at 100px (28 elements, like a.btn.primary)",
+   "msg": "left edge at 124px, 24px off the page margin at 100px (47 elements, like a.btn.primary)",
    "fix": "move it onto the page margin, or the column edge its section uses",
    "widths": [
     1440,
@@ -1192,6 +2103,22 @@
    ],
    "wheres": [
     "div.hero-grid > div.hero-copy.hero__text > div.hero-assurance > span \"Clear scope. Transparent quotes. Custome\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "div.wrap > div.KGiHjG_reachLayout > div.KGiHjG_providerField > p.KGiHjG_reachNote \"Platform coverage, without a provider lo\"",
+   "msg": "left edge at 919.5px, 6.5px off a common edge of its section at 926px (4 elements, like a.KGiHjG_providerTile:nth-of-type(11))",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "div.wrap > div.KGiHjG_reachLayout > div.KGiHjG_providerField > p.KGiHjG_reachNote \"Platform coverage, without a provider lo\""
    ]
   },
   {
@@ -1245,110 +2172,96 @@
    ]
   },
   {
-   "check": "tilt",
-   "where": "div.product-grid > article.product-card.card:nth-of-type(1) > div.card-art > span.art-orbit.orbit-one",
-   "msg": "rotated -20.0° (and 8 more like it: span.art-orbit.orbit-three, div.art-core, span.art-orbit.orbit-one, span.art-orbit.orbit-three, ...)",
-   "fix": "set it straight",
-   "widths": [
-    1440,
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "tilt"
-   ],
-   "wheres": [
-    "div.product-grid > article.product-card.card:nth-of-type(1) > div.card-art > span.art-orbit.orbit-one"
-   ]
-  },
-  {
-   "check": "tilt",
-   "where": "div.product-grid > article.product-card.card:nth-of-type(1) > div.card-art > span.art-orbit.orbit-two",
-   "msg": "rotated 35.0° (and 2 more like it: span.art-orbit.orbit-two, span.art-orbit.orbit-two)",
-   "fix": "set it straight",
-   "widths": [
-    1440,
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "tilt"
-   ],
-   "wheres": [
-    "div.product-grid > article.product-card.card:nth-of-type(1) > div.card-art > span.art-orbit.orbit-two"
-   ]
-  },
-  {
-   "check": "section-gaps",
-   "where": "main#main > section.faq-section / main#main > section.closing-section",
-   "msg": "292px between these sections, +75% against the median 167px of gaps at a change of ground",
-   "fix": "use one gap between sections (all within 25% of each other)",
+   "check": "section-tile",
+   "where": "section#marketplace-value \"Clarity for your cloud investment.\"",
+   "msg": "the section is 596px tall (0.66 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 516px of it and 304px of the next section, its heading \"Built around a considered deci\" on screen",
+   "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
    "widths": [
     1440
    ],
    "from": "consistency",
    "ids": [
-    "section-gaps"
+    "section-tile"
    ],
    "wheres": [
-    "main#main > section.faq-section / main#main > section.closing-section"
+    "section#marketplace-value \"Clarity for your cloud investment.\""
    ]
   },
   {
-   "check": "empty-area",
-   "where": "main#main > section.closing-section \"Make room for your next build.\"",
-   "msg": "73% of the section is empty: 76% beside content that covers under half the container, in its 247px of rows (WARN over 35%, FAIL over 50%)",
-   "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+   "check": "section-tile",
+   "where": "section#provider-reach \"Cloud platforms for the way you build.\"",
+   "msg": "the section is 690px tall (0.77 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 610px of it and 210px of the next section, its heading \"Trusted by Builders & Innovato\" on screen",
+   "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
    "widths": [
     1440
    ],
    "from": "consistency",
    "ids": [
-    "empty-area"
+    "section-tile"
    ],
    "wheres": [
-    "main#main > section.closing-section \"Make room for your next build.\""
+    "section#provider-reach \"Cloud platforms for the way you build.\""
    ]
   },
   {
-   "check": "hero-enter",
-   "where": "main#main > section.hero",
-   "msg": "the hero does not enter on load: no head line setting html.m-enter (motion.md, The hero's entrance)",
-   "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+   "check": "section-tile",
+   "where": "section#marketplace-trust \"Trusted by Builders & Innovators\"",
+   "msg": "the section is 989px tall (1.10 screens at 1440x900), not one screen or two: the screen one screen on from its top (scroll 12343px) shows 10px of it and 703px of the next section, its heading \"Good questions. Clear answers.\" on screen",
+   "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
    "widths": [
     1440
    ],
    "from": "consistency",
    "ids": [
-    "hero-enter"
+    "section-tile"
    ],
    "wheres": [
-    "main#main > section.hero"
+    "section#marketplace-trust \"Trusted by Builders & Innovators\""
    ]
   },
   {
    "check": "section-height",
-   "where": "main#main > section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMake room f\"",
-   "msg": "the section is 427px tall (0.5 screens), 473px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "where": "section#marketplace \"THE PRODUCT COLLECTIONYour next configur\"",
+   "msg": "the section is 6284px tall (7 screens), 4484px over two screens (1800px): every section after the hero is one screen or two, 2px either way (SR-2)",
    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
    "widths": [
-    1440
+    1440,
+    390
    ],
    "from": "consistency",
    "ids": [
-    "section-height"
+    "section-height",
+    "screen-height"
    ],
    "wheres": [
-    "main#main > section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMake room f\"",
-    "main#main > section.faq-section \"BEFORE YOU BUILDGood questions.Clear ans\"",
-    "main#main > section.providers-section \"YOUR CLOUD. YOUR CHOICE.Cloud platforms \"",
-    "main#main > section.process-section.section \"FROM IDEA TO INFRASTRUCTUREA better wayt\""
+    "section#marketplace \"THE PRODUCT COLLECTIONYour next configur\"",
+    "#marketplace section.marketplace-section.KGiHjG_home \"THE PRODUCT COLLECTIONYour next \""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#catalog-at-a-glance \"THE CATALOG, AT A GLANCEYour cloud catal\"",
+   "msg": "the section is 277px tall (0.3 screens), 623px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#catalog-at-a-glance \"THE CATALOG, AT A GLANCEYour cloud catal\"",
+    "#catalog-at-a-glance section.KGiHjG_metricsSection \"THE CATALOG, AT A GLANCEYour clo\""
    ]
   },
   {
    "check": "section-height",
    "where": "footer.site-footer \"saphry.Cloud infrastructure.Considered f\"",
-   "msg": "the section is 445px tall (0.5 screens), 455px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "msg": "the section is 445px tall (0.5 screens), 455px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 6 more like it: \"THE VALUE OF A CLEAR CHO\", \"YOUR CLOUD. YOUR CHOICE.\", \"YOUR NEXT BUILD STARTS W\") (SR-2)",
    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
    "widths": [
     1440
@@ -1362,8 +2275,28 @@
    ]
   },
   {
+   "check": "section-height",
+   "where": "section#next-build \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+   "msg": "the section starts at 13136px, 364px above the screen grid (15 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#next-build \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+    "#next-build section.KGiHjG_closing \"YOUR NEXT BUILD STARTS WITH A CL\""
+   ]
+  },
+  {
    "check": "section-air",
-   "where": "section#marketplace > div.wrap > div.catalog-tabs \"All services Cloud computing AI & APIs G\"",
+   "where": "section#marketplace > div.wrap > div.catalog-tabs \"All ProductsAWSMicrosoft AzureGoogle Clo\"",
    "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
    "widths": [
@@ -1374,13 +2307,33 @@
     "section-air"
    ],
    "wheres": [
-    "section#marketplace > div.wrap > div.catalog-tabs \"All services Cloud computing AI & APIs G\""
+    "section#marketplace > div.wrap > div.catalog-tabs \"All ProductsAWSMicrosoft AzureGoogle Clo\""
    ]
   },
   {
    "check": "one-section",
-   "where": "main#main > section.closing-section > div.wrap > h2 \"Make room for your next build.\"",
-   "msg": "the screen at scroll 4639px (the top of section 5) shows 225px of section 6 and the heading of section 6 whole and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "where": "section#next-build \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+   "msg": "the screen at scroll 13376px (the top of section 11) shows 376px of section 10 and the content of 2 sections, over 24px each beside section 11: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section",
+    "neighbour"
+   ],
+   "wheres": [
+    "section#next-build \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+    "section#next-build > div.wrap > div.KGiHjG_closePanel \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+    "#next-build section.KGiHjG_closing \"YOUR NEXT BUILD STARTS WITH A CL\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "h2#closing-title \"Your next buildstarts with the right clo\"",
+   "msg": "the screen at scroll 12600px (stride 14) shows 364px of section 10 and the heading of section 10 whole and the content of 2 sections, over 24px each beside section 9: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
    "widths": [
     1440
@@ -1390,14 +2343,13 @@
     "one-section"
    ],
    "wheres": [
-    "main#main > section.closing-section > div.wrap > h2 \"Make room for your next build.\"",
-    "main#main > section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMake room f\""
+    "h2#closing-title \"Your next buildstarts with the right clo\""
    ]
   },
   {
    "check": "one-section",
-   "where": "section#marketplace \"THE MARKETPLACEThe building blocks of yo\"",
-   "msg": "the screen at scroll 80px (the top of section 1) shows 80px of section 2 beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (and 2 more like it: scroll 1800px, scroll 2700px) (SR-4)",
+   "where": "section#marketplace-benefits > div.wrap > div.KGiHjG_heading > h2 \"Built around a considered decision.\"",
+   "msg": "the screen at scroll 9000px (stride 10) shows 320px of section 5 and the heading of section 5 whole and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (and 11 more like it: scroll 8984px, scroll 9900px, scroll 10800px) (SR-4)",
    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
    "widths": [
     1440
@@ -1407,7 +2359,23 @@
     "one-section"
    ],
    "wheres": [
-    "section#marketplace \"THE MARKETPLACEThe building blocks of yo\""
+    "section#marketplace-benefits > div.wrap > div.KGiHjG_heading > h2 \"Built around a considered decision.\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "section#marketplace-benefits > div.wrap > div.KGiHjG_heading > h2 \"Built around a considered decision.\"",
+   "msg": "headings of two sections show whole on one screen at 13 of 268 scroll positions (4.9%; at scroll 8900, 8950, 9000, 9050px), here with \"Clarity for yourcloud investment\": at most 3% on a desktop (SR-5)",
+   "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "section#marketplace-benefits > div.wrap > div.KGiHjG_heading > h2 \"Built around a considered decision.\""
    ]
   },
   {
@@ -1429,7 +2397,7 @@
   {
    "check": "container-edges",
    "where": "footer.site-footer \"saphry.Cloud infrastructure.Considered f\"",
-   "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 2 more like it: main#main > section.hero > div.hero-background-paths, \"THE CLOUD, ON YOUR TERMS\") (SR-6)",
    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
    "widths": [
     1440
@@ -1444,24 +2412,8 @@
   },
   {
    "check": "container-edges",
-   "where": "main#main > section.hero > div.wrap \"THE CLOUD, ON YOUR TERMS Cloud infrastru\"",
-   "msg": "the hero's .wrap holds 2 children, 0 of them .hero-text: one .hero-text and at most one strip (SR-6)",
-   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
-   "widths": [
-    1440
-   ],
-   "from": "consistency",
-   "ids": [
-    "container-edges"
-   ],
-   "wheres": [
-    "main#main > section.hero > div.wrap \"THE CLOUD, ON YOUR TERMS Cloud infrastru\""
-   ]
-  },
-  {
-   "check": "container-edges",
-   "where": "main#main > section.closing-section > div.wrap > p.eyebrow \"YOUR NEXT CHAPTER STARTS HERE\"",
-   "msg": "1 text block starts on a left line at x 624, 524px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (SR-6)",
+   "where": "div.KGiHjG_faqList > details:nth-of-type(1) > summary > span \"+\"",
+   "msg": "6 text blocks start on a left line at x 1328, 1228px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (also \"+\", \"+\", \"+\") (SR-6)",
    "fix": "start the text on the container's left, or on the one split line every split shares",
    "widths": [
     1440
@@ -1471,13 +2423,13 @@
     "container-edges"
    ],
    "wheres": [
-    "main#main > section.closing-section > div.wrap > p.eyebrow \"YOUR NEXT CHAPTER STARTS HERE\""
+    "div.KGiHjG_faqList > details:nth-of-type(1) > summary > span \"+\""
    ]
   },
   {
    "check": "container-edges",
-   "where": "main#main > section.closing-section > div.wrap > p:nth-of-type(2) \"Choose your services. Define your scope.\"",
-   "msg": "1 text block starts on a left line at x 542, 442px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (SR-6)",
+   "where": "h2#metrics-title \"Your cloud catalog in numbers.\"",
+   "msg": "the h2 starts 930px right of the container's left: every h1 and h2 starts on it, 2px either way (and 15 more like it: x 919, x 842, x 635) (SR-6)",
    "fix": "start the text on the container's left, or on the one split line every split shares",
    "widths": [
     1440
@@ -1487,14 +2439,14 @@
     "container-edges"
    ],
    "wheres": [
-    "main#main > section.closing-section > div.wrap > p:nth-of-type(2) \"Choose your services. Define your scope.\""
+    "h2#metrics-title \"Your cloud catalog in numbers.\""
    ]
   },
   {
    "check": "container-edges",
-   "where": "main#main > section.closing-section > div.wrap > h2 \"Make room for your next build.\"",
-   "msg": "1 text block starts on a left line at x 495, 395px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (and 3 more like it: \"Make room for your next \", x 207, x 126) (SR-6)",
-   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "where": "section#next-build > div.wrap > div.KGiHjG_closePanel > p.eyebrow \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+   "msg": "\"YOUR NEXT BUILD STARTS WITH A CL\" is set centred across 1182px, over half the 1240px container: text that wide is set left (SR-6)",
+   "fix": "set the text left (text-align: start)",
    "widths": [
     1440
    ],
@@ -1503,7 +2455,183 @@
     "container-edges"
    ],
    "wheres": [
-    "main#main > section.closing-section > div.wrap > h2 \"Make room for your next build.\""
+    "section#next-build > div.wrap > div.KGiHjG_closePanel > p.eyebrow \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "h2#closing-title \"Your next buildstarts with the right clo\"",
+   "msg": "\"Your next buildstarts with the r\" is set centred across 1182px, over half the 1240px container: text that wide is set left (and 7 more like it: \"Explore the configuratio\", \"THE DETAILS THAT MATTER\", \"Built around a considere\") (SR-6)",
+   "fix": "set the text left (text-align: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "h2#closing-title \"Your next buildstarts with the right clo\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)",
+   "msg": "a <svg> over half the container wide runs 0-1440px, not on the container's lines at 100-1340px (SR-6)",
+   "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)"
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(2)",
+   "msg": "a <svg> over half the container wide runs 0-1440px, not on the container's lines at 100-1340px (SR-6)",
+   "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "main#main > section.hero > div.hero-background-paths > svg:nth-of-type(2)"
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#marketplace-value > div.wrap > div.KGiHjG_valueLayout \"THE VALUE OF A CLEAR CHOICEClarity for y\"",
+   "msg": "the two columns of the split start 47px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#marketplace-value > div.wrap > div.KGiHjG_valueLayout \"THE VALUE OF A CLEAR CHOICEClarity for y\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#provider-reach > div.wrap > div.KGiHjG_reachLayout \"YOUR CLOUD. YOUR CHOICE.Cloud platforms \"",
+   "msg": "the two columns of the split start 44px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#provider-reach > div.wrap > div.KGiHjG_reachLayout \"YOUR CLOUD. YOUR CHOICE.Cloud platforms \""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#home-faq > div.wrap > div.KGiHjG_faqLayout \"BEFORE YOU CHOOSEGood questions.Clear an\"",
+   "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 656, the first split's at 732; its right column starts at x 656, on none of the split lines 627 (k=5), 732 (k=6), 837 (k=7) (SR-8)",
+   "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#home-faq > div.wrap > div.KGiHjG_faqLayout \"BEFORE YOU CHOOSEGood questions.Clear an\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "div.catalog-tabs > button:nth-of-type(11) > span.provider-icon.aws > img \"aws.svg\"",
+   "msg": "the picture aws.svg never loaded: its frame shows empty",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "div.catalog-tabs > button:nth-of-type(11) > span.provider-icon.aws > img \"aws.svg\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "div.catalog-tabs > button:nth-of-type(13) > span.provider-icon.ibm > img \"ibm.svg\"",
+   "msg": "the picture ibm.svg never loaded: its frame shows empty",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "div.catalog-tabs > button:nth-of-type(13) > span.provider-icon.ibm > img \"ibm.svg\""
+   ]
+  },
+  {
+   "check": "flush",
+   "where": "section#next-build > div.wrap > div.KGiHjG_closePanel \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\"",
+   "msg": "its first line sits 0px under the top edge of section#next-build, where the ground changes",
+   "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "flush"
+   ],
+   "wheres": [
+    "section#next-build > div.wrap > div.KGiHjG_closePanel \"YOUR NEXT BUILD STARTS WITH A CLEAR CHOI\""
+   ]
+  },
+  {
+   "check": "row-gap",
+   "where": "div.KGiHjG_reachLayout > div.KGiHjG_providerField > div.KGiHjG_providerTiles > a.KGiHjG_providerTile:nth-of-type(13) \"VU Vultr\"",
+   "msg": "stretched alone across the last row (350px) while the 2 like it above are 170px",
+   "fix": "fill the row at this width: span the columns, or stack the split",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-gap"
+   ],
+   "wheres": [
+    "div.KGiHjG_reachLayout > div.KGiHjG_providerField > div.KGiHjG_providerTiles > a.KGiHjG_providerTile:nth-of-type(13) \"VU Vultr\""
+   ]
+  },
+  {
+   "check": "heading-scale",
+   "where": "h2#marketplace-title \"Your next configuration starts here.\"",
+   "msg": "h2 headings in 2 sizes, 22px (\"Your cloud catalog in nu\") to 32px (x1.45)",
+   "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "heading-scale"
+   ],
+   "wheres": [
+    "h2#marketplace-title \"Your next configuration starts here.\""
    ]
   },
   {
@@ -1524,8 +2652,8 @@
   },
   {
    "check": "edge-right",
-   "where": "#marketplace article.product-card.card \"On requestCloud computingAWS clo\"",
-   "msg": "ends at x 500; the right line is 1340",
+   "where": "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS vC\"",
+   "msg": "ends at x 497.3; the right line is 1340",
    "fix": "end it on the .wrap right line",
    "widths": [
     1440
@@ -1535,13 +2663,13 @@
     "edge-right"
    ],
    "wheres": [
-    "#marketplace article.product-card.card \"On requestCloud computingAWS clo\""
+    "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS vC\""
    ]
   },
   {
    "check": "edge-left",
-   "where": "#marketplace article.product-card.card \"On requestGPU infrastructureGPU \"",
-   "msg": "starts at x 940; the lines are 100 and the column starts",
+   "where": "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS Be\"",
+   "msg": "starts at x 942.7; the lines are 100 and the column starts",
    "fix": "start it on the .wrap left line",
    "widths": [
     1440
@@ -1551,13 +2679,13 @@
     "edge-left"
    ],
    "wheres": [
-    "#marketplace article.product-card.card \"On requestGPU infrastructureGPU \""
+    "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS Be\""
    ]
   },
   {
    "check": "edge-right",
-   "where": "section.providers-section a.provider-card.card \"Amazon AWSCompute, hosting, and \"",
-   "msg": "ends at x 397.3; the right line is 1340",
+   "where": "#marketplace article.product-card.card \"AzureAvailability unverifiedAzur\"",
+   "msg": "ends at x 497.3; the right line is 1340",
    "fix": "end it on the .wrap right line",
    "widths": [
     1440
@@ -1567,13 +2695,13 @@
     "edge-right"
    ],
    "wheres": [
-    "section.providers-section a.provider-card.card \"Amazon AWSCompute, hosting, and \""
+    "#marketplace article.product-card.card \"AzureAvailability unverifiedAzur\""
    ]
   },
   {
    "check": "edge-left",
-   "where": "section.providers-section a.provider-card.card \"Microsoft AzureCloud infrastruct\"",
-   "msg": "starts at x 414.3; the lines are 100 and the column starts",
+   "where": "#marketplace article.product-card.card \"DODigitalOceanAvailability unver\"",
+   "msg": "starts at x 942.7; the lines are 100 and the column starts",
    "fix": "start it on the .wrap left line",
    "widths": [
     1440
@@ -1583,13 +2711,13 @@
     "edge-left"
    ],
    "wheres": [
-    "section.providers-section a.provider-card.card \"Microsoft AzureCloud infrastruct\""
+    "#marketplace article.product-card.card \"DODigitalOceanAvailability unver\""
    ]
   },
   {
    "check": "edge-right",
-   "where": "section.providers-section a.provider-card.card \"Microsoft AzureCloud infrastruct\"",
-   "msg": "ends at x 711.5; the right line is 1340",
+   "where": "#marketplace article.product-card.card \"Google CloudAvailability unverif\"",
+   "msg": "ends at x 497.3; the right line is 1340",
    "fix": "end it on the .wrap right line",
    "widths": [
     1440
@@ -1599,13 +2727,13 @@
     "edge-right"
    ],
    "wheres": [
-    "section.providers-section a.provider-card.card \"Microsoft AzureCloud infrastruct\""
+    "#marketplace article.product-card.card \"Google CloudAvailability unverif\""
    ]
   },
   {
    "check": "edge-left",
-   "where": "section.providers-section a.provider-card.card \"Google CloudCompute and AI infra\"",
-   "msg": "starts at x 728.5; the lines are 100 and the column starts",
+   "where": "#marketplace article.product-card.card \"HZHetznerAvailability unverified\"",
+   "msg": "starts at x 942.7; the lines are 100 and the column starts",
    "fix": "start it on the .wrap left line",
    "widths": [
     1440
@@ -1615,13 +2743,13 @@
     "edge-left"
    ],
    "wheres": [
-    "section.providers-section a.provider-card.card \"Google CloudCompute and AI infra\""
+    "#marketplace article.product-card.card \"HZHetznerAvailability unverified\""
    ]
   },
   {
    "check": "edge-right",
-   "where": "section.providers-section a.provider-card.card \"Google CloudCompute and AI infra\"",
-   "msg": "ends at x 1025.8; the right line is 1340",
+   "where": "#marketplace article.product-card.card \"KAKamateraAvailability unverifie\"",
+   "msg": "ends at x 497.3; the right line is 1340",
    "fix": "end it on the .wrap right line",
    "widths": [
     1440
@@ -1631,13 +2759,13 @@
     "edge-right"
    ],
    "wheres": [
-    "section.providers-section a.provider-card.card \"Google CloudCompute and AI infra\""
+    "#marketplace article.product-card.card \"KAKamateraAvailability unverifie\""
    ]
   },
   {
    "check": "edge-left",
-   "where": "section.providers-section a.provider-card.card \"IBM CloudInfrastructure selectio\"",
-   "msg": "starts at x 1042.8; the lines are 100 and the column starts",
+   "where": "#marketplace article.product-card.card \"OCOracle CloudAvailability unver\"",
+   "msg": "starts at x 942.7; the lines are 100 and the column starts",
    "fix": "start it on the .wrap left line",
    "widths": [
     1440
@@ -1647,13 +2775,29 @@
     "edge-left"
    ],
    "wheres": [
-    "section.providers-section a.provider-card.card \"IBM CloudInfrastructure selectio\""
+    "#marketplace article.product-card.card \"OCOracle CloudAvailability unver\""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "#marketplace article.product-card.card \"OVHOVHcloudAvailability unverifi\"",
+   "msg": "ends at x 497.3; the right line is 1340",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "#marketplace article.product-card.card \"OVHOVHcloudAvailability unverifi\""
    ]
   },
   {
    "check": "edge-left",
-   "where": "section.faq-section div.faq-list \"How does purchasing work?+Select\"",
-   "msg": "starts at x 732; the lines are 100 and the column starts",
+   "where": "#marketplace article.product-card.card \"UPUpCloudAvailability unverified\"",
+   "msg": "starts at x 942.7; the lines are 100 and the column starts",
    "fix": "start it on the .wrap left line",
    "widths": [
     1440
@@ -1663,46 +2807,364 @@
     "edge-left"
    ],
    "wheres": [
-    "section.faq-section div.faq-list \"How does purchasing work?+Select\""
+    "#marketplace article.product-card.card \"UPUpCloudAvailability unverified\""
    ]
   },
   {
-   "check": "screen-height",
-   "where": "#marketplace section.marketplace-section \"THE MARKETPLACEThe building bloc\"",
-   "msg": "1039px, 1.27 screens; a section is exactly one or two (--h)",
-   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "check": "edge-right",
+   "where": "#marketplace article.product-card.card \"IBM CloudAvailability unverified\"",
+   "msg": "ends at x 497.3; the right line is 1340",
+   "fix": "end it on the .wrap right line",
    "widths": [
-    1440,
-    390
+    1440
    ],
    "from": "layout",
    "ids": [
-    "screen-height"
+    "edge-right"
    ],
    "wheres": [
-    "#marketplace section.marketplace-section \"THE MARKETPLACEThe building bloc\""
+    "#marketplace article.product-card.card \"IBM CloudAvailability unverified\""
    ]
   },
   {
-   "check": "screen-height",
-   "where": "section.providers-section section.providers-section \"YOUR CLOUD. YOUR CHOICE.Cloud pl\"",
-   "msg": "900px, 1.10 screens; a section is exactly one or two (--h)",
-   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "check": "edge-left",
+   "where": "#marketplace article.product-card.card \"VUVultrAvailability unverifiedVu\"",
+   "msg": "starts at x 942.7; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
    "widths": [
-    1440,
-    390
+    1440
    ],
    "from": "layout",
    "ids": [
-    "screen-height"
+    "edge-left"
    ],
    "wheres": [
-    "section.providers-section section.providers-section \"YOUR CLOUD. YOUR CHOICE.Cloud pl\""
+    "#marketplace article.product-card.card \"VUVultrAvailability unverifiedVu\""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS cl\"",
+   "msg": "ends at x 497.3; the right line is 1340",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "#marketplace article.product-card.card \"AWSAvailability unverifiedAWS cl\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace article.product-card.card \"Google CloudAvailability unverif\"",
+   "msg": "starts at x 942.7; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace article.product-card.card \"Google CloudAvailability unverif\""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "#marketplace article.product-card.card \"AWSAvailability unverifiedCloud \"",
+   "msg": "ends at x 497.3; the right line is 1340",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "#marketplace article.product-card.card \"AWSAvailability unverifiedCloud \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace article.product-card.card \"IBM CloudAvailability unverified\"",
+   "msg": "starts at x 942.7; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace article.product-card.card \"IBM CloudAvailability unverified\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-value h3 \"See the configuration price\"",
+   "msg": "starts at x 842; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-value h3 \"See the configuration price\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-value p \"Exact listed USD prices for pric\"",
+   "msg": "starts at x 842; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-value p \"Exact listed USD prices for pric\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-value h3 \"Choose the capacity you need\"",
+   "msg": "starts at x 842; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-value h3 \"Choose the capacity you need\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-value p \"Review compute, credits, limits,\"",
+   "msg": "starts at x 842; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-value p \"Review compute, credits, limits,\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-value h3 \"Know what the service includes\"",
+   "msg": "starts at x 842; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-value h3 \"Know what the service includes\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-value p \"Check the technical scope and de\"",
+   "msg": "starts at x 842; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-value p \"Check the technical scope and de\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-benefits h3 \"Configuration detail\"",
+   "msg": "starts at x 131; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-benefits h3 \"Configuration detail\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-benefits p \"Separate variations, technical f\"",
+   "msg": "starts at x 131; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-benefits p \"Separate variations, technical f\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-benefits h3 \"Purchase transparency\"",
+   "msg": "starts at x 131; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-benefits h3 \"Purchase transparency\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-benefits p \"Prepare a cart without sending c\"",
+   "msg": "starts at x 131; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-benefits p \"Prepare a cart without sending c\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#catalog-at-a-glance h2 \"Your cloud catalog in numbers.\"",
+   "msg": "starts at x 1029.8; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#catalog-at-a-glance h2 \"Your cloud catalog in numbers.\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#provider-reach p.KGiHjG_reachNote \"Platform coverage, without a pro\"",
+   "msg": "starts at x 714.2; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#provider-reach p.KGiHjG_reachNote \"Platform coverage, without a pro\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-trust h3 \"Compare AI configurations\"",
+   "msg": "starts at x 131; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-trust h3 \"Compare AI configurations\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-trust p \"Explore model-access labels, req\"",
+   "msg": "starts at x 131; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-trust p \"Explore model-access labels, req\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-trust h3 \"Keep requirements together\"",
+   "msg": "starts at x 131; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-trust h3 \"Keep requirements together\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#marketplace-trust p \"Collect selected configurations \"",
+   "msg": "starts at x 131; the lines are 100 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#marketplace-trust p \"Collect selected configurations \""
    ]
   },
   {
    "check": "screen-height",
-   "where": "section.process-section.section section.process-section.section \"FROM IDEA TO INFRASTRUCTUREA bet\"",
+   "where": "section.process-section.section section.process-section.section \"FIND THE RIGHT ACCOUNTA cloud co\"",
    "msg": "1800px, 2.20 screens; a section is exactly one or two (--h)",
    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
    "widths": [
@@ -1714,30 +3176,46 @@
     "screen-height"
    ],
    "wheres": [
-    "section.process-section.section section.process-section.section \"FROM IDEA TO INFRASTRUCTUREA bet\""
+    "section.process-section.section section.process-section.section \"FIND THE RIGHT ACCOUNTA cloud co\""
    ]
   },
   {
    "check": "screen-short",
-   "where": "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\"",
-   "msg": "675px tall; one screen under the nav is 820px",
+   "where": "#marketplace-value section.KGiHjG_section \"THE VALUE OF A CLEAR CHOICEClari\"",
+   "msg": "596px tall; one screen under the nav is 820px",
    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
    "widths": [
-    1440,
-    390
+    1440
    ],
    "from": "layout",
    "ids": [
-    "screen-short"
+    "screen-short",
+    "screen-height"
    ],
    "wheres": [
-    "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\""
+    "#marketplace-value section.KGiHjG_section \"THE VALUE OF A CLEAR CHOICEClari\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#marketplace-value section.KGiHjG_section \"THE VALUE OF A CLEAR CHOICEClari\"",
+   "msg": "framed, 54px of #marketplace-benefits section.KGiHjG_section.KGiHjG_surface \"THE DETAILS THAT MATTERBuilt aro\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#marketplace-value section.KGiHjG_section \"THE VALUE OF A CLEAR CHOICEClari\""
    ]
   },
   {
    "check": "screen-height",
-   "where": "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\"",
-   "msg": "675px, 0.82 screens; a section is exactly one or two (--h)",
+   "where": "#marketplace-benefits section.KGiHjG_section.KGiHjG_surface \"THE DETAILS THAT MATTERBuilt aro\"",
+   "msg": "897px, 1.09 screens; a section is exactly one or two (--h)",
    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
    "widths": [
     1440,
@@ -1748,13 +3226,13 @@
     "screen-height"
    ],
    "wheres": [
-    "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\""
+    "#marketplace-benefits section.KGiHjG_section.KGiHjG_surface \"THE DETAILS THAT MATTERBuilt aro\""
    ]
   },
   {
    "check": "neighbour",
-   "where": "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\"",
-   "msg": "framed, 35px of section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\" shows",
+   "where": "#catalog-at-a-glance section.KGiHjG_metricsSection \"THE CATALOG, AT A GLANCEYour clo\"",
+   "msg": "framed, 108px of #provider-reach section.KGiHjG_section.KGiHjG_reach \"YOUR CLOUD. YOUR CHOICE.Cloud pl\" shows",
    "fix": "keep the next section's heading and picture out of this screen",
    "widths": [
     1440,
@@ -1765,30 +3243,47 @@
     "neighbour"
    ],
    "wheres": [
-    "section.faq-section section.faq-section \"BEFORE YOU BUILDGood questions.C\""
+    "#catalog-at-a-glance section.KGiHjG_metricsSection \"THE CATALOG, AT A GLANCEYour clo\""
    ]
   },
   {
    "check": "screen-short",
-   "where": "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\"",
-   "msg": "427px tall; one screen under the nav is 820px",
+   "where": "#provider-reach section.KGiHjG_section.KGiHjG_reach \"YOUR CLOUD. YOUR CHOICE.Cloud pl\"",
+   "msg": "690px tall; one screen under the nav is 820px",
    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "#provider-reach section.KGiHjG_section.KGiHjG_reach \"YOUR CLOUD. YOUR CHOICE.Cloud pl\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#provider-reach section.KGiHjG_section.KGiHjG_reach \"YOUR CLOUD. YOUR CHOICE.Cloud pl\"",
+   "msg": "framed, 16px of #marketplace-trust section.KGiHjG_section.KGiHjG_surface \"BUILT FOR YOUR KIND OF WORKTrust\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
    "widths": [
     1440,
     390
    ],
    "from": "layout",
    "ids": [
-    "screen-short"
+    "neighbour"
    ],
    "wheres": [
-    "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\""
+    "#provider-reach section.KGiHjG_section.KGiHjG_reach \"YOUR CLOUD. YOUR CHOICE.Cloud pl\""
    ]
   },
   {
    "check": "screen-height",
-   "where": "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\"",
-   "msg": "427px, 0.52 screens; a section is exactly one or two (--h)",
+   "where": "#marketplace-trust section.KGiHjG_section.KGiHjG_surface \"BUILT FOR YOUR KIND OF WORKTrust\"",
+   "msg": "989px, 1.21 screens; a section is exactly one or two (--h)",
    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
    "widths": [
     1440,
@@ -1799,29 +3294,132 @@
     "screen-height"
    ],
    "wheres": [
-    "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\""
+    "#marketplace-trust section.KGiHjG_section.KGiHjG_surface \"BUILT FOR YOUR KIND OF WORKTrust\""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "#home-faq section.KGiHjG_section.undefined \"BEFORE YOU CHOOSEGood questions.\"",
+   "msg": "703px tall; one screen under the nav is 820px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "#home-faq section.KGiHjG_section.undefined \"BEFORE YOU CHOOSEGood questions.\""
    ]
   },
   {
    "check": "neighbour",
-   "where": "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\"",
-   "msg": "framed, 393px of the footer shows",
+   "where": "#home-faq section.KGiHjG_section.undefined \"BEFORE YOU CHOOSEGood questions.\"",
+   "msg": "framed, 7px of #next-build section.KGiHjG_closing \"YOUR NEXT BUILD STARTS WITH A CL\" shows",
    "fix": "keep the next section's heading and picture out of this screen",
    "widths": [
-    1440,
-    390
+    1440
    ],
    "from": "layout",
    "ids": [
     "neighbour"
    ],
    "wheres": [
-    "section.closing-section section.closing-section \"YOUR NEXT CHAPTER STARTS HEREMak\""
+    "#home-faq section.KGiHjG_section.undefined \"BEFORE YOU CHOOSEGood questions.\""
    ]
   }
  ],
- "waived": [],
- "warnCount": 26,
- "at": "2026-11-27T19:40:56.990Z",
+ "waived": [
+  {
+   "check": "card-layout",
+   "where": "section#marketplace > div.wrap > div.product-grid \"AWS Availability unverified AWS vCPU Acc\"",
+   "msg": "24 of 24 cards drawn one way (one panel, ground, placement and fragment): copies of one card",
+   "fix": "a card layout at most twice on a page: build the other sections another way",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-layout"
+   ],
+   "wheres": [
+    "section#marketplace > div.wrap > div.product-grid \"AWS Availability unverified AWS vCPU Acc\""
+   ],
+   "reason": "The owner requests a consistent premium product grid containing every published product, with identical configuration, price and action slots. Uniform product card structure is intentional marketplace functionality."
+  },
+  {
+   "check": "effect-kind",
+   "where": "main#main > section.process-section.section",
+   "msg": "1 [data-moment] mark that never runs: pinned-chapters on main#main > section.process-section.section (assets/moments/pinned-chapters/moment.js was never loaded); a moment is judged as one only when it runs",
+   "fix": "load assets/moments/moments.js (system.js does it for a page with [data-moment]) and keep the dealt id, or take the data-moment mark off the section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "effect-kind"
+   ],
+   "wheres": [
+    "main#main > section.process-section.section"
+   ],
+   "reason": "Pinned chapters is integrated as a literal client-only Next.js source module rather than a public moment.js file. Production browser tests verify mounting, all three scroll states, remounting and reduced motion."
+  },
+  {
+   "check": "motion-layer",
+   "where": "html[data-motion]",
+   "msg": "the page marks <html data-motion> but motion.css is not loaded: buttons, links, cards and photos answer nothing on hover",
+   "fix": "link assets/motion/motion.css after cards.css and keep data-motion on <html> (both, or neither)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "motion-layer"
+   ],
+   "wheres": [
+    "html[data-motion]"
+   ],
+   "reason": "The original motion CSS is imported through the Next.js root layout and bundled by Turbopack. Byte-for-byte preservation tests and browser interaction checks verify the existing motion layer."
+  },
+  {
+   "check": "hero-enter",
+   "where": "main#main > section.hero",
+   "msg": "the hero does not enter on load: no head line setting html.m-enter (motion.md, The hero's entrance)",
+   "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-enter"
+   ],
+   "wheres": [
+    "main#main > section.hero"
+   ],
+   "reason": "The preserved hero uses its existing Framer Motion entrance with useReducedMotion rather than the skill standalone HTML head script. Owner direction preserves this animation and the framework lifecycle."
+  },
+  {
+   "check": "row-lines",
+   "where": "section#marketplace > div.wrap > div.catalog-tabs \"All ProductsAWSMicrosoft AzureGoogle Clo\"",
+   "msg": "a sideways scroller: 849px of it hidden behind overflow-x: auto (SR-7)",
+   "fix": "show every item inside the container, or stack them: no sideways scroller, no half-cut carousel",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#marketplace > div.wrap > div.catalog-tabs \"All ProductsAWSMicrosoft AzureGoogle Clo\""
+   ],
+   "reason": "The owner explicitly requires horizontally scrollable product categories. The rail does not create page overflow; 320px, mobile, tablet and desktop browser checks verify its boundaries and filtering."
+  }
+ ],
+ "warnCount": 39,
+ "at": "2026-11-27T23:42:02.395Z",
  "openTold": true
 }

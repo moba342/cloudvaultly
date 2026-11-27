@@ -28,6 +28,7 @@ import { products, providers, providerFor, type Product } from "@/lib/catalog";
 import { ProviderIcon } from "./shell";
 import { useStore } from "./store";
 import { startingPrice } from "@/lib/pricing";
+import { HomeProductCard } from "./home-product-card";
 export const serviceIcons = {
   cloud: Cloud,
   cpu: Cpu,
@@ -132,9 +133,11 @@ function CategoryLocation({ onChange }: { onChange: (value: string) => void }) {
 export function Catalog({
   compact = false,
   provider,
+  homepage = false,
 }: {
   compact?: boolean;
   provider?: string;
+  homepage?: boolean;
 }) {
   const [category, setCategory] = useState("all");
   const [query, setQuery] = useState("");
@@ -160,7 +163,15 @@ export function Catalog({
         (selectedProvider === "all" || p.provider === selectedProvider) &&
         matchesProductSearch(p, query),
     )
-    .sort((a, b) => (sort === "name" ? a.name.localeCompare(b.name) : 0));
+    .sort((a, b) => {
+      if (sort === "name") return a.name.localeCompare(b.name);
+      if (homepage)
+        return (
+          Number(a.variations.every((v) => v.priceCents === undefined)) -
+          Number(b.variations.every((v) => v.priceCents === undefined))
+        );
+      return 0;
+    });
   return (
     <>
       <Suspense fallback={null}>
@@ -252,9 +263,13 @@ export function Catalog({
         animate={reduceMotion ? {} : { opacity: [0.8, 1] }}
         transition={{ duration: 0.18 }}
       >
-        {filtered.map((p) => (
-          <ProductCard key={p.slug} product={p} />
-        ))}
+        {filtered.map((p) =>
+          homepage ? (
+            <HomeProductCard key={p.slug} product={p} />
+          ) : (
+            <ProductCard key={p.slug} product={p} />
+          ),
+        )}
       </motion.div>
       {filtered.length === 0 && (
         <div className="empty-state">

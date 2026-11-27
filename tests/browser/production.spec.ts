@@ -14,19 +14,37 @@ const test = base.extend<{ runtimeAudit: void }>({
   runtimeAudit: [
     async ({ page }, use) => {
       const failures: string[] = [];
+      const cancelledFavicons = new Set<string>();
       page.on("pageerror", (error) => failures.push(error.message));
       page.on("console", (message) => {
         if (["error", "warning"].includes(message.type()))
           failures.push(`${message.type()}: ${message.text()}`);
       });
-      page.on("requestfailed", (request) =>
-        failures.push(`${request.url()}: ${request.failure()?.errorText}`),
-      );
+      page.on("requestfailed", (request) => {
+        const reason = request.failure()?.errorText;
+        // Chrome can cancel a superseded favicon when query-string navigation
+        // replaces Next metadata. Verify the actual asset instead of treating
+        // that browser cancellation as a missing or broken resource.
+        if (
+          reason === "net::ERR_ABORTED" &&
+          new URL(request.url()).pathname === "/icon.svg"
+        )
+          cancelledFavicons.add(request.url());
+        else failures.push(`${request.url()}: ${reason}`);
+      });
       page.on("response", (response) => {
         if (response.status() >= 400)
           failures.push(`${response.status()}: ${response.url()}`);
       });
       await use();
+      for (const url of cancelledFavicons) {
+        const response = await page.request.get(url);
+        expect(response.status(), "Cancelled favicon remains accessible").toBe(
+          200,
+        );
+        expect(response.headers()["content-type"]).toContain("image/svg+xml");
+        expect(await response.text()).toContain("<svg");
+      }
       expect(
         failures,
         "Browser console, hydration, and network errors",
@@ -55,7 +73,7 @@ function layoutOnly(
 }
 
 for (const viewport of viewports) {
-  test(`preserves the original layout at ${viewport.width}px`, async ({
+  test(`preserves the hero and palette with the redesigned homepage at ${viewport.width}px`, async ({
     page,
   }) => {
     await page.setViewportSize(viewport);
@@ -65,45 +83,57 @@ for (const viewport of viewports) {
     );
     const actual = layoutOnly(await captureVisualContract(page));
     const expected = layoutOnly(baseline[viewport.width]);
-    // This task intentionally replaces the marketplace's six filters and three-card
-    // preview with a scrolling product-category strip and the complete catalog.
-    // Keep the hero and all unrelated section dimensions/relative positions strict.
-    const marketplace = actual[".marketplace-section"];
-    const oldMarketplace = expected[".marketplace-section"];
-    const shift = marketplace.height - oldMarketplace.height;
-    expect(marketplace.height).toBeGreaterThanOrEqual(oldMarketplace.height);
-    for (const [selector, bounds] of Object.entries(expected)) {
-      if (selector === ".marketplace-section") {
-        expect({ ...marketplace, height: bounds.height }).toEqual(bounds);
-      } else if (selector === ".product-card") {
-        expect({ ...actual[selector], y: bounds.y }).toEqual(bounds);
-        const grid = await page
-          .locator(".marketplace-section .product-grid")
-          .boundingBox();
-        const card = await page
-          .locator(".marketplace-section .product-card")
-          .first()
-          .boundingBox();
-        expect(card!.y).toBeCloseTo(grid!.y, 0);
-      } else {
-        const adjusted =
-          bounds.y >= oldMarketplace.y + oldMarketplace.height
-            ? { ...bounds, y: Math.round((bounds.y + shift) * 4) / 4 }
-            : bounds;
-        if (adjusted === bounds)
-          expect(actual[selector], selector).toEqual(bounds);
-        else {
-          expect({ ...actual[selector], y: adjusted.y }, selector).toEqual(
-            adjusted,
-          );
-          // Each captured bound is rounded independently to a quarter pixel.
-          expect(
-            Math.abs(actual[selector].y - adjusted.y),
-            selector,
-          ).toBeLessThanOrEqual(0.25);
-        }
-      }
+    // The owner explicitly requested a new homepage below the hero. Preserve the
+    // existing hero/header geometry; validate the new section flow independently.
+    for (const selector of [
+      ".site-header",
+      ".hero",
+      ".hero h1",
+      ".hero__lead",
+      ".hero .btn.primary",
+      ".hero-art",
+      ".provider-strip",
+    ]) {
+      // The primary action now says Browse products; allow its text-driven width.
+      if (selector === ".hero .btn.primary") {
+        expect(
+          { ...actual[selector], width: expected[selector].width },
+          selector,
+        ).toEqual(expected[selector]);
+        expect(actual[selector].width).toBeGreaterThanOrEqual(
+          expected[selector].width,
+        );
+      } else expect(actual[selector], selector).toEqual(expected[selector]);
     }
+    expect({
+      ...actual[".site-footer"],
+      y: expected[".site-footer"].y,
+    }).toEqual(expected[".site-footer"]);
+    const ordered = [
+      ".marketplace-section",
+      "#marketplace-value",
+      "#marketplace-benefits",
+      "#catalog-at-a-glance",
+      "#provider-reach",
+      "#marketplace-trust",
+      "#home-faq",
+      "#next-build",
+    ];
+    for (let i = 0; i < ordered.length; i++) {
+      const bounds = actual[ordered[i]];
+      expect(bounds.width).toBeLessThanOrEqual(viewport.width);
+      expect(bounds.x).toBeGreaterThanOrEqual(0);
+      expect(bounds.height).toBeGreaterThan(100);
+      if (i)
+        expect(bounds.y).toBeGreaterThanOrEqual(
+          actual[ordered[i - 1]].y + actual[ordered[i - 1]].height - 0.5,
+        );
+    }
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
     await expect(
       page.locator(".marketplace-section .product-card"),
     ).toHaveCount(products.length);
@@ -123,6 +153,19 @@ for (const viewport of viewports) {
       "border-radius",
       "32px",
     );
+    if ([1440, 390].includes(viewport.width)) {
+      for (const id of [
+        "marketplace-benefits",
+        "provider-reach",
+        "marketplace-trust",
+        "home-faq",
+      ]) {
+        await page.locator(`#${id}`).screenshot({
+          path: `shots/home-redesign/${viewport.width}-${id}.png`,
+          animations: "disabled",
+        });
+      }
+    }
     await page.screenshot({
       path: `shots/temporal/${viewport.width}.png`,
       fullPage: false,
@@ -597,6 +640,7 @@ test("every product category filters correctly, persists in URLs, and resets to 
       category.productCount,
     );
     expect(new URL(page.url()).searchParams.get("category")).toBe(category.id);
+    await page.waitForLoadState("networkidle");
     const names = products
       .filter((p) => productCategoryId(p) === category.id)
       .map((p) => p.name);
@@ -610,6 +654,7 @@ test("every product category filters correctly, persists in URLs, and resets to 
   }
   await nav.getByRole("button", { name: "All Products", exact: true }).click();
   await expect(page.locator(".product-card")).toHaveCount(products.length);
+  await page.waitForLoadState("networkidle");
   await page.goto("/catalog/?category=amazon-ses", {
     waitUntil: "networkidle",
   });
@@ -661,3 +706,125 @@ for (const width of [820, 390])
     await page.getByRole("button", { name: "Reset filters" }).click();
     await expect(page.locator(".product-card")).toHaveCount(products.length);
   });
+
+test("homepage configuration cards add the selected exact-price variations to the existing cart", async ({
+  page,
+}) => {
+  await page.goto("/", { waitUntil: "networkidle" });
+  const product = accountProducts.find((p) => p.slug === "aws-vcpu-accounts")!;
+  const card = page.locator(".marketplace-section .product-card").filter({
+    has: page.getByRole("heading", { name: product.name, exact: true }),
+  });
+  await expect(
+    card.getByRole("link", { name: "View Details", exact: true }),
+  ).toHaveAttribute("href", `/products/${product.slug}/`);
+  await expect(
+    card.getByText("Availability unverified", { exact: true }),
+  ).toBeVisible();
+  const variation = product.variations[3];
+  await card
+    .getByRole("combobox", { name: `Configuration for ${product.name}` })
+    .selectOption(variation.id);
+  await expect(
+    card
+      .locator("strong")
+      .filter({ hasText: formatUSD(variation.priceCents!) }),
+  ).toBeVisible();
+  await card
+    .getByRole("button", { name: `Add ${product.name} to cart`, exact: true })
+    .click();
+  await expect(
+    card.getByRole("button", {
+      name: `Add ${product.name} to cart`,
+      exact: true,
+    }),
+  ).toContainText("Added to Cart");
+  const unpriced = products.find((p) => p.slug === "aws-cloud-compute")!;
+  const quoteCard = page.locator(".marketplace-section .product-card").filter({
+    has: page.getByRole("heading", { name: unpriced.name, exact: true }),
+  });
+  await quoteCard.getByRole("combobox").selectOption("compute");
+  await expect(
+    quoteCard.getByText("Request a quote", { exact: true }),
+  ).toBeVisible();
+  await quoteCard
+    .getByRole("button", { name: `Add ${unpriced.name} to cart`, exact: true })
+    .click();
+  await page
+    .getByRole("banner")
+    .getByRole("link", { name: /cart|request/i })
+    .click();
+  await expect(page).toHaveURL(/\/cart\/$/);
+  await expect(page.getByText(variation.name, { exact: true })).toBeVisible();
+  await expect(
+    page.getByText("Compute focused", { exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByText(
+      `${formatUSD(variation.priceCents!)} each · ${formatUSD(variation.priceCents!)}`,
+      { exact: true },
+    ),
+  ).toBeVisible();
+});
+
+test("homepage factual proof, metrics, FAQ and provider navigation stay accurate", async ({
+  page,
+}) => {
+  await page.goto("/", { waitUntil: "networkidle" });
+  const metrics = page.locator("#catalog-at-a-glance");
+  await expect(metrics.locator("strong")).toHaveText(["13", "24", "81", "68"]);
+  const proof = page.locator("#marketplace-trust");
+  await expect(
+    proof.getByRole("heading", { name: "Trusted by Builders & Innovators" }),
+  ).toBeVisible();
+  await expect(proof.locator("article")).toHaveCount(6);
+  await expect(proof.locator("blockquote")).toHaveCount(0);
+  await expect(
+    proof.getByText("Verified customer", { exact: true }),
+  ).toHaveCount(0);
+  for (const role of [
+    "AI Developer",
+    "SaaS Founder",
+    "Cloud Engineer",
+    "Agency Owner",
+    "Software Developer",
+    "IT Consultant",
+  ])
+    await expect(proof.getByText(role, { exact: true })).toBeVisible();
+  const faq = page.locator("#home-faq details").first();
+  await faq.locator("summary").click();
+  await expect(faq.locator("p")).toBeVisible();
+  await faq.locator("summary").click();
+  await expect(faq).not.toHaveAttribute("open", "");
+  await expect(
+    page.locator("#provider-reach a[href^='/providers/']"),
+  ).toHaveCount(14);
+  await page.locator("#provider-reach a[href='/providers/aws/']").click();
+  await expect(page).toHaveURL(/\/providers\/aws\/$/);
+});
+
+test("homepage remains usable at 320px with full-width product actions", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 844 });
+  await page.goto("/", { waitUntil: "networkidle" });
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+  const card = page.locator(".marketplace-section .product-card").first();
+  for (const control of [
+    card.getByRole("combobox"),
+    card.getByRole("button", { name: /Add .* to cart/ }),
+    card.getByRole("link", { name: "View Details", exact: true }),
+  ]) {
+    await control.scrollIntoViewIfNeeded();
+    const bounds = await control.boundingBox();
+    expect(bounds!.x).toBeGreaterThanOrEqual(0);
+    expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(320);
+    expect(bounds!.height).toBeGreaterThanOrEqual(44);
+  }
+  const proof = page.locator("#marketplace-trust");
+  await expect(proof.locator("article")).toHaveCount(6);
+});

@@ -25,9 +25,13 @@ export async function captureVisualContract(page: Page) {
       ".provider-strip",
       ".marketplace-section",
       ".product-card",
-      ".providers-section",
-      ".provider-card",
-      ".faq-layout",
+      "#marketplace-value",
+      "#marketplace-benefits",
+      "#catalog-at-a-glance",
+      "#provider-reach",
+      "#marketplace-trust",
+      "#home-faq",
+      "#next-build",
       ".site-footer",
     ];
     return Object.fromEntries(

@@ -1,0 +1,15 @@
+
+== out/index.html  (2163 words)  0 FAIL, 2 WARN
+  WARN copy-stat-strip      stat strip x1
+       - 13 / 24 / 81 / 68
+       fix: a strip only of figures the brief gives (a price, hours, a count); otherwise put each number in the sentence it proves, or leave it out
+  WARN copy-eyebrows        12 eyebrow or kicker labels
+       fix: one or two a page; a heading that names the thing needs no label over it
+  INFO copy-two-fragment    two-fragment headings "X. Y.": 1 of 1
+       - Good questions. Clear answers.
+  INFO copy-triads          26 lists of three (about one in 83 words)
+       - Provider eligibility, limits, and access
+       - availability, pricing, and delivery
+       - credits, limits, and configuration
+       - Separate variations, technical facts, and explicit
+  INFO copy-rhythm          119 sentences, mean 12.6 words, spread 12.0, 9% of 4 words or fewer

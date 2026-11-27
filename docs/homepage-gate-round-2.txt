@@ -1,0 +1,281 @@
+gate: checking out/index.html (software); this takes a few minutes on a CPU Chrome
+gate: 92 FAIL open
+  FAIL flush            main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)  [1440, 390]
+       its last line sits 0px above the lower edge of section.hero, where the ground changes to section#marketplace
+       fix: give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)
+  FAIL spill            div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-unit:nth-of-type(2  [1440, 390]
+       runs 55px past the bottom edge of the panel it sits on (div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-top)
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL spill            div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-unit:nth-of-type(3  [1440, 390]
+       runs 55px past the bottom edge of the panel it sits on (div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-unit:nth-of-type(2))
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL spill            div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-unit:nth-of-type(4  [1440, 390]
+       runs 55px past the bottom edge of the panel it sits on (div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-unit:nth-of-type(3))
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL spill            div.wrap > div.hero-grid > div.hero-art.hero__art > a.infra-floating "YOUR NEXT DEPLOYMENT  [1440, 390]
+       runs 63px past the right edge of the panel it sits on (div.hero-grid > div.hero-art.hero__art > div.infrastructure > div.infra-platform)
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL no-visual        section#marketplace-value "More clarity. Less cloud guesswork."  [1440, 390]
+       no picture, effect or mock in this section; a feature section needs a visual
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL card-layout      section#marketplace > div.wrap > div.product-grid "AWS Availability unverified AWS cloud c  [1440]
+       24 of 24 cards drawn one way (one panel, ground, placement and fragment): copies of one card
+       fix: a card layout at most twice on a page: build the other sections another way
+  FAIL copy-headings    h2#marketplace-title "Your next configuration starts here."  [1440]
+       "Your next configuration starts here." names no product, part, place or section (5 headings like it; at most one brand line per page) (and 4 more like it: "Choose the capacity you ", "Built around a considere", "Real opt
+       fix: name the thing in every heading: the product, a part, the place or a section noun
+  FAIL heading-scale    h2#closing-title "Find your cloud. Make your next move."  [1440]
+       h2 headings in 4 sizes, 24px ("Real options. Counted, n") to 56px (x2.33)
+       fix: size headings by level: the h1 largest, one size per level, each level below the one above
+  FAIL heading-scale    div.wrap > div.KGiHjG_metrics > div:nth-of-type(1) > strong "13"  [1440, 390]
+       the figure "13" is set at 64px, larger than the section headings (h2 48px); 3 more like it
+       fix: set figures at the h2 size or under: a stat reads as data, not as the heading
+  FAIL off-grid         div.hero-grid > div.hero-copy.hero__text > div.hero-assurance > span "Clear scope. Transpa  [1440, 390]
+       left edge at 124px, 24px off the page margin at 100px (47 elements, like a.btn.primary)
+       fix: move it onto the page margin, or the column edge its section uses
+  FAIL off-grid         div.wrap > div.KGiHjG_reachLayout > div.KGiHjG_providerField > p.KGiHjG_reachNote "Platfor  [1440]
+       left edge at 919.5px, 6.5px off a common edge of its section at 926px (4 elements, like a.KGiHjG_providerTile:nth-of-type(11))
+       fix: move it onto the page margin, or the column edge its section uses
+  FAIL tilt             div.hero-grid > div.hero-art.hero__art > div.infrastructure > div.infra-grid  [1440, 390]
+       turned in 3D
+       fix: set it straight
+  FAIL tilt             div.hero-grid > div.hero-art.hero__art > div.infrastructure > div.infra-platform  [1440, 390]
+       skewed 30.0°
+       fix: set it straight
+  FAIL tilt             div.hero-art.hero__art > div.infrastructure > div.rack-stack > div.rack-top "COMPUTE"  [1440]
+       skewed -8.0°
+       fix: set it straight
+  FAIL effect-kind      main#main > section.process-section.section  [1440]
+       1 [data-moment] mark that never runs: pinned-chapters on main#main > section.process-section.section (assets/moments/pinned-chapters/moment.js was never loaded); a moment is judged as one only when it runs
+       fix: load assets/moments/moments.js (system.js does it for a page with [data-moment]) and keep the dealt id, or take the data-moment mark off the section
+  FAIL motion-layer     html[data-motion]  [1440]
+       the page marks <html data-motion> but motion.css is not loaded: buttons, links, cards and photos answer nothing on hover
+       fix: link assets/motion/motion.css after cards.css and keep data-motion on <html> (both, or neither)
+  FAIL section-tile     section#marketplace-value "More clarity. Less cloud guesswork."  [1440]
+       the section is 596px tall (0.66 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 516px of it and 304px of the next section, its heading "Built around a considered deci" on screen
+       fix: set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb
+  FAIL section-tile     section#provider-reach "One marketplace. A world of cloud option"  [1440]
+       the section is 690px tall (0.77 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 610px of it and 210px of the next section, its heading "Trusted by Builders & Innovato" on screen
+       fix: set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb
+  FAIL section-tile     section#marketplace-trust "Trusted by Builders & Innovators"  [1440]
+       the section is 989px tall (1.10 screens at 1440x900), not one screen or two: the screen one screen on from its top (scroll 12343px) shows 10px of it and 703px of the next section, its heading "Good questions. Clear answe
+       fix: set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb
+  FAIL empty-area       section#next-build "Find your cloud. Make your next move."  [1440]
+       74% of the section is empty: 48px above its first content, 48px under its last (svg), 58% beside content that covers under half the container, in its 592px of rows (WARN over 35%, FAIL over 50%)
+       fix: fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)
+  FAIL hero-enter       main#main > section.hero  [1440]
+       the hero does not enter on load: no head line setting html.m-enter (motion.md, The hero's entrance)
+       fix: put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter
+  FAIL section-height (screen-height) section#marketplace "THE PRODUCT COLLECTIONYour next configur"  [1440, 390]
+       the section is 6284px tall (7 screens), 4484px over two screens (1800px): every section after the hero is one screen or two, 2px either way (SR-2)
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height (screen-short, screen-height) section#catalog-at-a-glance "THE CATALOG, AT A GLANCEReal options. Co"  [1440, 390]
+       the section is 277px tall (0.3 screens), 623px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height   footer.site-footer "saphry.Cloud infrastructure.Considered f"  [1440]
+       the section is 445px tall (0.5 screens), 455px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 6 more like it: "THE VALUE OF A CLEAR CHO", "YOUR CLOUD. YOUR CHOICE.", "
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height (screen-short, screen-height) section#next-build "YOUR NEXT BUILD STARTS WITH A CLEAR CHOI"  [1440, 390]
+       the section starts at 13136px, 364px above the screen grid (15 x 900px): sections start on whole screens (SR-2)
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-air      section#marketplace > div.wrap > div.catalog-tabs "All ProductsAWSMicrosoft AzureGoogle Cl  [1440]
+       a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)
+       fix: take the rule out: sections and their parts are parted by their ground and the air between them
+  FAIL one-section (neighbour) section#next-build "YOUR NEXT BUILD STARTS WITH A CLEAR CHOI"  [1440, 390]
+       the screen at scroll 13376px (the top of section 11) shows 376px of section 10 and the content of 2 sections, over 24px each beside section 11: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section      h2#closing-title "Find your cloud.Make your next move."  [1440]
+       the screen at scroll 12600px (stride 14) shows 364px of section 10 and the heading of section 10 whole and the content of 2 sections, over 24px each beside section 9: a screen shows one section (another may peek 8px, 24p
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section      section#marketplace-benefits > div.wrap > div.KGiHjG_heading > h2 "Built around a consider  [1440]
+       the screen at scroll 9000px (stride 10) shows 320px of section 5 and the heading of section 5 whole and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px W
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-heading      section#marketplace-benefits > div.wrap > div.KGiHjG_heading > h2 "Built around a consider  [1440]
+       headings of two sections show whole on one screen at 13 of 268 scroll positions (4.9%; at scroll 8900, 8950, 9000, 9050px), here with "More clarity.Less cloud guesswor": at most 3% on a desktop (SR-5)
+       fix: make the sections one screen tall so their headings sit a screen apart and two never share one
+  FAIL container-edges  a.skip-link "Skip to content"  [1440]
+       a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges  footer.site-footer "saphry.Cloud infrastructure.Considered f"  [1440]
+       a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 2 more like it: main#main > section.hero > div.hero-background-paths, "THE CLOUD, ON YOUR TERMS") (SR-6)
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges  div.KGiHjG_faqList > details:nth-of-type(1) > summary > span "+"  [1440]
+       6 text blocks start on a left line at x 1328, 1228px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (also "+", "+", "+") (SR-6)
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL container-edges  h2#metrics-title "Real options. Counted, not claimed."  [1440]
+       the h2 starts 881px right of the container's left: every h1 and h2 starts on it, 2px either way (and 15 more like it: x 919, x 842, x 635) (SR-6)
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL container-edges  section#next-build > div.wrap > div.KGiHjG_closePanel > p.eyebrow "YOUR NEXT BUILD STARTS   [1440]
+       "YOUR NEXT BUILD STARTS WITH A CL" is set centred across 1182px, over half the 1240px container: text that wide is set left (SR-6)
+       fix: set the text left (text-align: start)
+  FAIL container-edges  h2#closing-title "Find your cloud.Make your next move."  [1440]
+       "Find your cloud.Make your next m" is set centred across 1182px, over half the 1240px container: text that wide is set left (and 7 more like it: "Explore the configuratio", "THE DETAILS THAT MATTER", "Built around a cons
+       fix: set the text left (text-align: start)
+  FAIL container-edges  main#main > section.hero > div.hero-background-paths > svg:nth-of-type(1)  [1440]
+       a <svg> over half the container wide runs 0-1440px, not on the container's lines at 100-1340px (SR-6)
+       fix: run the picture or box from the container's left line to its right line, or put it in a row or a split
+  FAIL container-edges  main#main > section.hero > div.hero-background-paths > svg:nth-of-type(2)  [1440]
+       a <svg> over half the container wide runs 0-1440px, not on the container's lines at 100-1340px (SR-6)
+       fix: run the picture or box from the container's left line to its right line, or put it in a row or a split
+  FAIL row-lines        section#marketplace > div.wrap > div.catalog-tabs "All ProductsAWSMicrosoft AzureGoogle Cl  [1440]
+       a sideways scroller: 849px of it hidden behind overflow-x: auto (SR-7)
+       fix: show every item inside the container, or stack them: no sideways scroller, no half-cut carousel
+  FAIL split-pair       section#marketplace-value > div.wrap > div.KGiHjG_valueLayout "THE VALUE OF A CLEAR CHOICE  [1440]
+       the two columns of the split start 47px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)
+       fix: top-align both columns of the split (align-items: start)
+  FAIL split-pair       section#provider-reach > div.wrap > div.KGiHjG_reachLayout "YOUR CLOUD. YOUR CHOICE.One ma  [1440]
+       the two columns of the split start 44px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)
+       fix: top-align both columns of the split (align-items: start)
+  FAIL split-pair       section#home-faq > div.wrap > div.KGiHjG_faqLayout "BEFORE YOU CHOOSEGood questions.Clear   [1440]
+       the split's columns are off the page's one pair of lines: its right column starts at x 656, the first split's at 732; its right column starts at x 656, on none of the split lines 627 (k=5), 732 (k=6), 837 (k=7) (SR-8)
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL empty-visual     div.catalog-tabs > button:nth-of-type(11) > span.provider-icon.aws > img "aws.svg"  [390]
+       the picture aws.svg never loaded: its frame shows empty
+       fix: make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame
+  FAIL empty-visual     div.catalog-tabs > button:nth-of-type(13) > span.provider-icon.ibm > img "ibm.svg"  [390]
+       the picture ibm.svg never loaded: its frame shows empty
+       fix: make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame
+  FAIL flush            section#next-build > div.wrap > div.KGiHjG_closePanel "YOUR NEXT BUILD STARTS WITH A CLEAR  [390]
+       its first line sits 0px under the top edge of section#next-build, where the ground changes
+       fix: give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)
+  FAIL row-gap          div.KGiHjG_reachLayout > div.KGiHjG_providerField > div.KGiHjG_providerTiles > a.KGiHjG_pr  [390]
+       stretched alone across the last row (350px) while the 2 like it above are 170px
+       fix: fill the row at this width: span the columns, or stack the split
+  FAIL card-layout      section#marketplace > div.wrap > div.product-grid "AWS Availability unverified AWS vCPU Ac  [390]
+       24 of 24 cards drawn one way (one panel, ground, placement and fragment): copies of one card
+       fix: a card layout at most twice on a page: build the other sections another way
+  FAIL heading-scale    h2#marketplace-title "Your next configuration starts here."  [390]
+       h2 headings in 2 sizes, 22px ("Real options. Counted, n") to 32px (x1.45)
+       fix: size headings by level: the h1 largest, one size per level, each level below the one above
+  FAIL edge-left        section.hero.is-still div.hero-art.hero__art "INFRASTRUCTURE, CONNECTED 01 / C"  [1440]
+       starts at x 732; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       #marketplace article.product-card.card "AWSAvailability unverifiedAWS vC"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        #marketplace article.product-card.card "AWSAvailability unverifiedAWS Be"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       #marketplace article.product-card.card "AzureAvailability unverifiedAzur"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        #marketplace article.product-card.card "DODigitalOceanAvailability unver"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       #marketplace article.product-card.card "Google CloudAvailability unverif"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        #marketplace article.product-card.card "HZHetznerAvailability unverified"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       #marketplace article.product-card.card "KAKamateraAvailability unverifie"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        #marketplace article.product-card.card "OCOracle CloudAvailability unver"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       #marketplace article.product-card.card "OVHOVHcloudAvailability unverifi"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        #marketplace article.product-card.card "UPUpCloudAvailability unverified"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       #marketplace article.product-card.card "IBM CloudAvailability unverified"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        #marketplace article.product-card.card "VUVultrAvailability unverifiedVu"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       #marketplace article.product-card.card "AWSAvailability unverifiedAWS cl"  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        #marketplace article.product-card.card "Google CloudAvailability unverif"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       #marketplace article.product-card.card "AWSAvailability unverifiedCloud "  [1440]
+       ends at x 497.3; the right line is 1340
+       fix: end it on the .wrap right line
+  FAIL edge-left        #marketplace article.product-card.card "IBM CloudAvailability unverified"  [1440]
+       starts at x 942.7; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-value h3 "See the configuration price"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-value p "Exact listed USD prices for pric"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-value h3 "Choose the capacity you need"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-value p "Review compute, credits, limits,"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-value h3 "Know what the service includes"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-value p "Check the technical scope and de"  [1440]
+       starts at x 842; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-benefits h3 "Configuration detail"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-benefits p "Separate variations, technical f"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-benefits h3 "Purchase transparency"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-benefits p "Prepare a cart without sending c"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #catalog-at-a-glance h2 "Your cloud catalog in numbers."  [1440]
+       starts at x 1029.8; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #provider-reach p.KGiHjG_reachNote "Platform coverage, without a pro"  [1440]
+       starts at x 714.2; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-trust h3 "Compare AI configurations"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-trust p "Explore model-access labels, req"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-trust h3 "Keep requirements together"  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #marketplace-trust p "Collect selected configurations "  [1440]
+       starts at x 131; the lines are 100 and the column starts
+       fix: start it on the .wrap left line
+  FAIL screen-height    section.process-section.section section.process-section.section "FIND THE RIGHT ACCOUNTA c  [1440, 390]
+       1800px, 2.20 screens; a section is exactly one or two (--h)
+       fix: make the section exactly one or two screens (--h: 1 or 2)
+  FAIL screen-short (screen-height) #marketplace-value section.KGiHjG_section "THE VALUE OF A CLEAR CHOICEClari"  [1440]
+       596px tall; one screen under the nav is 820px
+       fix: make the section one full screen (--h: 1, layout-v4.md section 2)
+  FAIL neighbour        #marketplace-value section.KGiHjG_section "THE VALUE OF A CLEAR CHOICEClari"  [1440]
+       framed, 54px of #marketplace-benefits section.KGiHjG_section.KGiHjG_surface "THE DETAILS THAT MATTERBuilt aro" shows
+       fix: keep the next section's heading and picture out of this screen
+  FAIL screen-height    #marketplace-benefits section.KGiHjG_section.KGiHjG_surface "THE DETAILS THAT MATTERBuilt   [1440, 390]
+       897px, 1.09 screens; a section is exactly one or two (--h)
+       fix: make the section exactly one or two screens (--h: 1 or 2)
+  FAIL neighbour        #catalog-at-a-glance section.KGiHjG_metricsSection "THE CATALOG, AT A GLANCEYour clo"  [1440, 390]
+       framed, 108px of #provider-reach section.KGiHjG_section.KGiHjG_reach "YOUR CLOUD. YOUR CHOICE.Cloud pl" shows
+       fix: keep the next section's heading and picture out of this screen
+  FAIL screen-short (screen-height) #provider-reach section.KGiHjG_section.KGiHjG_reach "YOUR CLOUD. YOUR CHOICE.Cloud pl"  [1440]
+       690px tall; one screen under the nav is 820px
+       fix: make the section one full screen (--h: 1, layout-v4.md section 2)
+  FAIL neighbour        #provider-reach section.KGiHjG_section.KGiHjG_reach "YOUR CLOUD. YOUR CHOICE.Cloud pl"  [1440, 390]
+       framed, 16px of #marketplace-trust section.KGiHjG_section.KGiHjG_surface "BUILT FOR YOUR KIND OF WORKTrust" shows
+       fix: keep the next section's heading and picture out of this screen
+  FAIL screen-height    #marketplace-trust section.KGiHjG_section.KGiHjG_surface "BUILT FOR YOUR KIND OF WORKTrust  [1440, 390]
+       989px, 1.21 screens; a section is exactly one or two (--h)
+       fix: make the section exactly one or two screens (--h: 1 or 2)
+  FAIL screen-short (screen-height) #home-faq section.KGiHjG_section.undefined "BEFORE YOU CHOOSEGood questions."  [1440]
+       703px tall; one screen under the nav is 820px
+       fix: make the section one full screen (--h: 1, layout-v4.md section 2)
+  FAIL neighbour        #home-faq section.KGiHjG_section.undefined "BEFORE YOU CHOOSEGood questions."  [1440]
+       framed, 7px of #next-build section.KGiHjG_closing "YOUR NEXT BUILD STARTS WITH A CL" shows
+       fix: keep the next section's heading and picture out of this screen
+  41 WARN (not blocking), first: cut-text div.mo-pc__visuals.frame > figure.mo-pc_; scroll-reveal main#main > section.process-section.sect; pinned main#main > section.process-section.sect; text-only section#home-faq "Good questions. Clear ; copy-headings article.product-card.card:nth-of-type(5)
+A FAIL you judge false: add {"check": "<id>", "target": "<its where, enough to name that one finding>", "reason": "<why, 12+ characters>"} to .taste-skill/waivers.json (one finding each, 5 at most, never for kit-edited or checker-gaming); it goes in your report. Never edit the kit's files or hide the page from the checker.
+GATE: FAIL 92 (round 2 of 3)

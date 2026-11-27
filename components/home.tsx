@@ -3,21 +3,29 @@ import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import {
-  ArrowRight,
   ArrowUpRight,
   ShieldCheck,
-  ChevronRight,
   Layers,
   Cpu,
   Cloud,
-  Server,
   Check,
   GitCompareArrows,
   FileCheck2,
   Globe2,
   Terminal,
 } from "lucide-react";
-import { providers, faqs } from "@/lib/catalog";
+import { providers } from "@/lib/catalog";
+import { productCategories } from "@/lib/product-categories";
+import {
+  HomeValue,
+  HomeBenefits,
+  HomeMetrics,
+  HomeReach,
+  HomeProof,
+  HomeFaq,
+  HomeClose,
+} from "./home-sections";
+import styles from "./home-marketplace.module.css";
 import { ProviderIcon } from "./shell";
 import { Catalog } from "./catalog";
 import { BackgroundPaths } from "./ui/background-paths";
@@ -148,7 +156,7 @@ export function Home() {
               </p>
               <div className="hero-actions">
                 <Link prefetch={false} href="/catalog/" className="btn primary">
-                  Browse services{" "}
+                  Browse products{" "}
                 </Link>
                 <Link
                   prefetch={false}
@@ -201,7 +209,7 @@ export function Home() {
           </div>
           <div className="provider-strip">
             <p>
-              5 service categories.
+              {productCategories.length} product categories.
               <br />
               <span>One marketplace.</span>
             </p>
@@ -226,125 +234,41 @@ export function Home() {
           </div>
         </div>
       </section>
-      <section
-        className="marketplace-section"
-        id="marketplace"
-        aria-labelledby="marketplace-title"
-      >
-        <div className="wrap">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow blue">THE MARKETPLACE</p>
-              <h2 id="marketplace-title">
-                The building blocks of your next idea.
-              </h2>
-              <p>Find cloud services that fit the way you build.</p>
-            </div>
-            <Link prefetch={false} href="/catalog/" className="text-link">
-              View all services{" "}
-            </Link>
-          </div>
-          <Catalog compact />
-        </div>
-      </section>
-      <section className="providers-section" aria-labelledby="providers-title">
-        <div className="wrap">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow blue">YOUR CLOUD. YOUR CHOICE.</p>
-              <h2 id="providers-title">Cloud platforms you know.</h2>
-              <p>
-                Start with your preferred provider. Find the service you need.
-              </p>
-            </div>
-            <Link prefetch={false} href="/providers/" className="text-link">
-              See all providers{" "}
-            </Link>
-          </div>
-          <div className="provider-grid">
-            {homeProviders.map((p, i) => (
-              <Link
-                prefetch={false}
-                className="provider-card card"
-                key={p.slug}
-                href={`/providers/${p.slug}/`}
-                aria-label={`View ${p.name} services`}
-              >
-                <div className="provider-card-top">
-                  <ProviderIcon id={p.icon} />
-                </div>
-                <h3>{p.name}</h3>
-                <p>{p.description}</p>
-                <div className="provider-card-link">View services </div>
+      <>
+        <section
+          className={`marketplace-section ${styles.home}`}
+          id="marketplace"
+          aria-labelledby="marketplace-title"
+        >
+          <div className="wrap">
+            <div className="section-heading">
+              <div>
+                <p className="eyebrow">THE PRODUCT COLLECTION</p>
+                <h2 id="marketplace-title">
+                  Your next configuration starts here.
+                </h2>
+                <p>Choose a platform. Explore the details. Find your fit.</p>
+              </div>
+              <Link prefetch={false} href="/catalog/" className="text-link">
+                Explore all products <ArrowUpRight size={17} />
               </Link>
-            ))}
-          </div>
-          <div className="consulting-band card">
-            <div className="consulting-icon">
-              <ShieldCheck size={28} strokeWidth={1.3} />
             </div>
-            <div>
-              <h3>Cloud accounts, set up the right way.</h3>
-              <p>
-                Customer-owned accounts. Provider eligibility reviewed. Credit
-                guidance without guarantees.
-              </p>
-            </div>
-            <Link
-              prefetch={false}
-              href="/products/authorized-cloud-setup/"
-              className="btn secondary"
-            >
-              See consulting services{" "}
-            </Link>
-          </div>
-        </div>
-      </section>
-      <Process />
-      <section className="faq-section" aria-labelledby="questions-title">
-        <div className="wrap faq-layout grid">
-          <div>
-            <p className="eyebrow blue">BEFORE YOU BUILD</p>
-            <h2 id="questions-title">
-              Good questions.
-              <br />
-              Clear answers.
-            </h2>
-            <p>
-              Know what you’re getting
-              <br />
-              before you commit.
+            <p className={styles.cartNote}>
+              Your cart collects selected configurations. Availability and
+              delivery require confirmation; online payment is not connected.
             </p>
-            <Link prefetch={false} href="/faq/" className="text-link">
-              Read all questions{" "}
-            </Link>
+            <Catalog compact homepage />
           </div>
-          <div className="faq-list">
-            {faqs.slice(0, 4).map(([q, a]) => (
-              <details key={q}>
-                <summary>
-                  {q}
-                  <span>+</span>
-                </summary>
-                <p>{a}</p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
-      <section className="closing-section">
-        <div className="wrap">
-          <span className="closing-symbol">
-            <Layers size={35} strokeWidth={1.1} />
-          </span>
-          <p className="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
-          <h2>Make room for your next build.</h2>
-          <p>Choose your services. Define your scope. Get a quote.</p>
-          <Link prefetch={false} href="/catalog/" className="btn primary">
-            Browse services{" "}
-          </Link>
-        </div>
-      </section>
+        </section>
+        <Process />
+        <HomeValue />
+        <HomeBenefits />
+        <HomeMetrics />
+        <HomeReach />
+        <HomeProof />
+        <HomeFaq />
+        <HomeClose />
+      </>
     </>
   );
 }
@@ -373,22 +297,22 @@ function Process() {
   return (
     <section
       ref={root}
-      className="process-section section"
+      className={`process-section section ${styles.home}`}
       data-moment="pinned-chapters"
       aria-labelledby="process-title"
     >
       <div className="wrap mo-pc__grid">
         <div className="mo-pc__text">
-          <p className="eyebrow blue">FROM IDEA TO INFRASTRUCTURE</p>
+          <p className="eyebrow blue">FIND THE RIGHT ACCOUNT</p>
           <h2 id="process-title">
-            A better way
+            A cloud configuration
             <br />
-            to buy cloud services.
+            that fits your work.
           </h2>
           <ol className="mo-pc__steps">
             {[
               {
-                title: "Find your fit",
+                title: "Start with your workload",
                 body: "Browse by provider or workload. Compare your options side by side.",
                 icon: GitCompareArrows,
                 code: "01",
@@ -401,7 +325,7 @@ function Process() {
                 ],
               },
               {
-                title: "Make it yours",
+                title: "Choose your configuration",
                 body: "Select a configuration and describe exactly what your project needs.",
                 icon: Cpu,
                 code: "02",
@@ -414,7 +338,7 @@ function Process() {
                 ],
               },
               {
-                title: "Review before you commit",
+                title: "Keep the scope clear",
                 body: "Confirm scope, availability, pricing, and delivery before any payment.",
                 icon: FileCheck2,
                 code: "03",
