@@ -177,7 +177,9 @@ test("mobile search, configurations, comparison, cart, and quote download work",
     .getByRole("textbox", { name: "Search the marketplace" })
     .fill("AWS cloud compute");
   await dialog.getByRole("link", { name: /AWS cloud compute/ }).click();
-  await page.getByText("Compute focused", { exact: true }).click();
+  await page
+    .getByRole("radio", { name: "Compute focused", exact: true })
+    .check();
   await page
     .getByRole("button", { name: "Add to request", exact: true })
     .click();
@@ -185,7 +187,9 @@ test("mobile search, configurations, comparison, cart, and quote download work",
     .getByRole("button", { name: "Compare service", exact: true })
     .first()
     .click();
-  await page.getByText("General purpose", { exact: true }).first().click();
+  await page
+    .getByRole("radio", { name: "General purpose", exact: true })
+    .check();
   await page
     .getByRole("button", { name: "Add to request", exact: true })
     .click();

@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { products, providerFor } from "@/lib/catalog";
-import { ProductDetail } from "@/components/commerce";
+import { ConfigurationStudio } from "@/components/product/configuration-studio";
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
 }
@@ -49,7 +49,7 @@ export default async function Page({
           __html: JSON.stringify(data).replace(/</g, "\u003c"),
         }}
       />
-      <ProductDetail product={p} />
+      <ConfigurationStudio product={p} />
     </>
   );
 }

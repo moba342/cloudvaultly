@@ -1,0 +1,221 @@
+{
+  "description": "Optimized size derivatives of the existing original imagegen artwork. Generation prompts are in ../manifest.json. Original source files are unchanged.",
+  "assets": [
+    {
+      "file": "studio/amazon-ses-accounts-320.webp",
+      "source": "amazon-ses-accounts.webp",
+      "width": 320,
+      "bytes": 6034
+    },
+    {
+      "file": "studio/amazon-ses-accounts-480.webp",
+      "source": "amazon-ses-accounts.webp",
+      "width": 480,
+      "bytes": 10226
+    },
+    {
+      "file": "studio/aws-bedrock-ai-accounts-320.webp",
+      "source": "aws-bedrock-ai-accounts.webp",
+      "width": 320,
+      "bytes": 11358
+    },
+    {
+      "file": "studio/aws-bedrock-ai-accounts-480.webp",
+      "source": "aws-bedrock-ai-accounts.webp",
+      "width": 480,
+      "bytes": 20076
+    },
+    {
+      "file": "studio/aws-credit-accounts-320.webp",
+      "source": "aws-credit-accounts.webp",
+      "width": 320,
+      "bytes": 9726
+    },
+    {
+      "file": "studio/aws-credit-accounts-480.webp",
+      "source": "aws-credit-accounts.webp",
+      "width": 480,
+      "bytes": 16776
+    },
+    {
+      "file": "studio/aws-vcpu-accounts-320.webp",
+      "source": "aws-vcpu-accounts.webp",
+      "width": 320,
+      "bytes": 7788
+    },
+    {
+      "file": "studio/aws-vcpu-accounts-480.webp",
+      "source": "aws-vcpu-accounts.webp",
+      "width": 480,
+      "bytes": 14418
+    },
+    {
+      "file": "studio/azure-accounts-320.webp",
+      "source": "azure-accounts.webp",
+      "width": 320,
+      "bytes": 6874
+    },
+    {
+      "file": "studio/azure-accounts-480.webp",
+      "source": "azure-accounts.webp",
+      "width": 480,
+      "bytes": 11566
+    },
+    {
+      "file": "studio/azure-gpt-ai-accounts-320.webp",
+      "source": "azure-gpt-ai-accounts.webp",
+      "width": 320,
+      "bytes": 8134
+    },
+    {
+      "file": "studio/azure-gpt-ai-accounts-480.webp",
+      "source": "azure-gpt-ai-accounts.webp",
+      "width": 480,
+      "bytes": 14140
+    },
+    {
+      "file": "studio/digital-ocean-accounts-320.webp",
+      "source": "digital-ocean-accounts.webp",
+      "width": 320,
+      "bytes": 6932
+    },
+    {
+      "file": "studio/digital-ocean-accounts-480.webp",
+      "source": "digital-ocean-accounts.webp",
+      "width": 480,
+      "bytes": 12022
+    },
+    {
+      "file": "studio/gcp-gemini-ai-accounts-320.webp",
+      "source": "gcp-gemini-ai-accounts.webp",
+      "width": 320,
+      "bytes": 9128
+    },
+    {
+      "file": "studio/gcp-gemini-ai-accounts-480.webp",
+      "source": "gcp-gemini-ai-accounts.webp",
+      "width": 480,
+      "bytes": 15846
+    },
+    {
+      "file": "studio/google-cloud-accounts-320.webp",
+      "source": "google-cloud-accounts.webp",
+      "width": 320,
+      "bytes": 5578
+    },
+    {
+      "file": "studio/google-cloud-accounts-480.webp",
+      "source": "google-cloud-accounts.webp",
+      "width": 480,
+      "bytes": 9510
+    },
+    {
+      "file": "studio/heroku-cloud-accounts-320.webp",
+      "source": "heroku-cloud-accounts.webp",
+      "width": 320,
+      "bytes": 7364
+    },
+    {
+      "file": "studio/heroku-cloud-accounts-480.webp",
+      "source": "heroku-cloud-accounts.webp",
+      "width": 480,
+      "bytes": 12586
+    },
+    {
+      "file": "studio/hetzner-accounts-320.webp",
+      "source": "hetzner-accounts.webp",
+      "width": 320,
+      "bytes": 9216
+    },
+    {
+      "file": "studio/hetzner-accounts-480.webp",
+      "source": "hetzner-accounts.webp",
+      "width": 480,
+      "bytes": 17278
+    },
+    {
+      "file": "studio/ibm-cloud-accounts-320.webp",
+      "source": "ibm-cloud-accounts.webp",
+      "width": 320,
+      "bytes": 9642
+    },
+    {
+      "file": "studio/ibm-cloud-accounts-480.webp",
+      "source": "ibm-cloud-accounts.webp",
+      "width": 480,
+      "bytes": 17368
+    },
+    {
+      "file": "studio/kamatera-accounts-320.webp",
+      "source": "kamatera-accounts.webp",
+      "width": 320,
+      "bytes": 7042
+    },
+    {
+      "file": "studio/kamatera-accounts-480.webp",
+      "source": "kamatera-accounts.webp",
+      "width": 480,
+      "bytes": 12606
+    },
+    {
+      "file": "studio/linode-accounts-320.webp",
+      "source": "linode-accounts.webp",
+      "width": 320,
+      "bytes": 7276
+    },
+    {
+      "file": "studio/linode-accounts-480.webp",
+      "source": "linode-accounts.webp",
+      "width": 480,
+      "bytes": 12002
+    },
+    {
+      "file": "studio/oracle-cloud-accounts-320.webp",
+      "source": "oracle-cloud-accounts.webp",
+      "width": 320,
+      "bytes": 7898
+    },
+    {
+      "file": "studio/oracle-cloud-accounts-480.webp",
+      "source": "oracle-cloud-accounts.webp",
+      "width": 480,
+      "bytes": 13658
+    },
+    {
+      "file": "studio/ovhcloud-accounts-320.webp",
+      "source": "ovhcloud-accounts.webp",
+      "width": 320,
+      "bytes": 8590
+    },
+    {
+      "file": "studio/ovhcloud-accounts-480.webp",
+      "source": "ovhcloud-accounts.webp",
+      "width": 480,
+      "bytes": 15238
+    },
+    {
+      "file": "studio/upcloud-accounts-320.webp",
+      "source": "upcloud-accounts.webp",
+      "width": 320,
+      "bytes": 5768
+    },
+    {
+      "file": "studio/upcloud-accounts-480.webp",
+      "source": "upcloud-accounts.webp",
+      "width": 480,
+      "bytes": 9878
+    },
+    {
+      "file": "studio/vultr-cloud-accounts-320.webp",
+      "source": "vultr-cloud-accounts.webp",
+      "width": 320,
+      "bytes": 7768
+    },
+    {
+      "file": "studio/vultr-cloud-accounts-480.webp",
+      "source": "vultr-cloud-accounts.webp",
+      "width": 480,
+      "bytes": 13088
+    }
+  ]
+}
