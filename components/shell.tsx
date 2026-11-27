@@ -9,7 +9,6 @@ import {
   ShoppingBag,
   Menu,
   X,
-  ChevronDown,
   GitCompareArrows,
   Layers,
   Command,
@@ -41,12 +40,10 @@ export function Header() {
   const [mobile, setMobile] = useState(false);
   const [search, setSearch] = useState(false);
   const [query, setQuery] = useState("");
-  const [providerOpen, setProviderOpen] = useState(false);
   const input = useRef<HTMLInputElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     setMobile(false);
-    setProviderOpen(false);
     setSearch(false);
   }, [pathname]);
   useEffect(() => {
@@ -76,53 +73,33 @@ export function Header() {
           onClick={(event) => {
             if (event.target instanceof Element && event.target.closest("a")) {
               setMobile(false);
-              setProviderOpen(false);
             }
           }}
         >
           <Logo />
           <nav
             className={mobile ? "main-nav open" : "main-nav"}
+            id="main-navigation"
             aria-label="Main navigation"
           >
-            <Link
-              prefetch={false}
-              href="/catalog/"
-              aria-current={pathname === "/catalog/" ? "page" : undefined}
-            >
-              Marketplace
-            </Link>
-            <div className="provider-menu">
-              <button
-                aria-expanded={providerOpen}
-                onClick={() => setProviderOpen((v) => !v)}
+            {[
+              ["Home", "/"],
+              ["All Products", "/catalog/"],
+              ["Product Categories", "/categories/"],
+              ["Compare", "/compare/"],
+              ["Guides", "/guides/"],
+              ["FAQ", "/faq/"],
+              ["Contact Us", "/contact/"],
+            ].map(([label, href]) => (
+              <Link
+                key={href}
+                prefetch={false}
+                href={href}
+                aria-current={pathname === href ? "page" : undefined}
               >
-                Providers <ChevronDown size={13} />
-              </button>
-              {providerOpen && (
-                <div className="provider-popover">
-                  {providers.map((p) => (
-                    <Link
-                      prefetch={false}
-                      key={p.slug}
-                      href={`/providers/${p.slug}/`}
-                    >
-                      <ProviderIcon id={p.icon} />
-                      <span>{p.name}</span>
-                    </Link>
-                  ))}
-                  <Link prefetch={false} href="/providers/">
-                    See all providers{" "}
-                  </Link>
-                </div>
-              )}
-            </div>
-            <Link prefetch={false} href="/catalog/?category=AI+%26+APIs">
-              AI & APIs
-            </Link>
-            <Link prefetch={false} href="/contact/">
-              Support
-            </Link>
+                {label}
+              </Link>
+            ))}
           </nav>
           <div className="nav-actions">
             <button
@@ -161,6 +138,7 @@ export function Header() {
               className="icon-button mobile-toggle"
               onClick={() => setMobile((v) => !v)}
               aria-expanded={mobile}
+              aria-controls="main-navigation"
               aria-label={mobile ? "Close menu" : "Open menu"}
             >
               {mobile ? <X /> : <Menu />}

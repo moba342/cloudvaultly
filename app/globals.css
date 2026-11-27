@@ -4856,3 +4856,47 @@ summary {
     font-weight: 400;
   }
 }
+
+/* Keep the seven-link header clear of search, comparison, and cart controls. */
+.site-header .main-nav {
+  gap: 20px;
+}
+@media (max-width: 1100px) {
+  .site-header .main-nav {
+    display: none;
+  }
+  .site-header .mobile-toggle {
+    display: inline-flex;
+  }
+  .site-header .nav-actions {
+    margin-left: auto;
+  }
+  .site-header .main-nav.open {
+    display: flex;
+    position: absolute;
+    top: 79px;
+    left: 0;
+    right: 0;
+    height: calc(100svh - 79px);
+    background: #121317;
+    padding: 24px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    font-size: 20px;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  .site-header .main-nav.open > a {
+    padding: 10px 0;
+  }
+  .site-header .main-nav > a[aria-current="page"]::after {
+    display: none;
+  }
+}
+@media (max-width: 767px) {
+  .site-header .main-nav.open {
+    top: 69px;
+    height: calc(100svh - 69px);
+  }
+}

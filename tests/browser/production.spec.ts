@@ -419,3 +419,66 @@ test("internal master reconciliation matches every existing owner variation exac
     ),
   );
 });
+
+for (const width of [1440, 1024, 390]) {
+  test(`header has the seven requested destinations at ${width}px`, async ({
+    page,
+    request,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/", { waitUntil: "networkidle" });
+    const toggle = page.getByRole("button", { name: "Open menu", exact: true });
+    if (await toggle.isVisible()) await toggle.click();
+    const menu = page.getByRole("navigation", {
+      name: "Main navigation",
+      exact: true,
+    });
+    await expect(menu).toBeVisible();
+    await expect(menu.getByRole("link")).toHaveText([
+      "Home",
+      "All Products",
+      "Product Categories",
+      "Compare",
+      "Guides",
+      "FAQ",
+      "Contact Us",
+    ]);
+    for (const href of [
+      "/",
+      "/catalog/",
+      "/categories/",
+      "/compare/",
+      "/guides/",
+      "/faq/",
+      "/contact/",
+    ]) {
+      expect((await request.get(href)).status()).toBe(200);
+    }
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    await menu
+      .getByRole("link", { name: "Product Categories", exact: true })
+      .click();
+    await expect(page).toHaveURL(/\/categories\/$/);
+    if (width <= 1100)
+      await expect(
+        page.getByRole("button", { name: "Open menu", exact: true }),
+      ).toBeVisible();
+    await expect(page.locator(".directory-grid > a")).toHaveCount(5);
+    await page
+      .locator(".directory-grid")
+      .getByRole("link", { name: /AI & APIs/ })
+      .click();
+    await expect(page.locator(".catalog-tabs button.active")).toHaveText(
+      "AI & APIs",
+    );
+    await page.goto("/guides/", { waitUntil: "networkidle" });
+    await expect(page.locator("h1")).toHaveText(
+      "Know your way around the marketplace.",
+    );
+    await expect(page.locator(".policy-content section")).toHaveCount(3);
+  });
+}
