@@ -386,3 +386,36 @@ test("request drafts do not require contact information or manual confirmation",
   expect(text).toContain("Unit: $15 USD / Line: $15 USD");
   expect(text).toContain("No payment has been collected");
 });
+
+test("internal master reconciliation matches every existing owner variation exactly", () => {
+  const master = JSON.parse(
+    readFileSync("data/internal/master-catalog.json", "utf8"),
+  );
+  const ownerRecords = master.records.filter(
+    (r: { publicationStatus: string }) =>
+      r.publicationStatus === "existing-storefront-listing",
+  );
+  expect(ownerRecords).toEqual(
+    accountProducts.flatMap((p) =>
+      p.variations.map((v) => ({
+        id: `${p.slug}:${v.id}`,
+        productId: p.slug,
+        variationId: v.id,
+        productName: p.name,
+        name: v.name,
+        priceCents: v.priceCents,
+        currency: "USD",
+        providerId: p.provider,
+        category: p.category,
+        specifications: p.specs,
+        description: v.description,
+        publicationStatus: "existing-storefront-listing",
+        salesEligibility: "unverified",
+        source: {
+          kind: "owner-confirmed-runtime",
+          file: "lib/account-catalog.ts",
+        },
+      })),
+    ),
+  );
+});

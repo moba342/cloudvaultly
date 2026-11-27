@@ -1,0 +1,2576 @@
+{
+  "schemaVersion": 1,
+  "reconciledDate": "2026-11-28",
+  "currency": "USD",
+  "masterDocument": "AGENTS (1).md — owner-supplied attachment",
+  "counts": {
+    "ownerConfirmedVariations": 68,
+    "internalPendingRecords": 22,
+    "total": 90
+  },
+  "notes": [
+    "Six existing quote-only service groups remain unchanged and are outside this 90-record account reconciliation.",
+    "This file is internal. It must never be imported by browser code or copied to public assets.",
+    "Listed source claims are not evidence of stock, authorization, transfer rights, model access, or guaranteed delivery."
+  ],
+  "records": [
+    {
+      "id": "aws-vcpu-accounts:option-01",
+      "productId": "aws-vcpu-accounts",
+      "variationId": "option-01",
+      "productName": "AWS vCPU Accounts",
+      "name": "AWS Free Trial accounts",
+      "priceCents": 1500,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-vcpu-accounts:option-02",
+      "productId": "aws-vcpu-accounts",
+      "variationId": "option-02",
+      "productName": "AWS vCPU Accounts",
+      "name": "AWS 8vCPUs accounts",
+      "priceCents": 2500,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-vcpu-accounts:option-03",
+      "productId": "aws-vcpu-accounts",
+      "variationId": "option-03",
+      "productName": "AWS vCPU Accounts",
+      "name": "AWS 32vCPUs accounts",
+      "priceCents": 3500,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-vcpu-accounts:option-04",
+      "productId": "aws-vcpu-accounts",
+      "variationId": "option-04",
+      "productName": "AWS vCPU Accounts",
+      "name": "AWS 64vCPUs accounts",
+      "priceCents": 11000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-vcpu-accounts:option-05",
+      "productId": "aws-vcpu-accounts",
+      "variationId": "option-05",
+      "productName": "AWS vCPU Accounts",
+      "name": "AWS 128vCPUs accounts",
+      "priceCents": 14500,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-vcpu-accounts:option-06",
+      "productId": "aws-vcpu-accounts",
+      "variationId": "option-06",
+      "productName": "AWS vCPU Accounts",
+      "name": "AWS 256vCPUs accounts",
+      "priceCents": 19900,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-vcpu-accounts:option-07",
+      "productId": "aws-vcpu-accounts",
+      "variationId": "option-07",
+      "productName": "AWS vCPU Accounts",
+      "name": "AWS 512vCPUs accounts",
+      "priceCents": 29900,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-vcpu-accounts:option-08",
+      "productId": "aws-vcpu-accounts",
+      "variationId": "option-08",
+      "productName": "AWS vCPU Accounts",
+      "name": "AWS 640vCPUs accounts",
+      "priceCents": 49900,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-vcpu-accounts:option-09",
+      "productId": "aws-vcpu-accounts",
+      "variationId": "option-09",
+      "productName": "AWS vCPU Accounts",
+      "name": "AWS 1920vCPUs accounts",
+      "priceCents": 129900,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-credit-accounts:option-01",
+      "productId": "aws-credit-accounts",
+      "variationId": "option-01",
+      "productName": "AWS Credits Accounts",
+      "name": "AWS 5K Credits",
+      "priceCents": 125000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Setup & consulting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-credit-accounts:option-02",
+      "productId": "aws-credit-accounts",
+      "variationId": "option-02",
+      "productName": "AWS Credits Accounts",
+      "name": "AWS 10K Credits",
+      "priceCents": 250000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Setup & consulting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-credit-accounts:option-03",
+      "productId": "aws-credit-accounts",
+      "variationId": "option-03",
+      "productName": "AWS Credits Accounts",
+      "name": "AWS 25K Credits",
+      "priceCents": 650000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Setup & consulting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-credit-accounts:option-04",
+      "productId": "aws-credit-accounts",
+      "variationId": "option-04",
+      "productName": "AWS Credits Accounts",
+      "name": "AWS 100K Credits",
+      "priceCents": 1800000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Setup & consulting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-bedrock-ai-accounts:option-01",
+      "productId": "aws-bedrock-ai-accounts",
+      "variationId": "option-01",
+      "productName": "AWS Bedrock AI Accounts",
+      "name": "32vCPUs 10RPM Bedrock Enabled Accounts",
+      "priceCents": 7000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-bedrock-ai-accounts:option-02",
+      "productId": "aws-bedrock-ai-accounts",
+      "variationId": "option-02",
+      "productName": "AWS Bedrock AI Accounts",
+      "name": "32vCPUs 50RPM Bedrock Enabled Accounts",
+      "priceCents": 7000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-bedrock-ai-accounts:option-03",
+      "productId": "aws-bedrock-ai-accounts",
+      "variationId": "option-03",
+      "productName": "AWS Bedrock AI Accounts",
+      "name": "256vCPUs 10K RPM Bedrock Enabled Accounts",
+      "priceCents": 90000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-bedrock-ai-accounts:option-04",
+      "productId": "aws-bedrock-ai-accounts",
+      "variationId": "option-04",
+      "productName": "AWS Bedrock AI Accounts",
+      "name": "512vCPUs 10K RPM and High TPM Bedrock Enabled Accounts",
+      "priceCents": 550000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-bedrock-ai-accounts:option-05",
+      "productId": "aws-bedrock-ai-accounts",
+      "variationId": "option-05",
+      "productName": "AWS Bedrock AI Accounts",
+      "name": "640vCPUs 10K RPM and High TPM Bedrock F5.2",
+      "priceCents": 650000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-bedrock-ai-accounts:option-06",
+      "productId": "aws-bedrock-ai-accounts",
+      "variationId": "option-06",
+      "productName": "AWS Bedrock AI Accounts",
+      "name": "1920vCPUs 10K RPM and High TPM With 4.6 / 4.7 / 4.8 / Opus 5 / Fable 5 Supported",
+      "priceCents": 999900,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-bedrock-ai-accounts:option-07",
+      "productId": "aws-bedrock-ai-accounts",
+      "variationId": "option-07",
+      "productName": "AWS Bedrock AI Accounts",
+      "name": "AWS 5K Credits With 10K RPM Bedrock Enabled Accounts",
+      "priceCents": 109900,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-bedrock-ai-accounts:option-08",
+      "productId": "aws-bedrock-ai-accounts",
+      "variationId": "option-08",
+      "productName": "AWS Bedrock AI Accounts",
+      "name": "AWS 10K Credits With 10K RPM Bedrock Enabled Accounts",
+      "priceCents": 109900,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-bedrock-ai-accounts:option-09",
+      "productId": "aws-bedrock-ai-accounts",
+      "variationId": "option-09",
+      "productName": "AWS Bedrock AI Accounts",
+      "name": "AWS 25K Credits With 10K RPM Bedrock Enabled Accounts",
+      "priceCents": 250000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "azure-accounts:option-01",
+      "productId": "azure-accounts",
+      "variationId": "option-01",
+      "productName": "Azure Accounts",
+      "name": "Free Trial with $200 credits",
+      "priceCents": 3500,
+      "currency": "USD",
+      "providerId": "azure",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "azure-accounts:option-02",
+      "productId": "azure-accounts",
+      "variationId": "option-02",
+      "productName": "Azure Accounts",
+      "name": "Pay as you go",
+      "priceCents": 5500,
+      "currency": "USD",
+      "providerId": "azure",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "azure-accounts:option-03",
+      "productId": "azure-accounts",
+      "variationId": "option-03",
+      "productName": "Azure Accounts",
+      "name": "Azure 5K Credits Account",
+      "priceCents": 755000,
+      "currency": "USD",
+      "providerId": "azure",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "azure-accounts:option-04",
+      "productId": "azure-accounts",
+      "variationId": "option-04",
+      "productName": "Azure Accounts",
+      "name": "Azure 10K Credits Account with GPT Enabled",
+      "priceCents": 150000,
+      "currency": "USD",
+      "providerId": "azure",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "azure-gpt-ai-accounts:option-01",
+      "productId": "azure-gpt-ai-accounts",
+      "variationId": "option-01",
+      "productName": "Azure GPT AI Accounts",
+      "name": "Azure 5K Credits With GPT 6 Astra High TPM T5",
+      "priceCents": 99900,
+      "currency": "USD",
+      "providerId": "azure",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "azure-gpt-ai-accounts:option-02",
+      "productId": "azure-gpt-ai-accounts",
+      "variationId": "option-02",
+      "productName": "Azure GPT AI Accounts",
+      "name": "Azure 10K Credits With GPT 6 Astra High TPM T5",
+      "priceCents": 199900,
+      "currency": "USD",
+      "providerId": "azure",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "azure-gpt-ai-accounts:option-03",
+      "productId": "azure-gpt-ai-accounts",
+      "variationId": "option-03",
+      "productName": "Azure GPT AI Accounts",
+      "name": "Azure 25K Credits With GPT 6 Astra High TPM T5",
+      "priceCents": 550000,
+      "currency": "USD",
+      "providerId": "azure",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "azure-gpt-ai-accounts:option-04",
+      "productId": "azure-gpt-ai-accounts",
+      "variationId": "option-04",
+      "productName": "Azure GPT AI Accounts",
+      "name": "Azure 100K Credits With GPT 6 Astra High TPM T5",
+      "priceCents": 1450000,
+      "currency": "USD",
+      "providerId": "azure",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "digital-ocean-accounts:option-01",
+      "productId": "digital-ocean-accounts",
+      "variationId": "option-01",
+      "productName": "Digital Ocean Accounts",
+      "name": "3 Droplets free trial",
+      "priceCents": 2000,
+      "currency": "USD",
+      "providerId": "digital-ocean",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "digital-ocean-accounts:option-02",
+      "productId": "digital-ocean-accounts",
+      "variationId": "option-02",
+      "productName": "Digital Ocean Accounts",
+      "name": "10 Droplets free trial",
+      "priceCents": 3000,
+      "currency": "USD",
+      "providerId": "digital-ocean",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "digital-ocean-accounts:option-03",
+      "productId": "digital-ocean-accounts",
+      "variationId": "option-03",
+      "productName": "Digital Ocean Accounts",
+      "name": "Port 25 open 200 droplets account",
+      "priceCents": 580000,
+      "currency": "USD",
+      "providerId": "digital-ocean",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "digital-ocean-accounts:option-04",
+      "productId": "digital-ocean-accounts",
+      "variationId": "option-04",
+      "productName": "Digital Ocean Accounts",
+      "name": "Port 25 open 500 droplets account",
+      "priceCents": 980000,
+      "currency": "USD",
+      "providerId": "digital-ocean",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "google-cloud-accounts:option-01",
+      "productId": "google-cloud-accounts",
+      "variationId": "option-01",
+      "productName": "Google Cloud Accounts",
+      "name": "Free Trial $300 accounts",
+      "priceCents": 5500,
+      "currency": "USD",
+      "providerId": "google-cloud",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "google-cloud-accounts:option-02",
+      "productId": "google-cloud-accounts",
+      "variationId": "option-02",
+      "productName": "Google Cloud Accounts",
+      "name": "GCP $300 Credits With Paid accounts",
+      "priceCents": 8000,
+      "currency": "USD",
+      "providerId": "google-cloud",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "google-cloud-accounts:option-03",
+      "productId": "google-cloud-accounts",
+      "variationId": "option-03",
+      "productName": "Google Cloud Accounts",
+      "name": "GCP 2K Credits With Paid accounts",
+      "priceCents": 19900,
+      "currency": "USD",
+      "providerId": "google-cloud",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "google-cloud-accounts:option-04",
+      "productId": "google-cloud-accounts",
+      "variationId": "option-04",
+      "productName": "Google Cloud Accounts",
+      "name": "GCP 5K Credits With Paid accounts",
+      "priceCents": 69900,
+      "currency": "USD",
+      "providerId": "google-cloud",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "google-cloud-accounts:option-05",
+      "productId": "google-cloud-accounts",
+      "variationId": "option-05",
+      "productName": "Google Cloud Accounts",
+      "name": "GCP 10K Credits With Paid accounts",
+      "priceCents": 129900,
+      "currency": "USD",
+      "providerId": "google-cloud",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "google-cloud-accounts:option-06",
+      "productId": "google-cloud-accounts",
+      "variationId": "option-06",
+      "productName": "Google Cloud Accounts",
+      "name": "GCP 25K Credits With Paid accounts",
+      "priceCents": 299900,
+      "currency": "USD",
+      "providerId": "google-cloud",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "gcp-gemini-ai-accounts:option-01",
+      "productId": "gcp-gemini-ai-accounts",
+      "variationId": "option-01",
+      "productName": "GCP VT Gemini AI Accounts",
+      "name": "GCP 2K Credits With VT Gemini AI F5.2 and F5.2",
+      "priceCents": 29900,
+      "currency": "USD",
+      "providerId": "google-cloud",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "gcp-gemini-ai-accounts:option-02",
+      "productId": "gcp-gemini-ai-accounts",
+      "variationId": "option-02",
+      "productName": "GCP VT Gemini AI Accounts",
+      "name": "GCP 5K Credits With VT Gemini AI F5.2 and F5.2",
+      "priceCents": 99900,
+      "currency": "USD",
+      "providerId": "google-cloud",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "gcp-gemini-ai-accounts:option-03",
+      "productId": "gcp-gemini-ai-accounts",
+      "variationId": "option-03",
+      "productName": "GCP VT Gemini AI Accounts",
+      "name": "GCP 10K Credits With VT Gemini AI F5.2 and F5.2",
+      "priceCents": 189900,
+      "currency": "USD",
+      "providerId": "google-cloud",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "gcp-gemini-ai-accounts:option-04",
+      "productId": "gcp-gemini-ai-accounts",
+      "variationId": "option-04",
+      "productName": "GCP VT Gemini AI Accounts",
+      "name": "GCP 25K Credits With VT Gemini AI F5.2 and F5.2",
+      "priceCents": 550000,
+      "currency": "USD",
+      "providerId": "google-cloud",
+      "category": "AI & APIs",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "hetzner-accounts:option-01",
+      "productId": "hetzner-accounts",
+      "variationId": "option-01",
+      "productName": "Hetzner Accounts",
+      "name": "Hetzner Free Trial Accounts",
+      "priceCents": 3000,
+      "currency": "USD",
+      "providerId": "hetzner",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "hetzner-accounts:option-02",
+      "productId": "hetzner-accounts",
+      "variationId": "option-02",
+      "productName": "Hetzner Accounts",
+      "name": "Hetzner Port Limit 50 Servers",
+      "priceCents": 3500,
+      "currency": "USD",
+      "providerId": "hetzner",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "kamatera-accounts:option-01",
+      "productId": "kamatera-accounts",
+      "variationId": "option-01",
+      "productName": "Kamatera Accounts",
+      "name": "Free trial account",
+      "priceCents": 3000,
+      "currency": "USD",
+      "providerId": "kamatera",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "kamatera-accounts:option-02",
+      "productId": "kamatera-accounts",
+      "variationId": "option-02",
+      "productName": "Kamatera Accounts",
+      "name": "Port 25 open account",
+      "priceCents": 5000,
+      "currency": "USD",
+      "providerId": "kamatera",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "linode-accounts:option-01",
+      "productId": "linode-accounts",
+      "variationId": "option-01",
+      "productName": "Linode Accounts",
+      "name": "Free trial account",
+      "priceCents": 3000,
+      "currency": "USD",
+      "providerId": "linode",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "linode-accounts:option-02",
+      "productId": "linode-accounts",
+      "variationId": "option-02",
+      "productName": "Linode Accounts",
+      "name": "Port 25 open with 10 IP account",
+      "priceCents": 12000,
+      "currency": "USD",
+      "providerId": "linode",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "linode-accounts:option-03",
+      "productId": "linode-accounts",
+      "variationId": "option-03",
+      "productName": "Linode Accounts",
+      "name": "Port 25 open with 50 IP account",
+      "priceCents": 48000,
+      "currency": "USD",
+      "providerId": "linode",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "oracle-cloud-accounts:option-01",
+      "productId": "oracle-cloud-accounts",
+      "variationId": "option-01",
+      "productName": "Oracle Cloud Accounts",
+      "name": "Free trial account",
+      "priceCents": 4500,
+      "currency": "USD",
+      "providerId": "oracle-cloud",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "oracle-cloud-accounts:option-02",
+      "productId": "oracle-cloud-accounts",
+      "variationId": "option-02",
+      "productName": "Oracle Cloud Accounts",
+      "name": "Pay as you go account",
+      "priceCents": 12000,
+      "currency": "USD",
+      "providerId": "oracle-cloud",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "ovhcloud-accounts:option-01",
+      "productId": "ovhcloud-accounts",
+      "variationId": "option-01",
+      "productName": "OVHcloud Account",
+      "name": "Free Trial 34vCPUs",
+      "priceCents": 3000,
+      "currency": "USD",
+      "providerId": "ovhcloud",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "ovhcloud-accounts:option-02",
+      "productId": "ovhcloud-accounts",
+      "variationId": "option-02",
+      "productName": "OVHcloud Account",
+      "name": "Paid 34vCPUs",
+      "priceCents": 8000,
+      "currency": "USD",
+      "providerId": "ovhcloud",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "amazon-ses-accounts:option-01",
+      "productId": "amazon-ses-accounts",
+      "variationId": "option-01",
+      "productName": "Amazon SES Account",
+      "name": "SMTP 50K Daily Limits Account",
+      "priceCents": 50000,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "amazon-ses-accounts:option-02",
+      "productId": "amazon-ses-accounts",
+      "variationId": "option-02",
+      "productName": "Amazon SES Account",
+      "name": "SMTP 50K Daily Limits With 3 Regions Account",
+      "priceCents": 89900,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "amazon-ses-accounts:option-03",
+      "productId": "amazon-ses-accounts",
+      "variationId": "option-03",
+      "productName": "Amazon SES Account",
+      "name": "SMTP 100K Daily Limits Account",
+      "priceCents": 159900,
+      "currency": "USD",
+      "providerId": "aws",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "upcloud-accounts:option-01",
+      "productId": "upcloud-accounts",
+      "variationId": "option-01",
+      "productName": "Upcloud Accounts",
+      "name": "Free Trial",
+      "priceCents": 3000,
+      "currency": "USD",
+      "providerId": "upcloud",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "upcloud-accounts:option-02",
+      "productId": "upcloud-accounts",
+      "variationId": "option-02",
+      "productName": "Upcloud Accounts",
+      "name": "Upcloud Paid Accounts",
+      "priceCents": 7500,
+      "currency": "USD",
+      "providerId": "upcloud",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "ibm-cloud-accounts:option-01",
+      "productId": "ibm-cloud-accounts",
+      "variationId": "option-01",
+      "productName": "IBM Cloud Accounts",
+      "name": "Free trial account",
+      "priceCents": 4500,
+      "currency": "USD",
+      "providerId": "ibm",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "ibm-cloud-accounts:option-02",
+      "productId": "ibm-cloud-accounts",
+      "variationId": "option-02",
+      "productName": "IBM Cloud Accounts",
+      "name": "Pay as you go account",
+      "priceCents": 12000,
+      "currency": "USD",
+      "providerId": "ibm",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "ibm-cloud-accounts:option-03",
+      "productId": "ibm-cloud-accounts",
+      "variationId": "option-03",
+      "productName": "IBM Cloud Accounts",
+      "name": "IBM Port 25 Open account",
+      "priceCents": 8000,
+      "currency": "USD",
+      "providerId": "ibm",
+      "category": "Cloud computing",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "heroku-cloud-accounts:option-01",
+      "productId": "heroku-cloud-accounts",
+      "variationId": "option-01",
+      "productName": "Heroku Cloud Accounts",
+      "name": "Free trial and port 25 open",
+      "priceCents": 5000,
+      "currency": "USD",
+      "providerId": "heroku",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "heroku-cloud-accounts:option-02",
+      "productId": "heroku-cloud-accounts",
+      "variationId": "option-02",
+      "productName": "Heroku Cloud Accounts",
+      "name": "Heroku Port 25 open",
+      "priceCents": 8500,
+      "currency": "USD",
+      "providerId": "heroku",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "vultr-cloud-accounts:option-01",
+      "productId": "vultr-cloud-accounts",
+      "variationId": "option-01",
+      "productName": "Vultr Cloud Accounts",
+      "name": "Vultr $200 Credit",
+      "priceCents": 3000,
+      "currency": "USD",
+      "providerId": "vultr",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "vultr-cloud-accounts:option-02",
+      "productId": "vultr-cloud-accounts",
+      "variationId": "option-02",
+      "productName": "Vultr Cloud Accounts",
+      "name": "Vultr $250 Credit",
+      "priceCents": 5500,
+      "currency": "USD",
+      "providerId": "vultr",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "vultr-cloud-accounts:option-03",
+      "productId": "vultr-cloud-accounts",
+      "variationId": "option-03",
+      "productName": "Vultr Cloud Accounts",
+      "name": "Vultr $95 Credit",
+      "priceCents": 5500,
+      "currency": "USD",
+      "providerId": "vultr",
+      "category": "Cloud hosting",
+      "specifications": [
+        ["Currency", "USD"],
+        [
+          "Pricing",
+          "Selected account configuration; cloud usage charges are separate"
+        ],
+        ["Eligibility", "Subject to provider requirements"],
+        ["Credits & access", "Listed specifications require confirmation"],
+        ["Delivery", "Confirmed before payment"]
+      ],
+      "description": "Listed configuration; credits, quotas, model access, and delivery require confirmation.",
+      "publicationStatus": "existing-storefront-listing",
+      "salesEligibility": "unverified",
+      "source": {
+        "kind": "owner-confirmed-runtime",
+        "file": "lib/account-catalog.ts"
+      }
+    },
+    {
+      "id": "aws-1k-credit",
+      "productId": "aws-1k-credit",
+      "variationId": null,
+      "productName": "AWS 1K Credit",
+      "name": "AWS 1K Credit",
+      "priceCents": 25000,
+      "currency": "USD",
+      "providerSourceId": "aws",
+      "providerName": "Amazon Web Services",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "$1,000 AWS Credit",
+        "features": ["Old/New Condition", "Worldwide Working", "24/7 Support"],
+        "highlight": "$1,000 AWS Credit",
+        "delivery": "2-8 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "gcp-400-credit",
+      "productId": "gcp-400-credit",
+      "variationId": null,
+      "productName": "GCP $400 Credit",
+      "name": "GCP $400 Credit",
+      "priceCents": 7000,
+      "currency": "USD",
+      "providerSourceId": "gcp",
+      "providerName": "Google Cloud Platform",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "$400 GCP Credit",
+        "features": [
+          "All Services Access",
+          "Worldwide Working",
+          "24/7 Support"
+        ],
+        "highlight": "$400 GCP Credit",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "gcp-1k-credit",
+      "productId": "gcp-1k-credit",
+      "variationId": null,
+      "productName": "GCP 1K Credit",
+      "name": "GCP 1K Credit",
+      "priceCents": 19900,
+      "currency": "USD",
+      "providerSourceId": "gcp",
+      "providerName": "Google Cloud Platform",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "$1,000 GCP Credit",
+        "features": [
+          "Compute/Storage/AI",
+          "7 Days Replacement",
+          "30min-12hr Delivery"
+        ],
+        "highlight": "$1,000 GCP Credit",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "azure-1k-credit",
+      "productId": "azure-1k-credit",
+      "variationId": null,
+      "productName": "Azure 1K Credit",
+      "name": "Azure 1K Credit",
+      "priceCents": 19900,
+      "currency": "USD",
+      "providerSourceId": "azure",
+      "providerName": "Microsoft Azure",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "$1,000 Azure Credit",
+        "features": [
+          "VM/Storage/AI",
+          "7 Days Replacement",
+          "30min-12hr Delivery"
+        ],
+        "highlight": "$1,000 Azure Credit",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "azure-25k-credit",
+      "productId": "azure-25k-credit",
+      "variationId": null,
+      "productName": "Azure 25K Credit",
+      "name": "Azure 25K Credit",
+      "priceCents": 199900,
+      "currency": "USD",
+      "providerSourceId": "azure",
+      "providerName": "Microsoft Azure",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "$25,000 Azure Credit",
+        "features": [
+          "All Services Access",
+          "7 Days Replacement",
+          "Priority Support"
+        ],
+        "highlight": "$25,000 Azure Credit",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "do-close-port-25",
+      "productId": "do-close-port-25",
+      "variationId": null,
+      "productName": "DigitalOcean Close Port 25",
+      "name": "DigitalOcean Close Port 25",
+      "priceCents": 5000,
+      "currency": "USD",
+      "providerSourceId": "digitalocean",
+      "providerName": "DigitalOcean",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "Close Port 25 Droplet",
+        "features": ["Verified Account", "Worldwide Working", "24/7 Support"],
+        "highlight": "Close Port 25 Droplet",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "do-open-port-3",
+      "productId": "do-open-port-3",
+      "variationId": null,
+      "productName": "DigitalOcean Open Port 3",
+      "name": "DigitalOcean Open Port 3",
+      "priceCents": 9900,
+      "currency": "USD",
+      "providerSourceId": "digitalocean",
+      "providerName": "DigitalOcean",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "Open Port 3 Droplet",
+        "features": [
+          "Full Access",
+          "7 Days Replacement",
+          "30min-12hr Delivery"
+        ],
+        "highlight": "Open Port 3 Droplet",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "do-open-port-10",
+      "productId": "do-open-port-10",
+      "variationId": null,
+      "productName": "DigitalOcean Open Port 10",
+      "name": "DigitalOcean Open Port 10",
+      "priceCents": 19900,
+      "currency": "USD",
+      "providerSourceId": "digitalocean",
+      "providerName": "DigitalOcean",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "Open Port 10 Droplet",
+        "features": ["Full Access", "Worldwide Working", "24/7 Support"],
+        "highlight": "Open Port 10 Droplet",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "do-open-port-25",
+      "productId": "do-open-port-25",
+      "variationId": null,
+      "productName": "DigitalOcean Open Port 25",
+      "name": "DigitalOcean Open Port 25",
+      "priceCents": 29900,
+      "currency": "USD",
+      "providerSourceId": "digitalocean",
+      "providerName": "DigitalOcean",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "Open Port 25 Droplet",
+        "features": ["Full Access", "7 Days Replacement", "Priority Support"],
+        "highlight": "Open Port 25 Droplet",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "vultr-300-credit",
+      "productId": "vultr-300-credit",
+      "variationId": null,
+      "productName": "Vultr $300 Credit",
+      "name": "Vultr $300 Credit",
+      "priceCents": 9900,
+      "currency": "USD",
+      "providerSourceId": "vultr",
+      "providerName": "Vultr",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "$300 Vultr Credit",
+        "features": [
+          "All Services Access",
+          "7 Days Replacement",
+          "30min-12hr Delivery"
+        ],
+        "highlight": "$300 Vultr Credit",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "oracle-new",
+      "productId": "oracle-new",
+      "variationId": null,
+      "productName": "Oracle New Account",
+      "name": "Oracle New Account",
+      "priceCents": 4000,
+      "currency": "USD",
+      "providerSourceId": "oracle",
+      "providerName": "Oracle Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "New Oracle Account",
+        "features": ["Fresh Account", "Worldwide Working", "24/7 Support"],
+        "highlight": "Fresh New Account",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "oracle-old",
+      "productId": "oracle-old",
+      "variationId": null,
+      "productName": "Oracle Old Account",
+      "name": "Oracle Old Account",
+      "priceCents": 9000,
+      "currency": "USD",
+      "providerSourceId": "oracle",
+      "providerName": "Oracle Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "Old Oracle Account",
+        "features": [
+          "Aged Account",
+          "7 Days Replacement",
+          "30min-12hr Delivery"
+        ],
+        "highlight": "Aged Account",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "oracle-upgraded",
+      "productId": "oracle-upgraded",
+      "variationId": null,
+      "productName": "Oracle Upgraded Account",
+      "name": "Oracle Upgraded Account",
+      "priceCents": 13000,
+      "currency": "USD",
+      "providerSourceId": "oracle",
+      "providerName": "Oracle Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "Upgraded Account",
+        "features": ["Higher Limits", "Worldwide Working", "24/7 Support"],
+        "highlight": "Upgraded Higher Limits",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "alibaba-personal",
+      "productId": "alibaba-personal",
+      "variationId": null,
+      "productName": "Alibaba Personal",
+      "name": "Alibaba Personal",
+      "priceCents": 5000,
+      "currency": "USD",
+      "providerSourceId": "alibaba",
+      "providerName": "Alibaba Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "Personal Account",
+        "features": [
+          "ECS/OSS/RDS",
+          "7 Days Replacement",
+          "30min-12hr Delivery"
+        ],
+        "highlight": "Personal Account",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "alibaba-business",
+      "productId": "alibaba-business",
+      "variationId": null,
+      "productName": "Alibaba Business",
+      "name": "Alibaba Business",
+      "priceCents": 9000,
+      "currency": "USD",
+      "providerSourceId": "alibaba",
+      "providerName": "Alibaba Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "Business Account",
+        "features": [
+          "All Services Access",
+          "Worldwide Working",
+          "24/7 Support"
+        ],
+        "highlight": "Business Account",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "hetzner-5-server",
+      "productId": "hetzner-5-server",
+      "variationId": null,
+      "productName": "Hetzner 5 Server Limit",
+      "name": "Hetzner 5 Server Limit",
+      "priceCents": 4500,
+      "currency": "USD",
+      "providerSourceId": "hetzner",
+      "providerName": "Hetzner Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "5 Server Limit",
+        "features": [
+          "Cloud/Dedicated",
+          "7 Days Replacement",
+          "30min-12hr Delivery"
+        ],
+        "highlight": "5 Server Limit",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "hetzner-10-server",
+      "productId": "hetzner-10-server",
+      "variationId": null,
+      "productName": "Hetzner 10 Server Limit",
+      "name": "Hetzner 10 Server Limit",
+      "priceCents": 9000,
+      "currency": "USD",
+      "providerSourceId": "hetzner",
+      "providerName": "Hetzner Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "10 Server Limit",
+        "features": ["All EU Regions", "Worldwide Working", "24/7 Support"],
+        "highlight": "10 Server Limit",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "hetzner-25-server",
+      "productId": "hetzner-25-server",
+      "variationId": null,
+      "productName": "Hetzner 25 Server Limit",
+      "name": "Hetzner 25 Server Limit",
+      "priceCents": 19000,
+      "currency": "USD",
+      "providerSourceId": "hetzner",
+      "providerName": "Hetzner Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "25 Server Limit",
+        "features": [
+          "Cloud/Storage/LB",
+          "7 Days Replacement",
+          "30min-12hr Delivery"
+        ],
+        "highlight": "25 Server Limit",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "hetzner-100-server",
+      "productId": "hetzner-100-server",
+      "variationId": null,
+      "productName": "Hetzner 100 Server Limit",
+      "name": "Hetzner 100 Server Limit",
+      "priceCents": 99900,
+      "currency": "USD",
+      "providerSourceId": "hetzner",
+      "providerName": "Hetzner Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "100 Server Limit",
+        "features": [
+          "Enterprise Grade",
+          "Worldwide Working",
+          "Priority Support"
+        ],
+        "highlight": "100 Server Limit",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "hetzner-old",
+      "productId": "hetzner-old",
+      "variationId": null,
+      "productName": "Hetzner Old Account",
+      "name": "Hetzner Old Account",
+      "priceCents": 18000,
+      "currency": "USD",
+      "providerSourceId": "hetzner",
+      "providerName": "Hetzner Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "Old/Aged Account",
+        "features": [
+          "Established History",
+          "7 Days Replacement",
+          "24/7 Support"
+        ],
+        "highlight": "Old Aged Account",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "atlantic-free-trial",
+      "productId": "atlantic-free-trial",
+      "variationId": null,
+      "productName": "Atlantic Free Trial",
+      "name": "Atlantic Free Trial",
+      "priceCents": 5000,
+      "currency": "USD",
+      "providerSourceId": "atlantic",
+      "providerName": "Atlantic.Net Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "Free Trial Account",
+        "features": [
+          "Full Access",
+          "7 Days Replacement",
+          "30min-12hr Delivery"
+        ],
+        "highlight": "Free Trial Account",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    },
+    {
+      "id": "atlantic-port25-open",
+      "productId": "atlantic-port25-open",
+      "variationId": null,
+      "productName": "Atlantic Port 25 Open",
+      "name": "Atlantic Port 25 Open",
+      "priceCents": 19900,
+      "currency": "USD",
+      "providerSourceId": "atlantic",
+      "providerName": "Atlantic.Net Cloud",
+      "publicationStatus": "internal-only",
+      "salesEligibility": "unverified",
+      "sourceClaims": {
+        "description": "Port 25 Open Account",
+        "features": [
+          "All Services Access",
+          "Worldwide Working",
+          "24/7 Support"
+        ],
+        "highlight": "Port 25 Open",
+        "delivery": "30min-12 Hours",
+        "guarantee": "7 Days"
+      },
+      "source": {
+        "kind": "repository-reference",
+        "file": "lib/products.ts",
+        "commit": "a55e3011144e3879d21855e44e32e29ad83d8f2a",
+        "url": "https://github.com/shimentosh/buyawsaccount/blob/a55e3011144e3879d21855e44e32e29ad83d8f2a/lib/products.ts",
+        "masterAppendix": "B"
+      }
+    }
+  ]
+}
