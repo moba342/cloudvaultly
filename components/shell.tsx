@@ -247,6 +247,17 @@ export function ProviderIcon({
   id: string;
   className?: string;
 }) {
+  const provider = providers.find((p) => p.slug === id);
+  if (provider && "monogram" in provider) {
+    return (
+      <span
+        className={`provider-icon provider-monogram ${className}`}
+        aria-hidden="true"
+      >
+        {provider.monogram}
+      </span>
+    );
+  }
   return (
     <span className={`provider-icon ${id} ${className}`}>
       <img
@@ -293,7 +304,7 @@ export function Footer() {
           </div>
           <div>
             <h3>Cloud providers</h3>
-            {providers.map((p) => (
+            {providers.slice(0, 4).map((p) => (
               <Link
                 prefetch={false}
                 key={p.slug}

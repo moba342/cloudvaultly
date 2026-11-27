@@ -21,6 +21,9 @@ import { providers, faqs } from "@/lib/catalog";
 import { ProviderIcon } from "./shell";
 import { Catalog } from "./catalog";
 import { BackgroundPaths } from "./ui/background-paths";
+const homeProviders = providers.filter((p) =>
+  ["aws", "azure", "google-cloud", "ibm"].includes(p.slug),
+);
 export function Infrastructure() {
   return (
     <div
@@ -203,7 +206,7 @@ export function Home() {
               <span>One marketplace.</span>
             </p>
             <div className="provider-logos">
-              {providers.map((p) => (
+              {homeProviders.map((p) => (
                 <Link
                   prefetch={false}
                   href={`/providers/${p.slug}/`}
@@ -259,7 +262,7 @@ export function Home() {
             </Link>
           </div>
           <div className="provider-grid">
-            {providers.map((p, i) => (
+            {homeProviders.map((p, i) => (
               <Link
                 prefetch={false}
                 className="provider-card card"

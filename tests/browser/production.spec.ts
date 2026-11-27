@@ -1,6 +1,8 @@
 import { test as base, expect } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { captureVisualContract, viewports } from "./visual-contract";
+import { accountProducts } from "../../lib/account-catalog";
+import { formatUSD, requestPricing } from "../../lib/pricing";
 
 const test = base.extend<{ runtimeAudit: void }>({
   runtimeAudit: [
@@ -236,4 +238,116 @@ test("server-rendered content remains readable without JavaScript", async ({
   } finally {
     await context.close();
   }
+});
+
+test("all owner-supplied account variations retain their confirmed USD prices", () => {
+  const expected = [
+    [15, 25, 35, 110, 145, 199, 299, 499, 1299],
+    [1250, 2500, 6500, 18000],
+    [70, 70, 900, 5500, 6500, 9999, 1099, 1099, 2500],
+    [35, 55, 7550, 1500],
+    [999, 1999, 5500, 14500],
+    [20, 30, 5800, 9800],
+    [55, 80, 199, 699, 1299, 2999],
+    [299, 999, 1899, 5500],
+    [30, 35],
+    [30, 50],
+    [30, 120, 480],
+    [45, 120],
+    [30, 80],
+    [500, 899, 1599],
+    [30, 75],
+    [45, 120, 80],
+    [50, 85],
+    [30, 55, 55],
+  ];
+  expect(accountProducts).toHaveLength(18);
+  expect(accountProducts.flatMap((p) => p.variations)).toHaveLength(68);
+  expect(
+    accountProducts.map((p) => p.variations.map((v) => v.priceCents)),
+  ).toEqual(expected.map((prices) => prices.map((p) => p * 100)));
+  expect(new Set(accountProducts.map((p) => p.slug)).size).toBe(18);
+  for (const p of accountProducts)
+    expect(new Set(p.variations.map((v) => v.id)).size).toBe(
+      p.variations.length,
+    );
+  expect(
+    requestPricing([
+      { slug: "aws-vcpu-accounts", variation: "option-02", quantity: 3 },
+      { slug: "azure-accounts", variation: "option-03", quantity: 2 },
+    ]),
+  ).toEqual({ subtotalCents: 1517500, quoteRequired: false });
+  expect(
+    requestPricing([
+      { slug: "aws-vcpu-accounts", variation: "option-02", quantity: 2 },
+      { slug: "aws-cloud-compute", variation: "general", quantity: 1 },
+    ]),
+  ).toEqual({ subtotalCents: 5000, quoteRequired: true });
+  expect(formatUSD(109900)).toBe("$1,099");
+});
+
+test("account selection updates prices, cart quantities, and downloaded request", async ({
+  page,
+}) => {
+  await page.goto("/products/aws-vcpu-accounts/");
+  await expect(page.locator(".detail-price strong")).toHaveText("$15");
+  await page.getByRole("radio", { name: /AWS 64vCPUs accounts/ }).check();
+  await expect(page.locator(".detail-price strong")).toHaveText("$110");
+  await page
+    .getByRole("button", { name: "Add to request", exact: true })
+    .click();
+  await page.goto("/cart/");
+  await expect(page.locator(".cart-line-copy")).toContainText(
+    "AWS 64vCPUs accounts",
+  );
+  await expect(page.locator(".summary-price strong")).toHaveText("$110");
+  await page
+    .getByRole("button", {
+      name: "Increase AWS vCPU Accounts quantity",
+      exact: true,
+    })
+    .click();
+  await expect(page.locator(".summary-price strong")).toHaveText("$220");
+  await page.goto("/checkout/");
+  await page.getByRole("textbox", { name: "Full name" }).fill("Account Buyer");
+  await page
+    .getByRole("textbox", { name: "Email address" })
+    .fill("buyer@example.com");
+  await page
+    .getByRole("textbox", { name: "Project requirements" })
+    .fill("Please confirm region and availability for this configuration.");
+  await page.getByRole("checkbox").check();
+  const downloadPromise = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Download quote request" }).click();
+  const download = await downloadPromise;
+  const file = await download.path();
+  expect(file).toBeTruthy();
+  const text = readFileSync(file!, "utf8");
+  expect(text).toContain("Unit: $110 USD / Line: $220 USD");
+  expect(text).toContain("Listed configuration subtotal: $220 USD");
+});
+
+test("new product illustrations load and long account labels fit on mobile", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/products/aws-bedrock-ai-accounts/");
+  await expect(page.getByRole("radio")).toHaveCount(9);
+  const image = page.locator(".detail-art img");
+  await expect(image).toBeVisible();
+  await expect
+    .poll(() =>
+      image.evaluate(
+        (img: HTMLImageElement) => img.complete && img.naturalWidth > 0,
+      ),
+    )
+    .toBe(true);
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+  await page.goto("/providers/digital-ocean/");
+  await expect(page.locator("h1")).toContainText("DigitalOcean");
+  await expect(page.locator(".product-card")).toHaveCount(1);
 });

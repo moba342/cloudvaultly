@@ -25,6 +25,12 @@ import { products, providerFor, type Product, faqs } from "@/lib/catalog";
 import { useStore } from "./store";
 import { ProviderIcon } from "./shell";
 import { ProductCard, serviceIcons } from "./catalog";
+import {
+  formatUSD,
+  linePrice,
+  requestPricing,
+  startingPrice,
+} from "@/lib/pricing";
 export function Breadcrumb({
   items,
 }: {
@@ -54,6 +60,7 @@ export function ProductDetail({ product: p }: { product: Product }) {
   const [variation, setVariation] = useState(p.variations[0].id);
   const { add, compare, toggleCompare } = useStore();
   const Icon = serviceIcons[p.icon];
+  const selected = p.variations.find((v) => v.id === variation)!;
   return (
     <>
       <div className="wrap">
@@ -66,13 +73,27 @@ export function ProductDetail({ product: p }: { product: Product }) {
         <div className="product-detail">
           <div className="product-detail-visual">
             <div className="detail-art" aria-hidden="true">
-              <div className="detail-art-ring" />
-              <div className="detail-art-ring second" />
-              <div className="detail-art-core">
-                <Icon size={100} strokeWidth={0.7} />
-              </div>
-              <span className="detail-art-label">{p.category}</span>
-              <ProviderIcon id={p.provider} />
+              {p.image ? (
+                <img
+                  className="product-illustration"
+                  src={p.image}
+                  alt=""
+                  width={768}
+                  height={512}
+                  fetchPriority="high"
+                  decoding="async"
+                />
+              ) : (
+                <>
+                  <div className="detail-art-ring" />
+                  <div className="detail-art-ring second" />
+                  <div className="detail-art-core">
+                    <Icon size={100} strokeWidth={0.7} />
+                  </div>
+                  <span className="detail-art-label">{p.category}</span>
+                  <ProviderIcon id={p.provider} />
+                </>
+              )}
             </div>
             <div className="detail-scope">
               <ShieldCheck size={18} />
@@ -98,8 +119,16 @@ export function ProductDetail({ product: p }: { product: Product }) {
             <h1>{p.name}</h1>
             <p className="detail-description">{p.description}</p>
             <div className="detail-price">
-              <strong>Request a quote</strong>
-              <span>Pricing depends on your configuration and scope.</span>
+              <strong>
+                {selected.priceCents === undefined
+                  ? "Request a quote"
+                  : formatUSD(selected.priceCents)}
+              </strong>
+              <span>
+                {selected.priceCents === undefined
+                  ? "Pricing depends on your configuration and scope."
+                  : "USD · Listed configuration price. Usage, tax, and delivery confirmed separately."}
+              </span>
             </div>
             <fieldset className="variation-fieldset">
               <legend>Select your configuration</legend>
@@ -117,6 +146,11 @@ export function ProductDetail({ product: p }: { product: Product }) {
                   />
                   <span>
                     <strong>{v.name}</strong>
+                    {v.priceCents !== undefined && (
+                      <span className="variation-price">
+                        {formatUSD(v.priceCents)}
+                      </span>
+                    )}
                     <small>{v.description}</small>
                   </span>
                   <span className="radio-indicator">
@@ -168,7 +202,11 @@ export function ProductDetail({ product: p }: { product: Product }) {
             </div>
             <div>
               <dt>Service pricing</dt>
-              <dd>Quote required</dd>
+              <dd>
+                {selected.priceCents === undefined
+                  ? "Quote required"
+                  : `${formatUSD(selected.priceCents)} USD`}
+              </dd>
             </div>
           </dl>
         </div>
@@ -258,7 +296,7 @@ export function Comparison() {
                           : row === "Category"
                             ? p.category
                             : row === "Pricing"
-                              ? "Request a quote"
+                              ? startingPrice(p)
                               : row === "Availability"
                                 ? "Confirmed in quote"
                                 : p.variations.map((v) => v.name).join(" / ")}
@@ -340,6 +378,7 @@ function Empty({
 }
 function RequestSummary() {
   const { lines } = useStore();
+  const pricing = requestPricing(lines);
   return (
     <aside className="request-summary">
       <h2>Request summary</h2>
@@ -353,8 +392,17 @@ function RequestSummary() {
       </div>
       <div className="summary-price">
         <span>Service total</span>
-        <strong>Quote required</strong>
-        <p>Pricing, tax, and delivery will be confirmed before payment.</p>
+        <strong>
+          {pricing.quoteRequired
+            ? pricing.subtotalCents
+              ? `${formatUSD(pricing.subtotalCents)} + quote`
+              : "Quote required"
+            : formatUSD(pricing.subtotalCents)}
+        </strong>
+        <p>
+          Listed configuration subtotal in USD. Unpriced services, usage, tax,
+          and delivery require confirmation.
+        </p>
       </div>
       <div className="summary-assurance">
         <ShieldCheck size={19} />
@@ -399,7 +447,11 @@ export function Cart() {
                       <p>
                         {p.variations.find((v) => v.id === l.variation)?.name}
                       </p>
-                      <strong>Quote required</strong>
+                      <strong>
+                        {linePrice(l) === undefined
+                          ? "Quote required"
+                          : `${formatUSD(linePrice(l)!)} each · ${formatUSD(linePrice(l)! * l.quantity)}`}
+                      </strong>
                     </div>
                     <div className="quantity-control">
                       <button
@@ -496,12 +548,13 @@ export function Checkout() {
       "",
       ...lines.map((l) => {
         const p = products.find((p) => p.slug === l.slug)!;
-        return `${p.name} / ${p.variations.find((v) => v.id === l.variation)?.name} / Quantity: ${l.quantity}`;
+        const price = linePrice(l);
+        return `${p.name} / ${p.variations.find((v) => v.id === l.variation)?.name} / Quantity: ${l.quantity} / ${price === undefined ? "Quote required" : `Unit: ${formatUSD(price)} USD / Line: ${formatUSD(price * l.quantity)} USD`}`;
       }),
       "",
       `Requirements: ${requirements}`,
       "",
-      "Pricing: quote required. No payment has been collected.",
+      `Listed configuration subtotal: ${formatUSD(requestPricing(lines).subtotalCents)} USD. ${requestPricing(lines).quoteRequired ? "Additional services require a quote. " : ""}Usage, tax, availability, and delivery require confirmation. No payment has been collected.`,
       "This is a downloaded local draft. It has not been sent or accepted.",
     ].join("\n");
     download("saphry-quote-request.txt", body);

@@ -1,3 +1,5 @@
+import { accountProducts, accountProviders } from "./account-catalog";
+
 export type Category =
   | "Cloud computing"
   | "AI & APIs"
@@ -12,7 +14,13 @@ export type Product = {
   description: string;
   icon: "cloud" | "cpu" | "sparkles" | "server" | "shield";
   tags: string[];
-  variations: { id: string; name: string; description: string }[];
+  image?: string;
+  variations: {
+    id: string;
+    name: string;
+    description: string;
+    priceCents?: number;
+  }[];
   specs: [string, string][];
 };
 export const categories: Category[] = [
@@ -54,10 +62,12 @@ export const providers = [
     description:
       "Infrastructure selection and cloud account consulting for IBM Cloud.",
   },
+  ...accountProviders,
 ];
 export const products: Product[] = [
   {
     slug: "aws-cloud-compute",
+    image: "/assets/products/aws-vcpu-accounts.webp",
     name: "AWS cloud compute",
     provider: "aws",
     category: "Cloud computing",
@@ -91,6 +101,7 @@ export const products: Product[] = [
   },
   {
     slug: "azure-ai-api",
+    image: "/assets/products/azure-gpt-ai-accounts.webp",
     name: "Azure AI & API services",
     provider: "azure",
     category: "AI & APIs",
@@ -119,6 +130,7 @@ export const products: Product[] = [
   },
   {
     slug: "gpu-infrastructure",
+    image: "/assets/products/gcp-gemini-ai-accounts.webp",
     name: "GPU infrastructure",
     provider: "google-cloud",
     category: "GPU infrastructure",
@@ -147,6 +159,7 @@ export const products: Product[] = [
   },
   {
     slug: "cloud-hosting",
+    image: "/assets/products/digital-ocean-accounts.webp",
     name: "Cloud hosting",
     provider: "aws",
     category: "Cloud hosting",
@@ -175,6 +188,7 @@ export const products: Product[] = [
   },
   {
     slug: "authorized-cloud-setup",
+    image: "/assets/products/azure-accounts.webp",
     name: "Authorized account setup",
     provider: "azure",
     category: "Setup & consulting",
@@ -203,6 +217,7 @@ export const products: Product[] = [
   },
   {
     slug: "ibm-cloud-consulting",
+    image: "/assets/products/ibm-cloud-accounts.webp",
     name: "Cloud credit consulting",
     provider: "ibm",
     category: "Setup & consulting",
@@ -229,6 +244,7 @@ export const products: Product[] = [
       ["Guarantee", "No credit approval guarantee"],
     ],
   },
+  ...accountProducts,
 ];
 export const providerFor = (slug: string) =>
   providers.find((p) => p.slug === slug)!;

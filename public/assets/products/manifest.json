@@ -1,0 +1,96 @@
+{
+  "generator": "Built-in imagegen",
+  "style": "Temporal Resonance Array: graphite, orange, cyan",
+  "assets": [
+    {
+      "file": "aws-vcpu-accounts.webp",
+      "product": "aws-vcpu-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Create a landscape 3:2 editorial technology illustration of a modular graphite compute tower with nine neatly stacked capacity trays, fine copper-orange circuit connections and tiny icy cyan status lights, representing scalable AWS vCPU account configurations. Pure near-black background #000000, graphite #1A1C23, platinum edges, restrained #FF7E00 and #00F0FF accents. Sophisticated precise isometric perspective, soft studio lighting, excellent negative space around centered hardware, crisp readable silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork; no provider trademark."
+    },
+    {
+      "file": "azure-accounts.webp",
+      "product": "azure-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A precise graphite architectural cloud portal with two stacked compute platforms and a cyan edge-lit center; account setup."
+    },
+    {
+      "file": "aws-credit-accounts.webp",
+      "product": "aws-credit-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A graphite cloud-shaped vault with four floating translucent credit tiles, small orange inlays, cyan circuitry; cloud credit planning."
+    },
+    {
+      "file": "aws-bedrock-ai-accounts.webp",
+      "product": "aws-bedrock-ai-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A central inference processor surrounded by layered model modules connected with flowing orange data paths and cyan pin lights; AI API capacity."
+    },
+    {
+      "file": "azure-gpt-ai-accounts.webp",
+      "product": "azure-gpt-ai-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: Four stepped graphite inference platforms connected to an elegant luminous cyan neural lattice with small orange connection nodes; AI quotas and credit configurations."
+    },
+    {
+      "file": "gcp-gemini-ai-accounts.webp",
+      "product": "gcp-gemini-ai-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: Two intertwined graphite orbital processors with delicate cyan neural threads and orange input-output nodes, representing Gemini inference configurations."
+    },
+    {
+      "file": "digital-ocean-accounts.webp",
+      "product": "digital-ocean-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A sculptural cluster of graphite droplet-shaped virtual compute pods on a circular floating platform; cyan seams and orange links."
+    },
+    {
+      "file": "google-cloud-accounts.webp",
+      "product": "google-cloud-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A small architectural cloud assembled from graphite cubes above a credit-card-shaped glass tile and orange circuit tracks."
+    },
+    {
+      "file": "hetzner-accounts.webp",
+      "product": "hetzner-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A disciplined rack of compact graphite dedicated servers with crisp orange ventilation slots and cyan status lamps."
+    },
+    {
+      "file": "kamatera-accounts.webp",
+      "product": "kamatera-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: Two elevated graphite compute platforms linked by an illuminated network bridge with an elegant open gateway port motif."
+    },
+    {
+      "file": "linode-accounts.webp",
+      "product": "linode-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A graphite server hub with a branching grid of small floating IP endpoint cubes, cyan links and orange route markers."
+    },
+    {
+      "file": "oracle-cloud-accounts.webp",
+      "product": "oracle-cloud-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A circular graphite cloud gateway surrounding a floating compute tile and two fine concentric cyan circuit rings with orange contacts."
+    },
+    {
+      "file": "amazon-ses-accounts.webp",
+      "product": "amazon-ses-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: Three graphite message envelopes transformed into precise sculptural modules radiating from a central mail relay hub along cyan pathways and orange route nodes."
+    },
+    {
+      "file": "ovhcloud-accounts.webp",
+      "product": "ovhcloud-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A pair of robust graphite server towers on a stepped industrial platform, orange cooling fins and cyan network connections."
+    },
+    {
+      "file": "upcloud-accounts.webp",
+      "product": "upcloud-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A floating graphite cloud platform elevated above three thin stacked infrastructure layers, upward cyan routes and small orange contact points."
+    },
+    {
+      "file": "heroku-cloud-accounts.webp",
+      "product": "heroku-cloud-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A sculptural graphite application container platform, three upright modular deployment blocks and a single orange pipeline with cyan status nodes."
+    },
+    {
+      "file": "ibm-cloud-accounts.webp",
+      "product": "ibm-cloud-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: An ordered lattice of graphite enterprise compute cubes linked by fine cyan cross-connections, anchored by a warm orange central core."
+    },
+    {
+      "file": "vultr-cloud-accounts.webp",
+      "product": "vultr-cloud-accounts",
+      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A compact angular graphite cloud compute cluster above three floating glass credit tiles, orange circuit inlays and cyan edge lighting."
+    }
+  ]
+}

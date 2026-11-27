@@ -24,6 +24,7 @@ import {
 } from "@/lib/catalog";
 import { ProviderIcon } from "./shell";
 import { useStore } from "./store";
+import { startingPrice } from "@/lib/pricing";
 export const serviceIcons = {
   cloud: Cloud,
   cpu: Cpu,
@@ -44,14 +45,28 @@ export function ProductCard({ product: p }: { product: Product }) {
         </span>
       </div>
       <div className="card-art" data-visual aria-hidden="true">
-        <span className="art-orbit orbit-one" />
-        <span className="art-orbit orbit-two" />
-        <span className="art-orbit orbit-three" />
-        <div className="art-core">
-          <Icon size={35} strokeWidth={1.3} />
-        </div>
-        <span className="art-node node-one" />
-        <span className="art-node node-two" />
+        {p.image ? (
+          <img
+            className="product-illustration"
+            src={p.image}
+            alt=""
+            width={768}
+            height={512}
+            loading="lazy"
+            decoding="async"
+          />
+        ) : (
+          <>
+            <span className="art-orbit orbit-one" />
+            <span className="art-orbit orbit-two" />
+            <span className="art-orbit orbit-three" />
+            <div className="art-core">
+              <Icon size={35} strokeWidth={1.3} />
+            </div>
+            <span className="art-node node-one" />
+            <span className="art-node node-two" />
+          </>
+        )}
       </div>
       <div className="product-info">
         <span className="eyebrow">{p.category}</span>
@@ -69,7 +84,7 @@ export function ProductCard({ product: p }: { product: Product }) {
         <div className="product-card-bottom">
           <div>
             <small>Service pricing</small>
-            <strong>Request a quote</strong>
+            <strong>{startingPrice(p)}</strong>
           </div>
           <Link
             prefetch={false}

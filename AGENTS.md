@@ -26,6 +26,10 @@ Use two-space indentation, strict TypeScript, and descriptive names. Export comp
 
 Use `@phosphor-icons/react` for new and updated UI icons; migrate existing Lucide icons when editing their components. Prefer named imports, `weight="regular"`, and existing icon sizes. Server Components must import from `@phosphor-icons/react/ssr`. Avoid namespace imports. Preserve layouts, animations, accessible control labels, and official provider logos.
 
+## Product Assets & Pricing
+
+Product illustrations live in [`public/assets/products/`](public/assets/products/), served at `/assets/products/`. Keep generated artwork and its prompt manifest together. Use original image-model illustrations matching `DESIGN.md`; preserve the hero and authentic provider marks. New providers use neutral initials until official artwork is supplied. Owner-supplied account configurations are in `lib/account-catalog.ts`; store USD prices in integer cents and calculate totals through `lib/pricing.ts`. Keep unpriced services quote-only; do not represent listed credits, quotas, or model labels as verified guarantees.
+
 ## Testing Guidelines
 
 Run `tests/*.test.mjs` with Node and `tests/browser/*.spec.ts` with Playwright. Cover state transitions, invalid persisted data, variation identity, and quantity limits. Verify changed purchase flows, responsive layouts, focus, and reduced motion. No coverage threshold is configured.
