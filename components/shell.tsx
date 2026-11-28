@@ -1,4 +1,6 @@
 "use client";
+import contact from "@/data/contact.json";
+import { TelegramLogo as FooterTelegramLogo } from "@phosphor-icons/react";
 import { providerPath } from "@/lib/routes.mjs";
 
 import { productPath } from "@/lib/routes.mjs";
@@ -300,9 +302,16 @@ export function Footer() {
               <br />
               Considered from every angle.
             </p>
-            <Link prefetch={false} href="/contact/" className="footer-support">
-              <Headphones size={16} /> Talk to support{" "}
-            </Link>
+            <a
+              href={contact.telegram.url}
+              className="footer-support"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Telegram support ${contact.telegram.label}`}
+            >
+              <FooterTelegramLogo size={16} aria-hidden="true" /> Telegram
+              support
+            </a>
           </div>
           <div>
             <h3>Marketplace</h3>

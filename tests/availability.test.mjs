@@ -26,9 +26,12 @@ test("all published variation availability is centrally represented without inve
       Object.keys(data.products[p.slug].variations).sort(),
       p.variations.map((v) => v.id).sort(),
     );
-    assert.equal(getAvailability(p.slug).known, false);
-    for (const v of p.variations)
-      assert.equal(getAvailability(p.slug, v.id).label, null);
+    assert.equal(getAvailability(p.slug).status, "available-to-order");
+    assert.equal(getAvailability(p.slug).quantity, null);
+    for (const v of p.variations) {
+      assert.equal(getAvailability(p.slug, v.id).label, "Available to Order");
+      assert.equal(getAvailability(p.slug, v.id).quantity, null);
+    }
   }
 });
 test("public statuses follow actual quantities, overrides and order permissions", () => {

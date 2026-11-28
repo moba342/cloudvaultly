@@ -1,5 +1,7 @@
 "use client";
 import Link from "next/link";
+import contact from "@/data/contact.json";
+import { TelegramLogo } from "@phosphor-icons/react";
 import { useRef, useState, type FormEvent } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import {
@@ -485,6 +487,16 @@ export function Checkout() {
                   this checkout.
                 </p>
               )}
+              <a
+                href={contact.telegram.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.continue}
+                aria-label={`Telegram support ${contact.telegram.label}`}
+              >
+                <TelegramLogo size={17} aria-hidden="true" /> Contact{" "}
+                {contact.telegram.label} on Telegram
+              </a>
             </section>
           </form>
         </div>

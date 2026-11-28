@@ -2,7 +2,7 @@
   "version": 1,
   "products": {
     "cloud-hosting": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "website": {
@@ -18,7 +18,7 @@
       }
     },
     "ibm-cloud-consulting": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "eligibility": {
@@ -34,7 +34,7 @@
       }
     },
     "aws-vcpu-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -85,7 +85,7 @@
       }
     },
     "aws-credit-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -111,7 +111,7 @@
       }
     },
     "aws-bedrock-ai-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -162,7 +162,7 @@
       }
     },
     "azure-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -188,7 +188,7 @@
       }
     },
     "azure-gpt-ai-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -214,7 +214,7 @@
       }
     },
     "digital-ocean-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -240,7 +240,7 @@
       }
     },
     "google-cloud-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -276,7 +276,7 @@
       }
     },
     "gcp-gemini-ai-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -302,7 +302,7 @@
       }
     },
     "hetzner-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -318,7 +318,7 @@
       }
     },
     "kamatera-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -334,7 +334,7 @@
       }
     },
     "linode-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -355,7 +355,7 @@
       }
     },
     "oracle-cloud-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -371,7 +371,7 @@
       }
     },
     "ovhcloud-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -387,7 +387,7 @@
       }
     },
     "amazon-ses-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -408,7 +408,7 @@
       }
     },
     "upcloud-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -424,7 +424,7 @@
       }
     },
     "ibm-cloud-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -445,7 +445,7 @@
       }
     },
     "heroku-cloud-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -461,7 +461,7 @@
       }
     },
     "vultr-cloud-accounts": {
-      "status": null,
+      "status": "available-to-order",
       "limitedStockThreshold": 5,
       "variations": {
         "option-01": {
@@ -481,5 +481,10 @@
         }
       }
     }
+  },
+  "availabilitySource": {
+    "kind": "owner-confirmed",
+    "confirmedOn": "2026-11-29",
+    "statement": "All currently published products and variations are available to order. Quantities and delivery guarantees were not supplied."
   }
 }

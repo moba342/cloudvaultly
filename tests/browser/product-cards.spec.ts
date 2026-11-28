@@ -17,7 +17,9 @@ test("shared amber cards preserve catalog pricing and require product-page confi
     await expect(
       card.getByRole("link", { name: "View Details", exact: true }),
     ).toHaveAttribute("href", productPath(product.slug));
-    await expect(card.locator("[data-availability]")).toHaveCount(0);
+    await expect(
+      card.locator('[data-availability="available-to-order"]'),
+    ).toHaveText("Available to Order");
     await expect(card).not.toContainText("Availability unverified");
     const prices = product.variations.map((v) => v.priceCents);
     await expect(card.locator("strong")).toContainText(

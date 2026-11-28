@@ -7,6 +7,14 @@ import { SITE_ORIGIN } from "@/lib/site-origin";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SEOEditorial } from "./seo-editorial";
+import contact from "@/data/contact.json";
+import {
+  TelegramLogo,
+  ChatCircle as ContactChatCircle,
+  Headset as ContactHeadset,
+  FileText as ContactFileText,
+  DownloadSimple as ContactDownload,
+} from "@phosphor-icons/react";
 import { seoFor } from "@/lib/seo-keywords";
 import { useState, type FormEvent } from "react";
 import {
@@ -742,12 +750,12 @@ export function Contact() {
             Do not include passwords, API keys, or identity documents.
           </p>
           <button type="submit" className="btn primary">
-            <Download size={17} />
+            <ContactDownload size={17} aria-hidden="true" />
             Download inquiry
           </button>
           <p className="field-note">
-            Support submission is not connected. This saves an inquiry file on
-            your device.
+            This saves an inquiry file on your device. You can share it with us
+            on Telegram.
           </p>
           {downloaded && (
             <p role="status" className="success-message">
@@ -757,22 +765,28 @@ export function Contact() {
         </form>
         <div className="contact-sidebar">
           <div className="support-card">
-            <Headphones size={25} />
+            <ContactHeadset size={25} aria-hidden="true" />
             <h2>Talk to the right person</h2>
             <p>Service questions, scope reviews, and account guidance.</p>
-            <div className="support-channel">
-              <MessageCircle size={18} />
+            <a
+              className="support-channel"
+              href={contact.telegram.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Telegram support ${contact.telegram.label}`}
+            >
+              <TelegramLogo size={18} aria-hidden="true" />
               <span>Telegram support</span>
-              <small>Not connected</small>
-            </div>
+              <small>{contact.telegram.label}</small>
+            </a>
             <div className="support-channel">
-              <MessageCircle size={18} />
+              <ContactChatCircle size={18} aria-hidden="true" />
               <span>WhatsApp support</span>
               <small>Not connected</small>
             </div>
           </div>
           <div className="support-card">
-            <FileText size={24} />
+            <ContactFileText size={24} aria-hidden="true" />
             <h2>Need an answer first?</h2>
             <p>Read about pricing, cloud accounts, and service delivery.</p>
             <Link prefetch={false} href="/faq/" className="text-link">

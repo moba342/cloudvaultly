@@ -183,3 +183,9 @@ The live checkout implementation is `components/checkout/checkout.tsx`, reached 
 The confirmation area must distinguish a prepared local document from an accepted order and verified payment. Never turn URL flags, local storage, a wallet address, a downloaded file or a submitted hash into a confirmed-order/payment signal. Until authoritative inventory, durable orders, invoice quoting and transaction verification are connected, keep Place order disabled and show no order reference. Draft contact information stays in memory and its download, never cart storage. Use Phosphor icons and finite reduced-motion-aware transitions; preserve unrelated page designs.
 
 For CLI production publishing, honor `.vercelignore`: exclude browser profiles and sockets under `.taste-skill/`, local build/test caches, dependencies, Git metadata and environment secrets. Keep all application source and approved public assets in the deployment. A Chrome profile is a local test artifact, not website content; never upload its lock/socket files.
+
+## Owner Availability & Support Update — 2026-11-29
+
+The owner confirmed all currently published products and variations are available. Their centralized status is Available to Order (20 product groups, 72 variations); quantities remain unknown, and unpublished/internal records remain private. This supersedes the previous unknown public availability state. Do not infer provider authorization, stock counts, delivery guarantees or connected payment/order services from this availability confirmation.
+
+`data/contact.json` is the single support-contact source. The owner-supplied Telegram identity is `@Benjmin_Martinez`, linked at `https://t.me/Benjmin_Martinez` on Contact, the footer and checkout. External links open the profile only, with no automatic messages or transmission of customer data. Do not invent WhatsApp numbers, response times or account-verification badges.
