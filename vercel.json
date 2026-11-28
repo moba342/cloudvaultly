@@ -661,5 +661,11 @@
       "destination": "/shop-cloud-services-by-category/",
       "permanent": true
     }
+  ],
+  "crons": [
+    {
+      "path": "/api/internal/notifications/telegram/",
+      "schedule": "0 0 * * *"
+    }
   ]
 }

@@ -39,6 +39,15 @@ export type Order = {
     verifiedAt: string;
   };
   paymentHistory?: SandboxPayment[];
+  paidNotification?: {
+    amount: string;
+    currency: "USDT";
+    reference: string;
+    attempts: number;
+    nextAttemptAt: number;
+    lease?: { token: string; until: number };
+    deliveredAt?: string;
+  };
   stockCommittedAt?: string;
   currency: "USD";
   subtotalCents: number;

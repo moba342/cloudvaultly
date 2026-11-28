@@ -184,3 +184,145 @@ test("one reviewed transaction cannot pay for a second order and late payment ca
     /no longer available/,
   );
 });
+
+const { deliverPaidNotifications } = await import(
+  url(
+    await readFile(
+      new URL("../lib/orders/telegram.ts", import.meta.url),
+      "utf8",
+    ),
+  )
+);
+const telegram = { token: "123456:fixture_token", chatId: "123456789" };
+const accepted = () =>
+  Response.json({
+    ok: true,
+    result: { message_id: 42, chat: { id: 123456789, type: "private" } },
+  });
+test("first Paid transition queues one private event atomically; repeated verification and workers send once", async () => {
+  const f = await fixture();
+  assert.equal(
+    (await f.repository.read()).state.orders[0].paidNotification,
+    undefined,
+  );
+  await Promise.all([
+    recordManualPayment(f.repository, f.order.id, proof, () => 2),
+    recordManualPayment(f.repository, f.order.id, proof, () => 2),
+  ]);
+  let calls = 0;
+  const send = async (_url, request) => {
+    calls++;
+    const payload = JSON.parse(request.body);
+    assert.equal(payload.chat_id, telegram.chatId);
+    assert.equal(
+      payload.text,
+      `Payment Confirmed\nOrder ID: ${f.order.id}\nVerified amount: 30\nCurrency: USDT\nPayment reference: ${proof.transactionId}`,
+    );
+    assert.ok(!payload.text.includes("buyer@"));
+    assert.ok(!payload.text.includes(proof.recipient));
+    return accepted();
+  };
+  await Promise.all([
+    deliverPaidNotifications(f.repository, telegram, send),
+    deliverPaidNotifications(f.repository, telegram, send),
+  ]);
+  await recordManualPayment(f.repository, f.order.id, proof, () => 2);
+  await deliverPaidNotifications(f.repository, telegram, send);
+  assert.equal(calls, 1);
+  const saved = (await f.repository.read()).state.orders[0];
+  assert.ok(saved.paidNotification.deliveredAt);
+  assert.equal(core.publicOrder(saved).paidNotification, undefined);
+});
+test("failed Telegram delivery retries durably without changing Paid or stock; respects retry_after", async () => {
+  const f = await fixture();
+  await recordManualPayment(
+    f.repository,
+    f.order.id,
+    { ...proof, amount: "31.25" },
+    () => 2,
+  );
+  const before = (await f.repository.read()).state.orders[0];
+  let now = Date.now() + 1,
+    calls = 0;
+  const send = async () => {
+    calls++;
+    return calls === 1
+      ? Response.json(
+          { ok: false, parameters: { retry_after: 120 } },
+          { status: 429 },
+        )
+      : accepted();
+  };
+  await deliverPaidNotifications(f.repository, telegram, send, () => now);
+  await deliverPaidNotifications(f.repository, telegram, send, () => now);
+  assert.equal(calls, 1);
+  const failed = (await f.repository.read()).state.orders[0];
+  assert.equal(failed.paymentStatus, "paid");
+  assert.equal(failed.stockCommittedAt, before.stockCommittedAt);
+  assert.equal(failed.paidNotification.amount, "31.25");
+  now += 120001;
+  await deliverPaidNotifications(f.repository, telegram, send, () => now);
+  assert.equal(calls, 2);
+  assert.ok(
+    (await f.repository.read()).state.orders[0].paidNotification.deliveredAt,
+  );
+});
+test("missing credentials, non-private destinations and unpaid orders never send; expired claims recover", async () => {
+  const f = await fixture();
+  let calls = 0;
+  const send = async () => {
+    calls++;
+    return accepted();
+  };
+  await deliverPaidNotifications(f.repository, telegram, send);
+  await recordManualPayment(f.repository, f.order.id, proof, () => 2);
+  await deliverPaidNotifications(f.repository, {}, send);
+  await deliverPaidNotifications(
+    f.repository,
+    { ...telegram, chatId: "-123" },
+    send,
+  );
+  assert.equal(calls, 0);
+  const { state, version } = await f.repository.read();
+  let now = Date.now();
+  state.orders[0].paidNotification.lease = {
+    token: "crashed-worker",
+    until: now + 120000,
+  };
+  await f.repository.write(state, version);
+  await deliverPaidNotifications(f.repository, telegram, send, () => now);
+  assert.equal(calls, 0);
+  now += 120001;
+  await deliverPaidNotifications(f.repository, telegram, send, () => now);
+  assert.equal(calls, 1);
+});
+test("network exceptions are retried without leaking errors or downgrading Paid", async () => {
+  const f = await fixture();
+  await recordManualPayment(f.repository, f.order.id, proof, () => 2);
+  let now = Date.now() + 1;
+  const result = await deliverPaidNotifications(
+    f.repository,
+    telegram,
+    async () => {
+      throw new Error("secret URL");
+    },
+    () => now,
+  );
+  assert.equal(result.deferred, 1);
+  assert.equal(
+    (await f.repository.read()).state.orders[0].paymentStatus,
+    "paid",
+  );
+  now += 30001;
+  assert.equal(
+    (
+      await deliverPaidNotifications(
+        f.repository,
+        telegram,
+        async () => accepted(),
+        () => now,
+      )
+    ).delivered,
+    1,
+  );
+});

@@ -19,6 +19,7 @@ const temporary = await mkdtemp(
 try {
   for (const [file, name] of [
     ["lib/orders/core.ts", "core.mjs"],
+    ["lib/orders/telegram.ts", "telegram.mjs"],
     ["lib/orders/repository.ts", "repository.mjs"],
     ["lib/orders/manual-payment.ts", "manual.mjs"],
     ["lib/availability.ts", "availability.mjs"],
@@ -67,6 +68,22 @@ try {
   console.log(
     `Recorded merchant-reviewed payment for ${order.id}. No payment API was contacted.`,
   );
+  // Payment is already durable. Notification errors must never report payment failure.
+  try {
+    const { deliverPaidNotifications } = await import(
+      pathToFileURL(`${temporary}/telegram.mjs`)
+    );
+    const result = await deliverPaidNotifications(repository);
+    console.log(
+      result.configured
+        ? "Telegram outbox processed; deferred alerts will retry."
+        : "Telegram credentials missing; alert remains queued.",
+    );
+  } catch {
+    console.log(
+      "Payment remains recorded; Telegram alert is queued for retry.",
+    );
+  }
 } catch {
   console.error(
     "Payment was not recorded. Verify the invoice, stock, unique transaction, actual receiving wallet and storage configuration. Credentials/customer records withheld.",

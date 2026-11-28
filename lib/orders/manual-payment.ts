@@ -52,6 +52,7 @@ export async function recordManualPayment(
         ? evidence.recipient.toLowerCase() === quote.address.toLowerCase()
         : evidence.recipient === quote.address;
     if (
+      quote.token !== "USDT" ||
       evidence.networkId !== quote.networkId ||
       !recipientMatches ||
       micros(evidence.amount) < micros(quote.amount)
@@ -108,6 +109,14 @@ export async function recordManualPayment(
       amount: evidence.amount,
       source: "merchant-manual-review",
       verifiedAt: new Date(now).toISOString(),
+    };
+    // Persist the event with Paid and stock in the same ETag transaction.
+    order.paidNotification = {
+      amount: evidence.amount,
+      currency: "USDT",
+      reference: transactionId,
+      attempts: 0,
+      nextAttemptAt: now,
     };
     order.paymentStatus = "paid";
     order.status = "confirmed";
