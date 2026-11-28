@@ -1,19 +1,18 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
-import { motion, useReducedMotion } from "framer-motion";
 import {
   ArrowUpRight,
   ShieldCheck,
-  Layers,
+  Stack as Layers,
   Cpu,
   Cloud,
   Check,
-  GitCompareArrows,
-  FileCheck2,
-  Globe2,
+  GitDiff as GitCompareArrows,
+  FileText as FileCheck2,
+  Globe as Globe2,
   Terminal,
-} from "lucide-react";
+} from "@phosphor-icons/react";
 import { providers } from "@/lib/catalog";
 import { productCategories } from "@/lib/product-categories";
 import {
@@ -128,19 +127,13 @@ export function Infrastructure() {
   );
 }
 export function Home() {
-  const reduce = useReducedMotion();
   return (
     <>
       <section className="hero" data-enter aria-labelledby="hero-title">
         <BackgroundPaths />
         <div className="wrap">
           <div className="hero-grid">
-            <motion.div
-              className="hero-copy hero__text"
-              initial={false}
-              animate={reduce ? {} : { opacity: [1, 1], y: [12, 0] }}
-              transition={{ duration: 0.65, ease: "easeOut" }}
-            >
+            <div className={`hero-copy hero__text ${styles.heroCopy}`}>
               <div className="hero-eyebrow">
                 THE CLOUD, ON YOUR TERMS <span className="eyebrow-line" />
               </div>
@@ -183,13 +176,10 @@ export function Home() {
                   <strong>Google Cloud</strong>
                 </div>
               </div>
-            </motion.div>
-            <motion.div
-              className="hero-art hero__art"
+            </div>
+            <div
+              className={`hero-art hero__art ${styles.heroArt}`}
               data-enter-media
-              initial={false}
-              animate={reduce ? {} : { scale: [0.98, 1] }}
-              transition={{ duration: 0.9 }}
             >
               <Infrastructure />
               <Link
@@ -205,7 +195,7 @@ export function Home() {
                   <strong>Find your cloud configuration</strong>
                 </div>
               </Link>
-            </motion.div>
+            </div>
           </div>
           <div className="provider-strip">
             <p>
