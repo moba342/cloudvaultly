@@ -11,8 +11,6 @@ import {
   matchesProductSearch,
 } from "@/lib/product-categories";
 import {
-  ArrowRight,
-  ArrowUpRight,
   Cloud,
   Cpu,
   Sparkles,
@@ -21,14 +19,13 @@ import {
   Search,
   SlidersHorizontal,
   GitCompareArrows,
-  Check,
   X,
 } from "lucide-react";
-import { products, providers, providerFor, type Product } from "@/lib/catalog";
+import { products, providers } from "@/lib/catalog";
 import { ProviderIcon } from "./shell";
 import { useStore } from "./store";
-import { startingPrice } from "@/lib/pricing";
 import { HomeProductCard } from "./home-product-card";
+import { ProductCard } from "./product-card";
 export const serviceIcons = {
   cloud: Cloud,
   cpu: Cpu,
@@ -36,85 +33,7 @@ export const serviceIcons = {
   server: Server,
   shield: ShieldCheck,
 };
-export function ProductCard({ product: p }: { product: Product }) {
-  const { compare, toggleCompare } = useStore();
-  const Icon = serviceIcons[p.icon];
-  return (
-    <article className={`product-card card product-${p.icon}`}>
-      <div className="product-card-top">
-        <ProviderIcon id={p.provider} />
-        <span className="availability">
-          <span />
-          On request
-        </span>
-      </div>
-      <div className="card-art" data-visual aria-hidden="true">
-        {p.image ? (
-          <img
-            className="product-illustration"
-            src={p.image}
-            alt=""
-            width={768}
-            height={512}
-            loading="lazy"
-            decoding="async"
-          />
-        ) : (
-          <>
-            <span className="art-orbit orbit-one" />
-            <span className="art-orbit orbit-two" />
-            <span className="art-orbit orbit-three" />
-            <div className="art-core">
-              <Icon size={35} strokeWidth={1.3} />
-            </div>
-            <span className="art-node node-one" />
-            <span className="art-node node-two" />
-          </>
-        )}
-      </div>
-      <div className="product-info">
-        <span className="eyebrow">{productCategoryLabel(p)}</span>
-        <h3>
-          <Link prefetch={false} href={`/products/${p.slug}/`}>
-            {p.name}
-          </Link>
-        </h3>
-        <p>{p.description}</p>
-        <div className="product-tags">
-          {p.tags.map((t) => (
-            <span key={t}>{t}</span>
-          ))}
-        </div>
-        <div className="product-card-bottom">
-          <div>
-            <small>Service pricing</small>
-            <strong>{startingPrice(p)}</strong>
-          </div>
-          <Link
-            prefetch={false}
-            href={`/products/${p.slug}/`}
-            className="card-arrow"
-            aria-label={`Configure ${p.name}`}
-          >
-            <SlidersHorizontal size={18} />
-          </Link>
-        </div>
-        <button
-          className={`compare-toggle ${compare.includes(p.slug) ? "selected" : ""}`}
-          onClick={() => toggleCompare(p.slug)}
-          aria-pressed={compare.includes(p.slug)}
-        >
-          {compare.includes(p.slug) ? (
-            <Check size={14} />
-          ) : (
-            <GitCompareArrows size={14} />
-          )}{" "}
-          {compare.includes(p.slug) ? "Added to compare" : "Compare service"}
-        </button>
-      </div>
-    </article>
-  );
-}
+export { ProductCard } from "./product-card";
 function CategoryLocation({ onChange }: { onChange: (value: string) => void }) {
   const params = useSearchParams();
   useEffect(() => {

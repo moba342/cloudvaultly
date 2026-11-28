@@ -67,10 +67,11 @@ test("primary button decoration supports reduced motion and narrow product actio
       () => document.documentElement.scrollWidth <= innerWidth,
     ),
   ).toBe(true);
-  await button.click();
-  await expect(button).toContainText("Added to Cart");
   await card.screenshot({
     path: "shots/primary-buttons/mobile-reduced-motion.png",
     animations: "disabled",
   });
+  await button.click();
+  await expect(page).toHaveURL(/\/products\/[^/]+\/#configurations$/);
+  await expect(page.getByRole("radio").first()).toBeVisible();
 });

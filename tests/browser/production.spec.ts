@@ -138,7 +138,7 @@ for (const viewport of viewports) {
     );
     await expect(page.locator(".product-card").first()).toHaveCSS(
       "border-radius",
-      "32px",
+      viewport.width <= 600 ? "20px" : "24px",
     );
     if ([1440, 390].includes(viewport.width)) {
       for (const id of [
@@ -694,7 +694,7 @@ for (const width of [820, 390])
     await expect(page.locator(".product-card")).toHaveCount(products.length);
   });
 
-test("homepage configuration cards add the selected exact-price variations to the existing cart", async ({
+test("homepage cards require product-page configuration before adding exact-price variations", async ({
   page,
 }) => {
   await page.goto("/", { waitUntil: "networkidle" });
@@ -708,34 +708,43 @@ test("homepage configuration cards add the selected exact-price variations to th
   await expect(
     card.getByText("Availability unverified", { exact: true }),
   ).toBeVisible();
-  const variation = product.variations[3];
-  await card
-    .getByRole("combobox", { name: `Configuration for ${product.name}` })
-    .selectOption(variation.id);
-  await expect(
-    card
-      .locator("strong")
-      .filter({ hasText: formatUSD(variation.priceCents!) }),
-  ).toBeVisible();
+  await expect(card.getByRole("combobox")).toHaveCount(0);
+  await expect(card.locator("strong")).toContainText("$15");
   await card
     .getByRole("button", { name: `Add ${product.name} to cart`, exact: true })
     .click();
-  await expect(
-    card.getByRole("button", {
-      name: `Add ${product.name} to cart`,
-      exact: true,
-    }),
-  ).toContainText("Added to Cart");
+  await expect(page).toHaveURL(
+    new RegExp(`/products/${product.slug}/#configurations$`),
+  );
+  await page.goto("/cart/");
+  await expect(page.locator(".cart-line")).toHaveCount(0);
+  await page.goto(`/products/${product.slug}/#configurations`);
+  const variation = product.variations[3];
+  await page.getByRole("radio", { name: variation.name, exact: true }).check();
+  await expect(page.locator(".detail-price strong")).toHaveText(
+    formatUSD(variation.priceCents!),
+  );
+  await page
+    .getByRole("button", { name: "Add to request", exact: true })
+    .click();
+  await page.goto("/");
   const unpriced = products.find((p) => p.slug === "cloud-hosting")!;
   const quoteCard = page.locator(".marketplace-section .product-card").filter({
     has: page.getByRole("heading", { name: unpriced.name, exact: true }),
   });
-  await quoteCard.getByRole("combobox").selectOption("application");
+  await expect(quoteCard.getByRole("combobox")).toHaveCount(0);
   await expect(
     quoteCard.getByText("Request a quote", { exact: true }),
   ).toBeVisible();
   await quoteCard
     .getByRole("button", { name: `Add ${unpriced.name} to cart`, exact: true })
+    .click();
+  await expect(page).toHaveURL(/\/products\/cloud-hosting\/#configurations$/);
+  await page
+    .getByRole("radio", { name: "Application hosting", exact: true })
+    .check();
+  await page
+    .getByRole("button", { name: "Add to request", exact: true })
     .click();
   await page
     .getByRole("banner")
@@ -802,7 +811,6 @@ test("homepage remains usable at 320px with full-width product actions", async (
   ).toBe(true);
   const card = page.locator(".marketplace-section .product-card").first();
   for (const control of [
-    card.getByRole("combobox"),
     card.getByRole("button", { name: /Add .* to cart/ }),
     card.getByRole("link", { name: "View Details", exact: true }),
   ]) {
