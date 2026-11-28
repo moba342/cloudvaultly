@@ -29,6 +29,7 @@ import { useStore } from "./store";
 import { ProviderIcon } from "./shell";
 import { ProductCard, serviceIcons } from "./catalog";
 import { CheckoutDisclosures } from "./checkout-disclosures";
+import { PaymentMethod } from "./payment-method";
 import { productCategoryLabel } from "@/lib/product-categories";
 import {
   formatUSD,
@@ -633,6 +634,7 @@ export function Checkout() {
               Keep passwords, API keys, and identity documents out of your
               request.
             </p>
+            <PaymentMethod />
             <CheckoutDisclosures />
             {error && (
               <p role="alert" className="form-error">

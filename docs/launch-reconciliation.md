@@ -49,22 +49,22 @@ The internal structured record is `data/internal/master-catalog.json`.
 
 ## Integrations still required
 
-The user selected another payment processor but has not named it or supplied its
-integration documentation. No inventory/order service, authorization evidence,
-payment credentials, webhook configuration, or order database is present.
+The owner selected manual **USDT on BNB Smart Chain (BEP-20)** transfers to
+`0x3bdb1efb243d1afcdf9780a84b5326e65dacf6c6`. This receiving configuration is
+recorded in `data/payment-method.json` and shown as inactive in checkout. It is
+not a connected payment gateway or a confirmed invoice.
 
-To finish direct purchasing, supply the processor's official integration details
-and configure sandbox/live credentials securely, along with authoritative stock
-and authorization records and the inventory/order backend endpoint or hosting
-configuration. A real implementation needs server-side price validation and stock
-reservation, signed idempotent payment webhooks, persisted orders, fulfillment
-updates, and authenticated order lookup. The current static Next.js export has no
-server API runtime; these services must be deployed separately or the hosting
-architecture must be extended as part of that integration.
+Authoritative stock/provider-authorization records, a durable order database,
+server-issued USD-to-USDT quotes, the verified token contract, transaction
+verification/finality policy and authenticated tracking are still required.
+The current static export has no server API runtime. A separate approved backend
+or a deliberate hosting extension is required before accepting verified orders.
+Wallet receiving does not require the private key; never request or publish it.
 
-The storefront continues to display truthful unavailable purchasing and live-order
-lookup states, with the existing request-draft flow available. No payments,
-authorization, inventory, delivery, or order confirmations are simulated.
+No payments, inventory, authorization, delivery or order confirmations are
+simulated. Existing local request drafts remain available. See
+`docs/commerce/direct-purchasing-readiness.md` for the current audit and exact
+integration prerequisites.
 
 ## Public access
 

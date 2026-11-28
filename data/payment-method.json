@@ -1,0 +1,10 @@
+{
+  "id": "usdt-bep20",
+  "kind": "manual-wallet",
+  "token": "USDT",
+  "network": "BNB Smart Chain (BEP-20)",
+  "recipientAddress": "0x3bdb1efb243d1afcdf9780a84b5326e65dacf6c6",
+  "activationStatus": "pending-backend-and-inventory",
+  "invoiceCurrency": "USD",
+  "tokenContractAddress": null
+}
