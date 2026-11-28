@@ -85,9 +85,18 @@ test("all catalog configurations retain prices, names and IDs on studio pages", 
     await expect(
       page.getByRole("button", { name: "Purchasing unavailable", exact: true }),
     ).toBeDisabled();
+    const buyButtons = page.getByRole("button", {
+      name: "Buy Now",
+      exact: true,
+    });
+    expect(await buyButtons.count()).toBeGreaterThanOrEqual(2);
+    for (const buy of await buyButtons.all()) await expect(buy).toBeDisabled();
     await expect(
-      page.getByRole("button", { name: /Buy now|Add to cart/i }),
-    ).toHaveCount(0);
+      page.getByRole("button", {
+        name: "Add selected configuration to cart",
+        exact: true,
+      }),
+    ).toBeEnabled();
   }
 });
 

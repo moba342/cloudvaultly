@@ -504,8 +504,22 @@ for (const width of [1440, 1024, 390]) {
     page,
     request,
   }) => {
+    const finishRouteImages = () =>
+      page.locator("img").evaluateAll(async (nodes) => {
+        await Promise.all(
+          nodes.map(async (node) => {
+            if (!(node instanceof HTMLImageElement))
+              throw new Error("Expected a real image element");
+            // Exercise and decode every actual asset before leaving this SPA route.
+            // This preserves the error audit and also checks off-screen lazy images.
+            node.loading = "eager";
+            await node.decode();
+          }),
+        );
+      });
     await page.setViewportSize({ width, height: 900 });
     await page.goto("/", { waitUntil: "networkidle" });
+    await finishRouteImages();
     const toggle = page.getByRole("button", { name: "Open menu", exact: true });
     if (await toggle.isVisible()) await toggle.click();
     const menu = page.getByRole("navigation", {
@@ -549,6 +563,7 @@ for (const width of [1440, 1024, 390]) {
     await expect(page.locator(".directory-grid > a")).toHaveCount(
       productCategories.length,
     );
+    await finishRouteImages();
     await page
       .locator(".directory-grid")
       .getByRole("link", { name: /Microsoft Azure/ })
@@ -556,6 +571,7 @@ for (const width of [1440, 1024, 390]) {
     await expect(page.locator(".catalog-tabs button.active")).toHaveText(
       "Microsoft Azure",
     );
+    await finishRouteImages();
     await page.goto("/guides/", { waitUntil: "networkidle" });
     await expect(page.locator("h1")).toHaveText("Cloud Product Buying Guide");
     await expect(page.locator(".policy-content section")).toHaveCount(3);
