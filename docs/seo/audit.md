@@ -10,7 +10,7 @@ No duplicate primary assignments is a static collision check; actual search cann
 
 Buy-now and for-sale terms deferred: no verified provider authorization, inventory or payment integration.
 
-Page-level metadata and keyword mapping; existing product body and variation descriptions preserved by request.
+Master-list keywords integrated in page metadata and introductory copy; catalog identities, prices, specifications and variation descriptions are preserved.
 
 See [audit.json](audit.json) for every URL, keyword, previous title, updated metadata, H1, structured-data presence and missing terms.
 

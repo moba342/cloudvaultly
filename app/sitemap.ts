@@ -1,8 +1,9 @@
+import { SITE_ORIGIN } from "@/lib/site-origin";
 import type { MetadataRoute } from "next";
 import { products, providers } from "@/lib/catalog";
 export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = process.env.NEXT_PUBLIC_SITE_URL;
+  const base = SITE_ORIGIN;
   if (!base) return [];
   return [
     "",

@@ -6,7 +6,7 @@ Next.js App Router marketplace with TypeScript, Tailwind CSS, Framer Motion, and
 
 ## Build, Test, and Development Commands
 
-Use Node.js 22 or newer and the committed npm lockfile.
+Use Node.js 22.13 or newer (Node.js 24 is recommended for the native TypeScript report loader) and the committed npm lockfile.
 
 - `npm ci`: install locked dependencies.
 - `npm run dev`: start the local development server.
@@ -83,6 +83,12 @@ The owner requested a new text-led dark Hero before the existing product collect
 
 ## Mandatory Page-Level SEO
 
-Maintain `data/seo-keywords.json` as the reusable editorial strategy for every indexable URL: unique primary keyword, 3–5 secondary terms, 5–10 semantic terms, relevant long-tail/commercial/buying terms, intent, title, description, H1 and opening paragraph. Use `lib/seo.ts` for unique canonical, Open Graph and Twitter metadata. Map keywords naturally to real rendered content; do not keyword-stuff or invent facts. Preserve catalog identity, prices, technical specifications, URLs, product-page layouts and variation copy. Buy-now, for-sale and availability claims require verified authorization, inventory and connected purchasing. Keyword assignments are not search-volume evidence or ranking guarantees.
+Maintain `data/seo-keywords.json` as the reusable editorial strategy for every indexable URL: unique primary keyword, 3–6 secondary terms, 5–10 semantic terms, relevant long-tail/commercial/buying terms, intent, title, description, H1 and opening paragraph. Use `lib/seo.ts` for unique canonical, Open Graph and Twitter metadata. Map keywords naturally to real rendered content; do not keyword-stuff or invent facts. Preserve catalog identity, prices, technical specifications, URLs, product-page layouts and variation copy. Buy-now, for-sale and availability claims require verified authorization, inventory and connected purchasing. Keyword assignments are not search-volume evidence or ranking guarantees.
 
 Cart, checkout, order tracking, policies and retired aliases remain noindex and outside the sitemap. Category query filters canonicalize to /catalog/ and do not create duplicate indexable pages. Run `npm run test:seo` after each production build and inspect `docs/seo/audit.json` for rendered primary/secondary/semantic coverage, duplicate metadata, canonicals and missing strategies. Review actual cannibalization using Search Console when available. Run TypeScript, production build, unit tests and browser tests before publishing. No local commits without explicit approval.
+
+## Master Keyword List & Canonical Domain
+
+Use `data/internal/seo-master-keywords.json` as the owner-supplied keyword inventory; never import deferred sales terms or other brands into public UI. Map supported pricing, comparison and configuration-research terms in `data/seo-keywords.json`. Keep each indexable page's primary unique; preserve catalog-derived primary names where a verbatim master phrase would rename or misrepresent a product. Do not claim authorization from a keyword list. Account/credit/API resale, unsupported GPU offerings, guaranteed credits and unrelated brands must be explicitly deferred or excluded in reports.
+
+`lib/site-origin.ts` defines https://cloudvaultly.com as this brand's only canonical origin, including sitemap, Open Graph and structured data. Never emit www canonicals, even when a stale environment value exists. Preserve existing SEO-friendly slugs; variation fragments are not new indexable pages. Generate root `KEYWORD-MAPPING.csv` and `PRODUCT-SEO-REPORT.csv` with `npm run test:seo`: include every master keyword's disposition, all published pages/categories and every published product variation with actual IDs/prices. Keep pending internal products out of public pages and source catalog unchanged.

@@ -13,6 +13,14 @@ test("all indexable pages render their assigned keyword strategy and unique meta
   for (const entry of database.pages) {
     await page.goto(entry.url, { waitUntil: "networkidle" });
     await expect(page).toHaveTitle(entry.seoTitle);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      `https://cloudvaultly.com${entry.url}`,
+    );
+    await expect(page.locator('meta[property="og:url"]')).toHaveAttribute(
+      "content",
+      `https://cloudvaultly.com${entry.url}`,
+    );
     await expect(page.locator('meta[name="description"]')).toHaveAttribute(
       "content",
       entry.metaDescription,

@@ -13,7 +13,7 @@
     "missingKeywords": [],
     "cannibalizationAssessment": "No duplicate primary assignments is a static collision check; actual search cannibalization requires Search Console query and landing-page data.",
     "transactionalStatus": "Buy-now and for-sale terms deferred: no verified provider authorization, inventory or payment integration.",
-    "scope": "Page-level metadata and keyword mapping; existing product body and variation descriptions preserved by request."
+    "scope": "Master-list keywords integrated in page metadata and introductory copy; catalog identities, prices, specifications and variation descriptions are preserved."
   },
   "errors": [],
   "pages": [
@@ -22,10 +22,9 @@
       "pageName": "Home",
       "primaryKeyword": "Cloud Products Marketplace",
       "secondaryKeywords": [
-        "AWS",
-        "Microsoft Azure",
-        "Google Cloud",
-        "DigitalOcean"
+        "cloud infrastructure marketplace",
+        "cloud account comparison",
+        "cloud provider marketplace"
       ],
       "previousTitle": "Saphry — Cloud infrastructure for your next build",
       "updatedTitle": "Cloud Products Marketplace & Infrastructure | Saphry",
@@ -35,32 +34,31 @@
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
-        "compare cloud product configurations",
-        "review technical specifications"
+        "Cloud Products Marketplace",
+        "cloud infrastructure marketplace"
       ],
       "commercialKeywords": [
-        "listed pricing",
-        "technical specifications"
+        "Cloud Products Marketplace",
+        "cloud account comparison"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "@graph"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/"
+      "canonical": "https://cloudvaultly.com/"
     },
     {
       "url": "/catalog/",
       "pageName": "All Products",
       "primaryKeyword": "Cloud Product Catalog",
       "secondaryKeywords": [
-        "AWS",
-        "Microsoft Azure",
-        "Google Cloud",
-        "DigitalOcean"
+        "cloud account pricing",
+        "cloud account comparison",
+        "compare cloud accounts"
       ],
       "previousTitle": "Cloud services marketplace | Saphry",
       "updatedTitle": "Cloud Product Catalog | Compare Configurations | Saphry",
@@ -70,32 +68,31 @@
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
-        "review pricing and technical specifications",
-        "prepare your service request"
+        "Cloud Product Catalog",
+        "cloud account pricing"
       ],
       "commercialKeywords": [
-        "listed prices",
-        "configurations"
+        "Cloud Product Catalog",
+        "cloud account comparison"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/catalog/"
+      "canonical": "https://cloudvaultly.com/catalog/"
     },
     {
       "url": "/categories/",
       "pageName": "Product Categories",
       "primaryKeyword": "Cloud Product Categories",
       "secondaryKeywords": [
-        "AWS",
-        "Microsoft Azure",
-        "Google Cloud",
-        "DigitalOcean"
+        "cloud account comparison",
+        "cloud provider marketplace",
+        "compare cloud providers"
       ],
       "previousTitle": "Product categories | Saphry",
       "updatedTitle": "Cloud Product Categories | Browse Platforms | Saphry",
@@ -105,32 +102,31 @@
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
-        "compare configurations and pricing",
-        "browse cloud product categories"
+        "Cloud Product Categories",
+        "cloud account comparison"
       ],
       "commercialKeywords": [
-        "configurations and pricing",
-        "published products"
+        "Cloud Product Categories",
+        "cloud provider marketplace"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/categories/"
+      "canonical": "https://cloudvaultly.com/categories/"
     },
     {
       "url": "/providers/",
       "pageName": "Cloud Providers",
       "primaryKeyword": "Cloud Provider Directory",
       "secondaryKeywords": [
-        "AWS",
-        "Microsoft Azure",
-        "Google Cloud",
-        "IBM Cloud"
+        "compare cloud providers",
+        "cloud computing comparison",
+        "cloud platform marketplace"
       ],
       "previousTitle": "Cloud providers | Saphry",
       "updatedTitle": "Cloud Provider Directory | Compare Platforms | Saphry",
@@ -140,32 +136,31 @@
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
-        "compare platform coverage",
-        "preparing a service request"
+        "Cloud Provider Directory",
+        "compare cloud providers"
       ],
       "commercialKeywords": [
-        "product configurations",
-        "pricing"
+        "Cloud Provider Directory",
+        "cloud computing comparison"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/"
+      "canonical": "https://cloudvaultly.com/providers/"
     },
     {
       "url": "/guides/",
       "pageName": "Buying Guide",
       "primaryKeyword": "Cloud Product Buying Guide",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "cloud usage charges",
-        "service request"
+        "cloud account pricing",
+        "cloud account comparison",
+        "cloud account security"
       ],
       "previousTitle": "Marketplace guides | Saphry",
       "updatedTitle": "Cloud Product Buying Guide | Compare & Configure | Saphry",
@@ -175,32 +170,31 @@
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
-        "compare configurations and prices",
-        "prepare a service request"
+        "Cloud Product Buying Guide",
+        "cloud account pricing"
       ],
       "commercialKeywords": [
-        "configuration prices",
-        "cloud usage charges"
+        "Cloud Product Buying Guide",
+        "cloud account comparison"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/guides/"
+      "canonical": "https://cloudvaultly.com/guides/"
     },
     {
       "url": "/faq/",
       "pageName": "FAQ",
       "primaryKeyword": "Cloud Marketplace FAQ",
       "secondaryKeywords": [
-        "pricing",
-        "cloud credits",
-        "delivery",
-        "customer-owned accounts"
+        "cloud account pricing",
+        "cloud credits eligibility",
+        "cloud account security"
       ],
       "previousTitle": "Frequently asked questions | Saphry",
       "updatedTitle": "Cloud Marketplace FAQ | Pricing & Delivery | Saphry",
@@ -210,32 +204,31 @@
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
-        "cloud credits and delivery",
-        "customer-owned accounts and provider requirements"
+        "Cloud Marketplace FAQ",
+        "cloud account pricing"
       ],
       "commercialKeywords": [
-        "pricing",
-        "purchase planning"
+        "Cloud Marketplace FAQ",
+        "cloud credits eligibility"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/faq/"
+      "canonical": "https://cloudvaultly.com/faq/"
     },
     {
       "url": "/contact/",
       "pageName": "Contact",
       "primaryKeyword": "Cloud Marketplace Support",
       "secondaryKeywords": [
-        "service inquiry",
-        "configurations",
-        "pricing",
-        "delivery"
+        "cloud account setup",
+        "cloud server configuration",
+        "cloud account pricing"
       ],
       "previousTitle": "Contact support | Saphry",
       "updatedTitle": "Cloud Marketplace Support | Product Inquiries | Saphry",
@@ -245,32 +238,31 @@
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
-        "cloud provider requirements",
-        "prepare a local draft"
+        "Cloud Marketplace Support",
+        "cloud account setup"
       ],
       "commercialKeywords": [
-        "pricing",
-        "service inquiry"
+        "Cloud Marketplace Support",
+        "cloud server configuration"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/contact/"
+      "canonical": "https://cloudvaultly.com/contact/"
     },
     {
       "url": "/compare/",
       "pageName": "Compare",
       "primaryKeyword": "Cloud Product Comparison",
       "secondaryKeywords": [
-        "providers",
-        "configurations",
-        "technical specifications",
-        "pricing"
+        "compare cloud providers",
+        "compare cloud infrastructure",
+        "cloud computing comparison"
       ],
       "previousTitle": "Compare cloud services | Saphry",
       "updatedTitle": "Cloud Product Comparison | Prices & Specifications | Saphry",
@@ -280,791 +272,751 @@
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
-        "cloud product comparison",
-        "technical specifications and listed pricing"
+        "Cloud Product Comparison",
+        "compare cloud providers"
       ],
       "commercialKeywords": [
-        "cloud product comparison",
-        "listed pricing"
+        "Cloud Product Comparison",
+        "compare cloud infrastructure"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/compare/"
+      "canonical": "https://cloudvaultly.com/compare/"
     },
     {
       "url": "/products/cloud-hosting/",
       "pageName": "Cloud hosting",
       "primaryKeyword": "Cloud hosting",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "cloud hosting pricing",
+        "cloud hosting for businesses",
+        "cloud hosting for SaaS"
       ],
       "previousTitle": "Cloud hosting | Saphry",
       "updatedTitle": "Cloud hosting | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Cloud hosting pricing and configuration details. Compare listed options, review technical specifications and confirm eligibility before preparing a request.",
+      "metaDescription": "Review Cloud hosting configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Cloud hosting",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Cloud hosting price cover?",
-        "Cloud hosting pricing"
+        "Cloud hosting configurations"
       ],
       "commercialKeywords": [
-        "Cloud hosting pricing",
-        "USD pricing"
+        "Cloud hosting configurations"
       ],
       "productBuyingKeywords": [
-        "Cloud hosting pricing"
+        "Cloud hosting configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/cloud-hosting/"
+      "canonical": "https://cloudvaultly.com/products/cloud-hosting/"
     },
     {
       "url": "/products/ibm-cloud-consulting/",
       "pageName": "Cloud credit consulting",
       "primaryKeyword": "Cloud credit consulting",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "IBM Cloud credit consulting",
+        "IBM Cloud credits",
+        "cloud credits eligibility"
       ],
       "previousTitle": "Cloud credit consulting | Saphry",
       "updatedTitle": "Cloud credit consulting | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Cloud credit consulting pricing and configurations. Review technical specifications and confirm eligibility before preparing a service request.",
+      "metaDescription": "Review Cloud credit consulting configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Cloud credit consulting",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Cloud credit consulting price cover?",
-        "Cloud credit consulting pricing"
+        "Cloud credit consulting configurations"
       ],
       "commercialKeywords": [
-        "Cloud credit consulting pricing",
-        "USD pricing"
+        "Cloud credit consulting configurations"
       ],
       "productBuyingKeywords": [
-        "Cloud credit consulting pricing"
+        "Cloud credit consulting configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/ibm-cloud-consulting/"
+      "canonical": "https://cloudvaultly.com/products/ibm-cloud-consulting/"
     },
     {
       "url": "/products/aws-vcpu-accounts/",
       "pageName": "AWS vCPU Accounts",
       "primaryKeyword": "AWS vCPU Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "AWS vCPU pricing",
+        "AWS account pricing",
+        "AWS cloud infrastructure"
       ],
       "previousTitle": "AWS vCPU Accounts | Saphry",
       "updatedTitle": "AWS vCPU Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore AWS vCPU Accounts pricing and configuration details. Compare listed options, review technical specifications and confirm eligibility before preparing a request.",
+      "metaDescription": "Review AWS vCPU Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "AWS vCPU Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the AWS vCPU Accounts price cover?",
-        "AWS vCPU Accounts pricing"
+        "AWS vCPU Accounts configurations"
       ],
       "commercialKeywords": [
-        "AWS vCPU Accounts pricing",
-        "USD pricing"
+        "AWS vCPU Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "AWS vCPU Accounts pricing"
+        "AWS vCPU Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/aws-vcpu-accounts/"
+      "canonical": "https://cloudvaultly.com/products/aws-vcpu-accounts/"
     },
     {
       "url": "/products/aws-credit-accounts/",
       "pageName": "AWS Credits Accounts",
       "primaryKeyword": "AWS Credits Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "AWS cloud credits",
+        "AWS credits pricing",
+        "AWS promotional credits"
       ],
       "previousTitle": "AWS Credits Accounts | Saphry",
       "updatedTitle": "AWS Credits Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore AWS Credits Accounts pricing and configurations. Review technical specifications and confirm eligibility before preparing a service request.",
+      "metaDescription": "Review AWS Credits Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "AWS Credits Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the AWS Credits Accounts price cover?",
-        "AWS Credits Accounts pricing"
+        "AWS Credits Accounts configurations"
       ],
       "commercialKeywords": [
-        "AWS Credits Accounts pricing",
-        "USD pricing"
+        "AWS Credits Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "AWS Credits Accounts pricing"
+        "AWS Credits Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/aws-credit-accounts/"
+      "canonical": "https://cloudvaultly.com/products/aws-credit-accounts/"
     },
     {
       "url": "/products/aws-bedrock-ai-accounts/",
       "pageName": "AWS Bedrock AI Accounts",
       "primaryKeyword": "AWS Bedrock AI Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Amazon Bedrock API pricing",
+        "AWS Bedrock model access",
+        "AWS Bedrock RPM limits"
       ],
       "previousTitle": "AWS Bedrock AI Accounts | Saphry",
       "updatedTitle": "AWS Bedrock AI Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore AWS Bedrock AI Accounts pricing and configurations. Review technical specifications and confirm eligibility before preparing a service request.",
+      "metaDescription": "Review AWS Bedrock AI Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "AWS Bedrock AI Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the AWS Bedrock AI Accounts price cover?",
-        "AWS Bedrock AI Accounts pricing"
+        "AWS Bedrock AI Accounts configurations"
       ],
       "commercialKeywords": [
-        "AWS Bedrock AI Accounts pricing",
-        "USD pricing"
+        "AWS Bedrock AI Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "AWS Bedrock AI Accounts pricing"
+        "AWS Bedrock AI Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/aws-bedrock-ai-accounts/"
+      "canonical": "https://cloudvaultly.com/products/aws-bedrock-ai-accounts/"
     },
     {
       "url": "/products/azure-accounts/",
       "pageName": "Azure Accounts",
       "primaryKeyword": "Azure Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Azure account pricing",
+        "Azure pay as you go",
+        "Azure free trial eligibility"
       ],
       "previousTitle": "Azure Accounts | Saphry",
       "updatedTitle": "Azure Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Azure Accounts pricing and configuration details. Compare listed options, review technical specifications and confirm eligibility before preparing a request.",
+      "metaDescription": "Review Azure Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Azure Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Azure Accounts price cover?",
-        "Azure Accounts pricing"
+        "Azure Accounts configurations"
       ],
       "commercialKeywords": [
-        "Azure Accounts pricing",
-        "USD pricing"
+        "Azure Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "Azure Accounts pricing"
+        "Azure Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/azure-accounts/"
+      "canonical": "https://cloudvaultly.com/products/azure-accounts/"
     },
     {
       "url": "/products/azure-gpt-ai-accounts/",
       "pageName": "Azure GPT AI Accounts",
       "primaryKeyword": "Azure GPT AI Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Azure OpenAI API pricing",
+        "Azure OpenAI quota management",
+        "Azure AI infrastructure"
       ],
       "previousTitle": "Azure GPT AI Accounts | Saphry",
       "updatedTitle": "Azure GPT AI Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Azure GPT AI Accounts pricing and configurations. Review technical specifications and confirm eligibility before preparing a service request.",
+      "metaDescription": "Review Azure GPT AI Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Azure GPT AI Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Azure GPT AI Accounts price cover?",
-        "Azure GPT AI Accounts pricing"
+        "Azure GPT AI Accounts configurations"
       ],
       "commercialKeywords": [
-        "Azure GPT AI Accounts pricing",
-        "USD pricing"
+        "Azure GPT AI Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "Azure GPT AI Accounts pricing"
+        "Azure GPT AI Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/azure-gpt-ai-accounts/"
+      "canonical": "https://cloudvaultly.com/products/azure-gpt-ai-accounts/"
     },
     {
       "url": "/products/digital-ocean-accounts/",
       "pageName": "Digital Ocean Accounts",
       "primaryKeyword": "Digital Ocean Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "DigitalOcean account pricing",
+        "DigitalOcean Droplet pricing",
+        "DigitalOcean cloud services"
       ],
       "previousTitle": "Digital Ocean Accounts | Saphry",
       "updatedTitle": "Digital Ocean Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Digital Ocean Accounts pricing and configurations. Review technical specifications and confirm eligibility before preparing a service request.",
+      "metaDescription": "Review Digital Ocean Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Digital Ocean Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Digital Ocean Accounts price cover?",
-        "Digital Ocean Accounts pricing"
+        "Digital Ocean Accounts configurations"
       ],
       "commercialKeywords": [
-        "Digital Ocean Accounts pricing",
-        "USD pricing"
+        "Digital Ocean Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "Digital Ocean Accounts pricing"
+        "Digital Ocean Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/digital-ocean-accounts/"
+      "canonical": "https://cloudvaultly.com/products/digital-ocean-accounts/"
     },
     {
       "url": "/products/google-cloud-accounts/",
       "pageName": "Google Cloud Accounts",
       "primaryKeyword": "Google Cloud Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Google Cloud account pricing",
+        "Google Cloud credits",
+        "Google Cloud free trial eligibility"
       ],
       "previousTitle": "Google Cloud Accounts | Saphry",
       "updatedTitle": "Google Cloud Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Google Cloud Accounts pricing and configurations. Review technical specifications and confirm eligibility before preparing a service request.",
+      "metaDescription": "Review Google Cloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Google Cloud Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Google Cloud Accounts price cover?",
-        "Google Cloud Accounts pricing"
+        "Google Cloud Accounts configurations"
       ],
       "commercialKeywords": [
-        "Google Cloud Accounts pricing",
-        "USD pricing"
+        "Google Cloud Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "Google Cloud Accounts pricing"
+        "Google Cloud Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/google-cloud-accounts/"
+      "canonical": "https://cloudvaultly.com/products/google-cloud-accounts/"
     },
     {
       "url": "/products/gcp-gemini-ai-accounts/",
       "pageName": "GCP VT Gemini AI Accounts",
       "primaryKeyword": "GCP VT Gemini AI Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Vertex AI pricing",
+        "Google Gemini API pricing",
+        "Gemini AI infrastructure"
       ],
       "previousTitle": "GCP VT Gemini AI Accounts | Saphry",
       "updatedTitle": "GCP VT Gemini AI Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore GCP VT Gemini AI Accounts pricing and configurations. Review technical specifications and confirm eligibility before preparing a service request.",
+      "metaDescription": "Review GCP VT Gemini AI Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "GCP VT Gemini AI Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the GCP VT Gemini AI Accounts price cover?",
-        "GCP VT Gemini AI Accounts pricing"
+        "GCP VT Gemini AI Accounts configurations"
       ],
       "commercialKeywords": [
-        "GCP VT Gemini AI Accounts pricing",
-        "USD pricing"
+        "GCP VT Gemini AI Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "GCP VT Gemini AI Accounts pricing"
+        "GCP VT Gemini AI Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/gcp-gemini-ai-accounts/"
+      "canonical": "https://cloudvaultly.com/products/gcp-gemini-ai-accounts/"
     },
     {
       "url": "/products/hetzner-accounts/",
       "pageName": "Hetzner Accounts",
       "primaryKeyword": "Hetzner Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Hetzner account pricing",
+        "Hetzner Cloud services",
+        "Hetzner cloud infrastructure"
       ],
       "previousTitle": "Hetzner Accounts | Saphry",
       "updatedTitle": "Hetzner Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Hetzner Accounts pricing and configuration details. Compare listed options, review technical specifications and confirm eligibility before preparing a request.",
+      "metaDescription": "Review Hetzner Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Hetzner Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Hetzner Accounts price cover?",
-        "Hetzner Accounts pricing"
+        "Hetzner Accounts configurations"
       ],
       "commercialKeywords": [
-        "Hetzner Accounts pricing",
-        "USD pricing"
+        "Hetzner Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "Hetzner Accounts pricing"
+        "Hetzner Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/hetzner-accounts/"
+      "canonical": "https://cloudvaultly.com/products/hetzner-accounts/"
     },
     {
       "url": "/products/kamatera-accounts/",
       "pageName": "Kamatera Accounts",
       "primaryKeyword": "Kamatera Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Kamatera account pricing",
+        "Kamatera cloud infrastructure",
+        "Kamatera free trial eligibility"
       ],
       "previousTitle": "Kamatera Accounts | Saphry",
       "updatedTitle": "Kamatera Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Kamatera Accounts pricing and configuration details. Compare listed options, review technical specifications and confirm eligibility before preparing a request.",
+      "metaDescription": "Review Kamatera Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Kamatera Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Kamatera Accounts price cover?",
-        "Kamatera Accounts pricing"
+        "Kamatera Accounts configurations"
       ],
       "commercialKeywords": [
-        "Kamatera Accounts pricing",
-        "USD pricing"
+        "Kamatera Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "Kamatera Accounts pricing"
+        "Kamatera Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/kamatera-accounts/"
+      "canonical": "https://cloudvaultly.com/products/kamatera-accounts/"
     },
     {
       "url": "/products/linode-accounts/",
       "pageName": "Linode Accounts",
       "primaryKeyword": "Linode Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Linode account pricing",
+        "Linode network configuration",
+        "Akamai cloud computing"
       ],
       "previousTitle": "Linode Accounts | Saphry",
       "updatedTitle": "Linode Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Linode Accounts pricing and configuration details. Compare listed options, review technical specifications and confirm eligibility before preparing a request.",
+      "metaDescription": "Review Linode Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Linode Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Linode Accounts price cover?",
-        "Linode Accounts pricing"
+        "Linode Accounts configurations"
       ],
       "commercialKeywords": [
-        "Linode Accounts pricing",
-        "USD pricing"
+        "Linode Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "Linode Accounts pricing"
+        "Linode Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/linode-accounts/"
+      "canonical": "https://cloudvaultly.com/products/linode-accounts/"
     },
     {
       "url": "/products/oracle-cloud-accounts/",
       "pageName": "Oracle Cloud Accounts",
       "primaryKeyword": "Oracle Cloud Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Oracle Cloud account pricing",
+        "Oracle Cloud free trial eligibility",
+        "Oracle Cloud pay as you go"
       ],
       "previousTitle": "Oracle Cloud Accounts | Saphry",
       "updatedTitle": "Oracle Cloud Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Oracle Cloud Accounts pricing and configurations. Review technical specifications and confirm eligibility before preparing a service request.",
+      "metaDescription": "Review Oracle Cloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Oracle Cloud Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Oracle Cloud Accounts price cover?",
-        "Oracle Cloud Accounts pricing"
+        "Oracle Cloud Accounts configurations"
       ],
       "commercialKeywords": [
-        "Oracle Cloud Accounts pricing",
-        "USD pricing"
+        "Oracle Cloud Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "Oracle Cloud Accounts pricing"
+        "Oracle Cloud Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/oracle-cloud-accounts/"
+      "canonical": "https://cloudvaultly.com/products/oracle-cloud-accounts/"
     },
     {
       "url": "/products/ovhcloud-accounts/",
       "pageName": "OVHcloud Account",
       "primaryKeyword": "OVHcloud Account",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "OVHcloud account pricing",
+        "OVHcloud 34 vCPU infrastructure",
+        "OVHcloud infrastructure services"
       ],
       "previousTitle": "OVHcloud Account | Saphry",
       "updatedTitle": "OVHcloud Account | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore OVHcloud Account pricing and configuration details. Compare listed options, review technical specifications and confirm eligibility before preparing a request.",
+      "metaDescription": "Review OVHcloud Account configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "OVHcloud Account",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the OVHcloud Account price cover?",
-        "OVHcloud Account pricing"
+        "OVHcloud Account configurations"
       ],
       "commercialKeywords": [
-        "OVHcloud Account pricing",
-        "USD pricing"
+        "OVHcloud Account configurations"
       ],
       "productBuyingKeywords": [
-        "OVHcloud Account pricing"
+        "OVHcloud Account configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/ovhcloud-accounts/"
+      "canonical": "https://cloudvaultly.com/products/ovhcloud-accounts/"
     },
     {
       "url": "/products/amazon-ses-accounts/",
       "pageName": "Amazon SES Account",
       "primaryKeyword": "Amazon SES Account",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Amazon SES pricing",
+        "Amazon SES email infrastructure",
+        "Amazon SES regional configuration"
       ],
       "previousTitle": "Amazon SES Account | Saphry",
       "updatedTitle": "Amazon SES Account | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Amazon SES Account pricing and configuration details. Compare listed options, review technical specifications and confirm eligibility before preparing a request.",
+      "metaDescription": "Review Amazon SES Account configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Amazon SES Account",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Amazon SES Account price cover?",
-        "Amazon SES Account pricing"
+        "Amazon SES Account configurations"
       ],
       "commercialKeywords": [
-        "Amazon SES Account pricing",
-        "USD pricing"
+        "Amazon SES Account configurations"
       ],
       "productBuyingKeywords": [
-        "Amazon SES Account pricing"
+        "Amazon SES Account configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/amazon-ses-accounts/"
+      "canonical": "https://cloudvaultly.com/products/amazon-ses-accounts/"
     },
     {
       "url": "/products/upcloud-accounts/",
       "pageName": "Upcloud Accounts",
       "primaryKeyword": "Upcloud Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "UpCloud account pricing",
+        "UpCloud cloud infrastructure",
+        "UpCloud trial eligibility"
       ],
       "previousTitle": "Upcloud Accounts | Saphry",
       "updatedTitle": "Upcloud Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Upcloud Accounts pricing and configuration details. Compare listed options, review technical specifications and confirm eligibility before preparing a request.",
+      "metaDescription": "Review Upcloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Upcloud Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Upcloud Accounts price cover?",
-        "Upcloud Accounts pricing"
+        "Upcloud Accounts configurations"
       ],
       "commercialKeywords": [
-        "Upcloud Accounts pricing",
-        "USD pricing"
+        "Upcloud Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "Upcloud Accounts pricing"
+        "Upcloud Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/upcloud-accounts/"
+      "canonical": "https://cloudvaultly.com/products/upcloud-accounts/"
     },
     {
       "url": "/products/ibm-cloud-accounts/",
       "pageName": "IBM Cloud Accounts",
       "primaryKeyword": "IBM Cloud Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "IBM Cloud account pricing",
+        "IBM Cloud pay as you go",
+        "IBM Cloud free trial"
       ],
       "previousTitle": "IBM Cloud Accounts | Saphry",
       "updatedTitle": "IBM Cloud Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore IBM Cloud Accounts pricing and configuration details. Compare listed options, review technical specifications and confirm eligibility before preparing a request.",
+      "metaDescription": "Review IBM Cloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "IBM Cloud Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the IBM Cloud Accounts price cover?",
-        "IBM Cloud Accounts pricing"
+        "IBM Cloud Accounts configurations"
       ],
       "commercialKeywords": [
-        "IBM Cloud Accounts pricing",
-        "USD pricing"
+        "IBM Cloud Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "IBM Cloud Accounts pricing"
+        "IBM Cloud Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/ibm-cloud-accounts/"
+      "canonical": "https://cloudvaultly.com/products/ibm-cloud-accounts/"
     },
     {
       "url": "/products/heroku-cloud-accounts/",
       "pageName": "Heroku Cloud Accounts",
       "primaryKeyword": "Heroku Cloud Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Heroku account pricing",
+        "Heroku application hosting",
+        "Heroku cloud infrastructure"
       ],
       "previousTitle": "Heroku Cloud Accounts | Saphry",
       "updatedTitle": "Heroku Cloud Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Heroku Cloud Accounts pricing and configurations. Review technical specifications and confirm eligibility before preparing a service request.",
+      "metaDescription": "Review Heroku Cloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Heroku Cloud Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Heroku Cloud Accounts price cover?",
-        "Heroku Cloud Accounts pricing"
+        "Heroku Cloud Accounts configurations"
       ],
       "commercialKeywords": [
-        "Heroku Cloud Accounts pricing",
-        "USD pricing"
+        "Heroku Cloud Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "Heroku Cloud Accounts pricing"
+        "Heroku Cloud Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/heroku-cloud-accounts/"
+      "canonical": "https://cloudvaultly.com/products/heroku-cloud-accounts/"
     },
     {
       "url": "/products/vultr-cloud-accounts/",
       "pageName": "Vultr Cloud Accounts",
       "primaryKeyword": "Vultr Cloud Accounts",
       "secondaryKeywords": [
-        "USD pricing",
-        "configurations",
-        "cloud usage charges",
-        "delivery"
+        "Vultr account pricing",
+        "Vultr cloud credits",
+        "Vultr cloud infrastructure"
       ],
       "previousTitle": "Vultr Cloud Accounts | Saphry",
       "updatedTitle": "Vultr Cloud Accounts | Pricing & Configurations | Saphry",
-      "metaDescription": "Explore Vultr Cloud Accounts pricing and configurations. Review technical specifications and confirm eligibility before preparing a service request.",
+      "metaDescription": "Review Vultr Cloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Vultr Cloud Accounts",
       "missingKeywords": [],
       "missingSemanticKeywords": [],
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "What does the Vultr Cloud Accounts price cover?",
-        "Vultr Cloud Accounts pricing"
+        "Vultr Cloud Accounts configurations"
       ],
       "commercialKeywords": [
-        "Vultr Cloud Accounts pricing",
-        "USD pricing"
+        "Vultr Cloud Accounts configurations"
       ],
       "productBuyingKeywords": [
-        "Vultr Cloud Accounts pricing"
+        "Vultr Cloud Accounts configurations"
       ],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": true,
+      "catalogDataPreserved": true,
       "structuredData": [
         "Service",
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/products/vultr-cloud-accounts/"
+      "canonical": "https://cloudvaultly.com/products/vultr-cloud-accounts/"
     },
     {
       "url": "/providers/aws/",
       "pageName": "Amazon AWS",
       "primaryKeyword": "Amazon AWS Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "AWS account comparison",
+        "AWS account pricing",
+        "AWS cloud infrastructure"
       ],
       "previousTitle": "Amazon AWS services | Saphry",
       "updatedTitle": "Amazon AWS Product Listings | Prices & Options | Saphry",
@@ -1075,30 +1027,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "Amazon AWS Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/aws/"
+      "canonical": "https://cloudvaultly.com/providers/aws/"
     },
     {
       "url": "/providers/azure/",
       "pageName": "Microsoft Azure",
       "primaryKeyword": "Microsoft Azure Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "Azure account comparison",
+        "Azure account pricing",
+        "Azure cloud infrastructure"
       ],
       "previousTitle": "Microsoft Azure services | Saphry",
       "updatedTitle": "Microsoft Azure Product Listings | Prices & Options | Saphry",
@@ -1109,30 +1061,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "Microsoft Azure Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/azure/"
+      "canonical": "https://cloudvaultly.com/providers/azure/"
     },
     {
       "url": "/providers/google-cloud/",
       "pageName": "Google Cloud",
       "primaryKeyword": "Google Cloud Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "Google Cloud account pricing",
+        "Google Cloud infrastructure",
+        "GCP cloud services"
       ],
       "previousTitle": "Google Cloud services | Saphry",
       "updatedTitle": "Google Cloud Product Listings | Prices & Options | Saphry",
@@ -1143,30 +1095,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "Google Cloud Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/google-cloud/"
+      "canonical": "https://cloudvaultly.com/providers/google-cloud/"
     },
     {
       "url": "/providers/ibm/",
       "pageName": "IBM Cloud",
       "primaryKeyword": "IBM Cloud Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "IBM Cloud accounts",
+        "IBM Cloud account pricing",
+        "IBM Cloud services"
       ],
       "previousTitle": "IBM Cloud services | Saphry",
       "updatedTitle": "IBM Cloud Product Listings | Prices & Options | Saphry",
@@ -1177,30 +1129,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "IBM Cloud Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/ibm/"
+      "canonical": "https://cloudvaultly.com/providers/ibm/"
     },
     {
       "url": "/providers/digital-ocean/",
       "pageName": "DigitalOcean",
       "primaryKeyword": "DigitalOcean Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "DigitalOcean accounts",
+        "DigitalOcean account pricing",
+        "DigitalOcean cloud services"
       ],
       "previousTitle": "DigitalOcean services | Saphry",
       "updatedTitle": "DigitalOcean Product Listings | Prices & Options | Saphry",
@@ -1211,30 +1163,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "DigitalOcean Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/digital-ocean/"
+      "canonical": "https://cloudvaultly.com/providers/digital-ocean/"
     },
     {
       "url": "/providers/hetzner/",
       "pageName": "Hetzner",
       "primaryKeyword": "Hetzner Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "Hetzner Cloud accounts",
+        "Hetzner account pricing",
+        "Hetzner Cloud services"
       ],
       "previousTitle": "Hetzner services | Saphry",
       "updatedTitle": "Hetzner Product Listings | Prices & Options | Saphry",
@@ -1245,30 +1197,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "Hetzner Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/hetzner/"
+      "canonical": "https://cloudvaultly.com/providers/hetzner/"
     },
     {
       "url": "/providers/kamatera/",
       "pageName": "Kamatera",
       "primaryKeyword": "Kamatera Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "Kamatera cloud accounts",
+        "Kamatera account pricing",
+        "Kamatera cloud services"
       ],
       "previousTitle": "Kamatera services | Saphry",
       "updatedTitle": "Kamatera Product Listings | Prices & Options | Saphry",
@@ -1279,30 +1231,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "Kamatera Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/kamatera/"
+      "canonical": "https://cloudvaultly.com/providers/kamatera/"
     },
     {
       "url": "/providers/linode/",
       "pageName": "Linode",
       "primaryKeyword": "Linode Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "Linode accounts",
+        "Linode account pricing",
+        "Linode cloud services"
       ],
       "previousTitle": "Linode services | Saphry",
       "updatedTitle": "Linode Product Listings | Prices & Options | Saphry",
@@ -1313,30 +1265,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "Linode Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/linode/"
+      "canonical": "https://cloudvaultly.com/providers/linode/"
     },
     {
       "url": "/providers/oracle-cloud/",
       "pageName": "Oracle Cloud",
       "primaryKeyword": "Oracle Cloud Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "Oracle Cloud accounts",
+        "Oracle Cloud account pricing",
+        "Oracle Cloud infrastructure"
       ],
       "previousTitle": "Oracle Cloud services | Saphry",
       "updatedTitle": "Oracle Cloud Product Listings | Prices & Options | Saphry",
@@ -1347,30 +1299,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "Oracle Cloud Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/oracle-cloud/"
+      "canonical": "https://cloudvaultly.com/providers/oracle-cloud/"
     },
     {
       "url": "/providers/ovhcloud/",
       "pageName": "OVHcloud",
       "primaryKeyword": "OVHcloud Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "OVHcloud accounts",
+        "OVHcloud account pricing",
+        "OVH cloud services"
       ],
       "previousTitle": "OVHcloud services | Saphry",
       "updatedTitle": "OVHcloud Product Listings | Prices & Options | Saphry",
@@ -1381,30 +1333,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "OVHcloud Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/ovhcloud/"
+      "canonical": "https://cloudvaultly.com/providers/ovhcloud/"
     },
     {
       "url": "/providers/upcloud/",
       "pageName": "UpCloud",
       "primaryKeyword": "UpCloud Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "UpCloud accounts",
+        "UpCloud account pricing",
+        "UpCloud cloud services"
       ],
       "previousTitle": "UpCloud services | Saphry",
       "updatedTitle": "UpCloud Product Listings | Prices & Options | Saphry",
@@ -1415,30 +1367,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "UpCloud Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/upcloud/"
+      "canonical": "https://cloudvaultly.com/providers/upcloud/"
     },
     {
       "url": "/providers/heroku/",
       "pageName": "Heroku",
       "primaryKeyword": "Heroku Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "Heroku accounts",
+        "Heroku account pricing",
+        "Heroku cloud services"
       ],
       "previousTitle": "Heroku services | Saphry",
       "updatedTitle": "Heroku Product Listings | Prices & Options | Saphry",
@@ -1449,30 +1401,30 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "Heroku Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/heroku/"
+      "canonical": "https://cloudvaultly.com/providers/heroku/"
     },
     {
       "url": "/providers/vultr/",
       "pageName": "Vultr",
       "primaryKeyword": "Vultr Product Listings",
       "secondaryKeywords": [
-        "configurations",
-        "USD pricing",
-        "technical specifications"
+        "Vultr accounts",
+        "Vultr account pricing",
+        "Vultr cloud services"
       ],
       "previousTitle": "Vultr services | Saphry",
       "updatedTitle": "Vultr Product Listings | Prices & Options | Saphry",
@@ -1483,21 +1435,21 @@
       "missingAdditionalKeywords": [],
       "longTailKeywords": [
         "Vultr Product Listings",
-        "check service scope and availability"
+        "published configurations"
       ],
       "commercialKeywords": [
-        "USD pricing",
+        "published configurations",
         "service scope"
       ],
       "productBuyingKeywords": [],
       "primaryInBody": true,
       "contentStatus": "Assigned primary, secondary and semantic terms present in exported content",
-      "productContentPreserved": false,
+      "catalogDataPreserved": false,
       "structuredData": [
         "BreadcrumbList"
       ],
       "indexable": true,
-      "canonical": "https://www.cloudvaultly.com/providers/vultr/"
+      "canonical": "https://cloudvaultly.com/providers/vultr/"
     }
   ]
 }

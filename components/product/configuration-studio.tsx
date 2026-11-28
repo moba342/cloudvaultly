@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { seoFor } from "@/lib/seo-keywords";
 import { Layers, ShieldCheck, Clock3, ArrowUpRight } from "lucide-react";
 import { products, providerFor, type Product } from "@/lib/catalog";
 import {
@@ -15,6 +16,7 @@ import styles from "./studio.module.css";
 
 export function ConfigurationStudio({ product }: { product: Product }) {
   const provider = providerFor(product.provider);
+  const seo = seoFor(`/products/${product.slug}/`);
   const attributes = [
     ...new Set(
       product.variations.flatMap((v) =>
@@ -77,7 +79,7 @@ export function ConfigurationStudio({ product }: { product: Product }) {
               <span>/ {productCategoryLabel(product)}</span>
             </p>
             <h1 id="studio-title">{product.name}</h1>
-            <p className={styles.description}>{product.description}</p>
+            <p className={styles.description}>{seo.openingParagraph}</p>
             <div className={styles.bannerFacts}>
               <span>
                 <Layers size={14} />
@@ -87,13 +89,13 @@ export function ConfigurationStudio({ product }: { product: Product }) {
               <span>Scope reviewed before payment</span>
             </div>
           </div>
-          <div className={`${styles.art} detail-art`} aria-hidden="true">
+          <div className={`${styles.art} detail-art`}>
             {product.image && (
               <img
                 src={product.image}
                 srcSet={`${product.image.replace("/products/", "/products/studio/").replace(".webp", "-320.webp")} 320w, ${product.image.replace("/products/", "/products/studio/").replace(".webp", "-480.webp")} 480w, ${product.image} 768w`}
                 sizes="(max-width: 580px) 92px, (max-width: 760px) 130px, (max-width: 1100px) 190px, 240px"
-                alt=""
+                alt={`${product.name} configuration illustration`}
                 width={768}
                 height={512}
                 fetchPriority="high"
@@ -180,7 +182,7 @@ export function ConfigurationStudio({ product }: { product: Product }) {
               <div>
                 <p className={styles.eyebrow}>THE SERVICE, IN DETAIL</p>
                 <h2 id="specifications-title">
-                  Built around your requirements.
+                  {product.name} specifications.
                 </h2>
               </div>
               <p>{product.description}</p>
@@ -250,7 +252,7 @@ export function ConfigurationStudio({ product }: { product: Product }) {
               {faqs.map(([q, a]) => (
                 <details key={q}>
                   <summary>
-                    {q}
+                    <h3 className={styles.faqQuestion}>{q}</h3>
                     <span aria-hidden="true">+</span>
                   </summary>
                   <p>{a}</p>

@@ -1,5 +1,7 @@
 # Page-level SEO and homepage Hero
 
+Historical record of the initial rollout. See [the master-keyword implementation](master-keyword-implementation.md) for the current keyword and apex-domain changes.
+
 ## Scope and preservation
 
 The new text-led Hero follows the owner's dark direction, existing orange/cyan colors and typography. It has a factual published-product badge, two browse links, finite decorative motion and service information instead of invented delivery averages, uptime or replacement guarantees. The product collection remains below it with an h2. Header, footer, other homepage sections, illustrations and product-page layouts are preserved.

@@ -1,3 +1,4 @@
+import { SITE_ORIGIN } from "@/lib/site-origin";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { StoreProvider } from "@/components/store";
@@ -5,7 +6,7 @@ import { Header, Footer } from "@/components/shell";
 import "./globals.css";
 import "@/styles/animations/motion.css";
 import "@/styles/animations/pinned-chapters.css";
-const origin = process.env.NEXT_PUBLIC_SITE_URL;
+const origin = SITE_ORIGIN;
 export const metadata: Metadata = {
   ...(origin ? { metadataBase: new URL(origin) } : {}),
   title: {

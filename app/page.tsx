@@ -1,9 +1,9 @@
+import { SITE_ORIGIN } from "@/lib/site-origin";
 import { seoMetadata } from "@/lib/seo";
 import { Home } from "@/components/home";
 export const metadata = seoMetadata("/");
 export default function Page() {
-  const origin =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://www.cloudvaultly.com";
+  const origin = SITE_ORIGIN;
   const identity = {
     "@context": "https://schema.org",
     "@graph": [

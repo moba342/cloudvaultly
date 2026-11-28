@@ -87,6 +87,7 @@ export function StudioConfigurator({
               return (
                 <motion.label
                   key={v.id}
+                  id={`configuration-${v.id}`}
                   className={`${styles.configurationCard} ${chosen ? styles.selected : ""}`}
                   data-variation-id={v.id}
                   whileHover={reduceMotion ? undefined : { y: -2 }}

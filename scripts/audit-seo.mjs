@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { generateMasterKeywordReports } from "./master-keyword-reports.mjs";
 import { auditSEO } from "../lib/seo-audit.mjs";
 const report = auditSEO();
 fs.mkdirSync("docs/seo", { recursive: true });
@@ -10,3 +11,7 @@ fs.writeFileSync(
 );
 console.log(JSON.stringify({ summary, errors: report.errors }, null, 2));
 if (report.errors.length) process.exitCode = 1;
+
+const master = await generateMasterKeywordReports();
+console.log(JSON.stringify(master.summary, null, 2));
+if (master.errors.length) process.exitCode = 1;

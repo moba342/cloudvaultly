@@ -1,4 +1,5 @@
 "use client";
+import { SITE_ORIGIN } from "@/lib/site-origin";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { seoFor } from "@/lib/seo-keywords";
@@ -41,8 +42,7 @@ export function Breadcrumb({
   items: { label: string; href?: string }[];
 }) {
   const pathname = usePathname();
-  const origin =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://www.cloudvaultly.com";
+  const origin = SITE_ORIGIN;
   const data = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",

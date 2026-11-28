@@ -1,3 +1,4 @@
+import { SITE_ORIGIN } from "@/lib/site-origin";
 import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 export default function robots(): MetadataRoute.Robots {
@@ -7,8 +8,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/cart/", "/checkout/", "/orders/", "/policies/"],
     },
-    ...(process.env.NEXT_PUBLIC_SITE_URL
-      ? { sitemap: `${process.env.NEXT_PUBLIC_SITE_URL}/sitemap.xml` }
-      : {}),
+    ...(SITE_ORIGIN ? { sitemap: `${SITE_ORIGIN}/sitemap.xml` } : {}),
   };
 }

@@ -1,0 +1,3751 @@
+{
+  "summary": {
+    "masterKeywords": 410,
+    "indexablePages": 41,
+    "providers": 13,
+    "categoryFilters": 16,
+    "productGroups": 20,
+    "variations": 72,
+    "internalPendingRecords": 22,
+    "mappingRows": 593,
+    "productReportRows": 114,
+    "dispositions": {
+      "DEFERRED_AUTHORIZATION": 55,
+      "NOT_TARGETED_SCOPE_UNVERIFIED": 198,
+      "MAPPED": 106,
+      "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE": 38,
+      "EXCLUDED_UNSUPPORTED_OFFERING": 10,
+      "EXCLUDED_OTHER_BRAND": 3
+    },
+    "currentMissingOrIncorrectAssignments": [],
+    "baselinePagesWithNewMasterAssignments": 41,
+    "note": "Verbatim catalog names can be retained as derived primaries. Shared secondary terms are not duplicate primary targets. Configuration-label matches normalize vCPU spacing/plurals; they are not claims that a verbatim phrase was inserted."
+  },
+  "previouslyMissingMasterAssignments": [
+    {
+      "url": "/",
+      "previouslyUnassignedMasterTerms": [
+        "cloud infrastructure marketplace",
+        "cloud account comparison",
+        "cloud provider marketplace"
+      ]
+    },
+    {
+      "url": "/catalog/",
+      "previouslyUnassignedMasterTerms": [
+        "cloud account pricing",
+        "cloud account comparison",
+        "compare cloud accounts"
+      ]
+    },
+    {
+      "url": "/categories/",
+      "previouslyUnassignedMasterTerms": [
+        "cloud account comparison",
+        "cloud provider marketplace",
+        "compare cloud providers"
+      ]
+    },
+    {
+      "url": "/providers/",
+      "previouslyUnassignedMasterTerms": [
+        "compare cloud providers",
+        "cloud computing comparison",
+        "cloud platform marketplace"
+      ]
+    },
+    {
+      "url": "/guides/",
+      "previouslyUnassignedMasterTerms": [
+        "cloud account pricing",
+        "cloud account comparison",
+        "cloud account security"
+      ]
+    },
+    {
+      "url": "/faq/",
+      "previouslyUnassignedMasterTerms": [
+        "cloud account pricing",
+        "cloud credits eligibility",
+        "cloud account security"
+      ]
+    },
+    {
+      "url": "/contact/",
+      "previouslyUnassignedMasterTerms": [
+        "cloud account setup",
+        "cloud server configuration",
+        "cloud account pricing"
+      ]
+    },
+    {
+      "url": "/compare/",
+      "previouslyUnassignedMasterTerms": [
+        "compare cloud providers",
+        "compare cloud infrastructure",
+        "cloud computing comparison"
+      ]
+    },
+    {
+      "url": "/products/cloud-hosting/",
+      "previouslyUnassignedMasterTerms": [
+        "cloud hosting pricing",
+        "cloud hosting for businesses",
+        "cloud hosting for SaaS"
+      ]
+    },
+    {
+      "url": "/products/ibm-cloud-consulting/",
+      "previouslyUnassignedMasterTerms": [
+        "IBM Cloud credit consulting",
+        "IBM Cloud credits",
+        "cloud credits eligibility"
+      ]
+    },
+    {
+      "url": "/products/aws-vcpu-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "AWS vCPU pricing",
+        "AWS account pricing",
+        "AWS cloud infrastructure"
+      ]
+    },
+    {
+      "url": "/products/aws-credit-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "AWS cloud credits",
+        "AWS credits pricing",
+        "AWS promotional credits"
+      ]
+    },
+    {
+      "url": "/products/aws-bedrock-ai-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Amazon Bedrock API pricing",
+        "AWS Bedrock model access",
+        "AWS Bedrock RPM limits"
+      ]
+    },
+    {
+      "url": "/products/azure-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Azure account pricing",
+        "Azure pay as you go",
+        "Azure free trial eligibility"
+      ]
+    },
+    {
+      "url": "/products/azure-gpt-ai-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Azure OpenAI API pricing",
+        "Azure OpenAI quota management",
+        "Azure AI infrastructure"
+      ]
+    },
+    {
+      "url": "/products/digital-ocean-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "DigitalOcean account pricing",
+        "DigitalOcean Droplet pricing",
+        "DigitalOcean cloud services"
+      ]
+    },
+    {
+      "url": "/products/google-cloud-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Google Cloud account pricing",
+        "Google Cloud credits",
+        "Google Cloud free trial eligibility"
+      ]
+    },
+    {
+      "url": "/products/gcp-gemini-ai-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Vertex AI pricing",
+        "Google Gemini API pricing",
+        "Gemini AI infrastructure"
+      ]
+    },
+    {
+      "url": "/products/hetzner-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Hetzner account pricing",
+        "Hetzner Cloud services",
+        "Hetzner cloud infrastructure"
+      ]
+    },
+    {
+      "url": "/products/kamatera-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Kamatera account pricing",
+        "Kamatera cloud infrastructure",
+        "Kamatera free trial eligibility"
+      ]
+    },
+    {
+      "url": "/products/linode-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Linode account pricing",
+        "Linode network configuration",
+        "Akamai cloud computing"
+      ]
+    },
+    {
+      "url": "/products/oracle-cloud-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Oracle Cloud account pricing",
+        "Oracle Cloud free trial eligibility",
+        "Oracle Cloud pay as you go"
+      ]
+    },
+    {
+      "url": "/products/ovhcloud-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "OVHcloud account pricing",
+        "OVHcloud 34 vCPU infrastructure",
+        "OVHcloud infrastructure services"
+      ]
+    },
+    {
+      "url": "/products/amazon-ses-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Amazon SES pricing",
+        "Amazon SES email infrastructure",
+        "Amazon SES regional configuration"
+      ]
+    },
+    {
+      "url": "/products/upcloud-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "UpCloud account pricing",
+        "UpCloud cloud infrastructure",
+        "UpCloud trial eligibility"
+      ]
+    },
+    {
+      "url": "/products/ibm-cloud-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "IBM Cloud account pricing",
+        "IBM Cloud pay as you go",
+        "IBM Cloud free trial"
+      ]
+    },
+    {
+      "url": "/products/heroku-cloud-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Heroku account pricing",
+        "Heroku application hosting",
+        "Heroku cloud infrastructure"
+      ]
+    },
+    {
+      "url": "/products/vultr-cloud-accounts/",
+      "previouslyUnassignedMasterTerms": [
+        "Vultr account pricing",
+        "Vultr cloud credits",
+        "Vultr cloud infrastructure"
+      ]
+    },
+    {
+      "url": "/providers/aws/",
+      "previouslyUnassignedMasterTerms": [
+        "AWS account comparison",
+        "AWS account pricing",
+        "AWS cloud infrastructure"
+      ]
+    },
+    {
+      "url": "/providers/azure/",
+      "previouslyUnassignedMasterTerms": [
+        "Azure account comparison",
+        "Azure account pricing",
+        "Azure cloud infrastructure"
+      ]
+    },
+    {
+      "url": "/providers/google-cloud/",
+      "previouslyUnassignedMasterTerms": [
+        "Google Cloud account pricing",
+        "Google Cloud infrastructure",
+        "GCP cloud services"
+      ]
+    },
+    {
+      "url": "/providers/ibm/",
+      "previouslyUnassignedMasterTerms": [
+        "IBM Cloud accounts",
+        "IBM Cloud account pricing",
+        "IBM Cloud services"
+      ]
+    },
+    {
+      "url": "/providers/digital-ocean/",
+      "previouslyUnassignedMasterTerms": [
+        "DigitalOcean accounts",
+        "DigitalOcean account pricing",
+        "DigitalOcean cloud services"
+      ]
+    },
+    {
+      "url": "/providers/hetzner/",
+      "previouslyUnassignedMasterTerms": [
+        "Hetzner Cloud accounts",
+        "Hetzner account pricing",
+        "Hetzner Cloud services"
+      ]
+    },
+    {
+      "url": "/providers/kamatera/",
+      "previouslyUnassignedMasterTerms": [
+        "Kamatera cloud accounts",
+        "Kamatera account pricing",
+        "Kamatera cloud services"
+      ]
+    },
+    {
+      "url": "/providers/linode/",
+      "previouslyUnassignedMasterTerms": [
+        "Linode accounts",
+        "Linode account pricing",
+        "Linode cloud services"
+      ]
+    },
+    {
+      "url": "/providers/oracle-cloud/",
+      "previouslyUnassignedMasterTerms": [
+        "Oracle Cloud accounts",
+        "Oracle Cloud account pricing",
+        "Oracle Cloud infrastructure"
+      ]
+    },
+    {
+      "url": "/providers/ovhcloud/",
+      "previouslyUnassignedMasterTerms": [
+        "OVHcloud accounts",
+        "OVHcloud account pricing",
+        "OVH cloud services"
+      ]
+    },
+    {
+      "url": "/providers/upcloud/",
+      "previouslyUnassignedMasterTerms": [
+        "UpCloud accounts",
+        "UpCloud account pricing",
+        "UpCloud cloud services"
+      ]
+    },
+    {
+      "url": "/providers/heroku/",
+      "previouslyUnassignedMasterTerms": [
+        "Heroku accounts",
+        "Heroku account pricing",
+        "Heroku cloud services"
+      ]
+    },
+    {
+      "url": "/providers/vultr/",
+      "previouslyUnassignedMasterTerms": [
+        "Vultr accounts",
+        "Vultr account pricing",
+        "Vultr cloud services"
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "buy AWS accounts",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy AWS account",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS accounts for sale",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy Amazon AWS accounts",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy AWS accounts online",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "purchase AWS accounts",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS account marketplace",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS account seller",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/",
+          "role": "secondary",
+          "name": "AWS vCPU Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/aws/",
+          "role": "secondary",
+          "name": "Amazon AWS",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS account setup service",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon AWS account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS cloud account services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS account comparison",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/aws/",
+          "role": "secondary",
+          "name": "Amazon AWS",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS account packages",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS account buying guide",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS cloud infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/",
+          "role": "secondary",
+          "name": "AWS vCPU Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/aws/",
+          "role": "secondary",
+          "name": "Amazon AWS",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "buy AWS cloud services",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy AWS cloud hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS cloud computing plans",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS enterprise cloud services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS free trial eligibility",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS free trial setup assistance",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS pay as you go account",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS EC2 account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS EC2 compute pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS vCPU accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/",
+          "role": "primary",
+          "name": "AWS vCPU Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS vCPU pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/",
+          "role": "secondary",
+          "name": "AWS vCPU Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS vCPU plans",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS vCPU quota assistance",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS 8 vCPU",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/#configuration-option-02",
+          "role": "configuration-label",
+          "name": "AWS 8vCPUs accounts",
+          "status": "CONFIGURATION_LABEL_MATCH"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS 32 vCPU",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/#configuration-option-03",
+          "role": "configuration-label",
+          "name": "AWS 32vCPUs accounts",
+          "status": "CONFIGURATION_LABEL_MATCH"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS 64 vCPU",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/#configuration-option-04",
+          "role": "configuration-label",
+          "name": "AWS 64vCPUs accounts",
+          "status": "CONFIGURATION_LABEL_MATCH"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS 128 vCPU",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/#configuration-option-05",
+          "role": "configuration-label",
+          "name": "AWS 128vCPUs accounts",
+          "status": "CONFIGURATION_LABEL_MATCH"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS 256 vCPU",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/#configuration-option-06",
+          "role": "configuration-label",
+          "name": "AWS 256vCPUs accounts",
+          "status": "CONFIGURATION_LABEL_MATCH"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS 512 vCPU",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/#configuration-option-07",
+          "role": "configuration-label",
+          "name": "AWS 512vCPUs accounts",
+          "status": "CONFIGURATION_LABEL_MATCH"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS 640 vCPU",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/#configuration-option-08",
+          "role": "configuration-label",
+          "name": "AWS 640vCPUs accounts",
+          "status": "CONFIGURATION_LABEL_MATCH"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS 1920 vCPU",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-vcpu-accounts/#configuration-option-09",
+          "role": "configuration-label",
+          "name": "AWS 1920vCPUs accounts",
+          "status": "CONFIGURATION_LABEL_MATCH"
+        }
+      ]
+    },
+    {
+      "keyword": "buy AWS 8 vCPU compute plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy AWS 32 vCPU compute plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy AWS 64 vCPU compute plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy AWS 128 vCPU compute plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy AWS 256 vCPU compute plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy AWS 512 vCPU compute plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy AWS 640 vCPU compute plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy AWS 1920 vCPU compute plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS high capacity compute plans",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS EC2 infrastructure services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS compute capacity pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS cloud credits",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-credit-accounts/",
+          "role": "secondary",
+          "name": "AWS Credits Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS credits pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-credit-accounts/",
+          "role": "secondary",
+          "name": "AWS Credits Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS promotional credits",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-credit-accounts/",
+          "role": "secondary",
+          "name": "AWS Credits Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS startup credits",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Activate credits",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS credit consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS cloud credit assistance",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS $5000 credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS $10000 credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS $25000 credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS $100000 credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS $5K credit consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS $10K credit consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS $25K credit consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS $100K credit consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon Bedrock",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock API",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon Bedrock API",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock API key",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon Bedrock API pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-bedrock-ai-accounts/",
+          "role": "secondary",
+          "name": "AWS Bedrock AI Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS Bedrock API access",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock AI services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock integration service",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock API setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock API consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock model access",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-bedrock-ai-accounts/",
+          "role": "secondary",
+          "name": "AWS Bedrock AI Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS Bedrock quota management",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock RPM limits",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/aws-bedrock-ai-accounts/",
+          "role": "secondary",
+          "name": "AWS Bedrock AI Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "AWS Bedrock TPM limits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock token pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock Claude API",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon Bedrock Claude integration",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock Anthropic models",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock AI infrastructure",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock 10 RPM configuration",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock 50 RPM configuration",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock high throughput pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS Bedrock enterprise integration",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Claude API access",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Claude API pricing",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Claude API integration",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Anthropic Claude API",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Anthropic Claude API pricing",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Claude API setup service",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Claude API integration service",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Claude AI infrastructure",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Claude API credit consulting",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Claude API quota management",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI API marketplace",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI API services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI API pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI API integration",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy AI API services",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "purchase AI API services",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI cloud infrastructure",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI cloud computing services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI model hosting",
+      "status": "EXCLUDED_UNSUPPORTED_OFFERING",
+      "reason": "No approved published GPU rental, model-hosting or deployment offering supports this keyword.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI model deployment",
+      "status": "EXCLUDED_UNSUPPORTED_OFFERING",
+      "reason": "No approved published GPU rental, model-hosting or deployment offering supports this keyword.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI inference hosting",
+      "status": "EXCLUDED_UNSUPPORTED_OFFERING",
+      "reason": "No approved published GPU rental, model-hosting or deployment offering supports this keyword.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI inference API services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI infrastructure pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy cloud accounts",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy cloud account",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud accounts for sale",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy cloud accounts online",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "purchase cloud accounts",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud account marketplace",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/catalog/",
+          "role": "secondary",
+          "name": "All Products",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/guides/",
+          "role": "secondary",
+          "name": "Buying Guide",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/faq/",
+          "role": "secondary",
+          "name": "FAQ",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/contact/",
+          "role": "secondary",
+          "name": "Contact",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "cloud account store",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud account services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud account setup",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/contact/",
+          "role": "secondary",
+          "name": "Contact",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "cloud account setup service",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud account comparison",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/",
+          "role": "secondary",
+          "name": "Home",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/catalog/",
+          "role": "secondary",
+          "name": "All Products",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/categories/",
+          "role": "secondary",
+          "name": "Product Categories",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/guides/",
+          "role": "secondary",
+          "name": "Buying Guide",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "cloud provider marketplace",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/",
+          "role": "secondary",
+          "name": "Home",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/categories/",
+          "role": "secondary",
+          "name": "Product Categories",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "cloud platform marketplace",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/",
+          "role": "secondary",
+          "name": "Cloud Providers",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "cloud services marketplace",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "digital cloud marketplace",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud infrastructure marketplace",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/",
+          "role": "secondary",
+          "name": "Home",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "cloud provider comparison",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud computing comparison",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/",
+          "role": "secondary",
+          "name": "Cloud Providers",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/compare/",
+          "role": "secondary",
+          "name": "Compare",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "compare cloud accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/catalog/",
+          "role": "secondary",
+          "name": "All Products",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "compare cloud providers",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/categories/",
+          "role": "secondary",
+          "name": "Product Categories",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/",
+          "role": "secondary",
+          "name": "Cloud Providers",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/compare/",
+          "role": "secondary",
+          "name": "Compare",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "compare cloud hosting plans",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "compare cloud credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "compare cloud infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/compare/",
+          "role": "secondary",
+          "name": "Compare",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "buy cloud computing services",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy cloud infrastructure",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy cloud hosting plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy cloud API services",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy cloud server plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy cloud VPS hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy cloud GPU hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "purchase cloud computing services",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "purchase cloud infrastructure",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "affordable cloud computing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "affordable cloud hosting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "enterprise cloud services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "premium cloud infrastructure",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud computing pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud hosting pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/cloud-hosting/",
+          "role": "secondary",
+          "name": "Cloud hosting",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "cloud server pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud GPU pricing",
+      "status": "EXCLUDED_UNSUPPORTED_OFFERING",
+      "reason": "No approved published GPU rental, model-hosting or deployment offering supports this keyword.",
+      "destinations": []
+    },
+    {
+      "keyword": "GPU cloud infrastructure",
+      "status": "EXCLUDED_UNSUPPORTED_OFFERING",
+      "reason": "No approved published GPU rental, model-hosting or deployment offering supports this keyword.",
+      "destinations": []
+    },
+    {
+      "keyword": "GPU cloud computing",
+      "status": "EXCLUDED_UNSUPPORTED_OFFERING",
+      "reason": "No approved published GPU rental, model-hosting or deployment offering supports this keyword.",
+      "destinations": []
+    },
+    {
+      "keyword": "GPU hosting services",
+      "status": "EXCLUDED_UNSUPPORTED_OFFERING",
+      "reason": "No approved published GPU rental, model-hosting or deployment offering supports this keyword.",
+      "destinations": []
+    },
+    {
+      "keyword": "GPU server rental",
+      "status": "EXCLUDED_UNSUPPORTED_OFFERING",
+      "reason": "No approved published GPU rental, model-hosting or deployment offering supports this keyword.",
+      "destinations": []
+    },
+    {
+      "keyword": "vCPU cloud infrastructure",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "vCPU cloud computing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "high capacity cloud infrastructure",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud computing credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud credits pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud credit consulting",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/ibm-cloud-consulting/",
+          "role": "primary",
+          "name": "Cloud credit consulting",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "cloud credits eligibility",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/faq/",
+          "role": "secondary",
+          "name": "FAQ",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/products/ibm-cloud-consulting/",
+          "role": "secondary",
+          "name": "Cloud credit consulting",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "startup cloud credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "enterprise cloud credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud credit management",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud promotional credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud credit program assistance",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Microsoft Azure accounts",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/azure-accounts/",
+          "role": "secondary",
+          "name": "Azure Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/azure/",
+          "role": "secondary",
+          "name": "Microsoft Azure",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Azure account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure cloud account services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure account comparison",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/azure/",
+          "role": "secondary",
+          "name": "Microsoft Azure",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Azure subscription setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure subscription pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure cloud computing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy Azure cloud services",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy Azure hosting plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure cloud infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/azure/",
+          "role": "secondary",
+          "name": "Microsoft Azure",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Azure free trial eligibility",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/azure-accounts/",
+          "role": "secondary",
+          "name": "Azure Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Azure $200 free trial",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure $200 credit assistance",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure pay as you go",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/azure-accounts/",
+          "role": "secondary",
+          "name": "Azure Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Azure pay as you go pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure pay as you go setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure cloud credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Microsoft Azure credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure credit consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure $5K credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure $10K credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure $25K credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure $100K credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure startup credits",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure OpenAI",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure OpenAI API",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure OpenAI API key setup",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure OpenAI pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure OpenAI API pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/azure-gpt-ai-accounts/",
+          "role": "secondary",
+          "name": "Azure GPT AI Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Azure OpenAI account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure OpenAI integration",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure OpenAI API services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure GPT API integration",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure AI services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure AI model deployment",
+      "status": "EXCLUDED_UNSUPPORTED_OFFERING",
+      "reason": "No approved published GPU rental, model-hosting or deployment offering supports this keyword.",
+      "destinations": []
+    },
+    {
+      "keyword": "Azure OpenAI quota management",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/azure-gpt-ai-accounts/",
+          "role": "secondary",
+          "name": "Azure GPT AI Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Azure AI infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/azure-gpt-ai-accounts/",
+          "role": "secondary",
+          "name": "Azure GPT AI Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Azure AI token pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/google-cloud-accounts/",
+          "role": "primary",
+          "name": "Google Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Google Cloud account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/google-cloud-accounts/",
+          "role": "secondary",
+          "name": "Google Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/google-cloud/",
+          "role": "secondary",
+          "name": "Google Cloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Google Cloud account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud account services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud Platform accounts",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "GCP account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "GCP account pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "GCP cloud services",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/google-cloud/",
+          "role": "secondary",
+          "name": "Google Cloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Google Cloud computing plans",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy Google Cloud services",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy Google Cloud hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/google-cloud/",
+          "role": "secondary",
+          "name": "Google Cloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Google Cloud billing setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud free trial eligibility",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/google-cloud-accounts/",
+          "role": "secondary",
+          "name": "Google Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Google Cloud $300 free trial",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud $300 credit assistance",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud credits",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/google-cloud-accounts/",
+          "role": "secondary",
+          "name": "Google Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "GCP credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud credits pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud credit consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud startup credits",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud $2K credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud $5K credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud $10K credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud $25K credit program",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud for Startups",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud Vertex AI",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vertex AI API",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vertex AI API key setup",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vertex AI pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/gcp-gemini-ai-accounts/",
+          "role": "secondary",
+          "name": "GCP VT Gemini AI Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Vertex AI integration service",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vertex AI account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vertex AI Gemini API",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vertex AI Claude integration",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vertex AI quota management",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Gemini API",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Gemini API key",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Gemini API pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/gcp-gemini-ai-accounts/",
+          "role": "secondary",
+          "name": "GCP VT Gemini AI Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Google Gemini API setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Gemini API integration",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Gemini AI infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/gcp-gemini-ai-accounts/",
+          "role": "secondary",
+          "name": "GCP VT Gemini AI Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Google AI Studio API",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Google Cloud AI services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "DigitalOcean accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/digital-ocean/",
+          "role": "secondary",
+          "name": "DigitalOcean",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "DigitalOcean account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/digital-ocean-accounts/",
+          "role": "secondary",
+          "name": "Digital Ocean Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/digital-ocean/",
+          "role": "secondary",
+          "name": "DigitalOcean",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "DigitalOcean account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "DigitalOcean cloud services",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/digital-ocean-accounts/",
+          "role": "secondary",
+          "name": "Digital Ocean Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/digital-ocean/",
+          "role": "secondary",
+          "name": "DigitalOcean",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "buy DigitalOcean hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy DigitalOcean VPS",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "DigitalOcean Droplet pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/digital-ocean-accounts/",
+          "role": "secondary",
+          "name": "Digital Ocean Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "DigitalOcean Droplet setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "DigitalOcean 3 Droplet plans",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "DigitalOcean 10 Droplet plans",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "DigitalOcean scalable infrastructure",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "DigitalOcean cloud credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "DigitalOcean credit consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "DigitalOcean cloud hosting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "DigitalOcean server management",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Hetzner Cloud accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/hetzner/",
+          "role": "secondary",
+          "name": "Hetzner",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Hetzner account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/hetzner-accounts/",
+          "role": "secondary",
+          "name": "Hetzner Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/hetzner/",
+          "role": "secondary",
+          "name": "Hetzner",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Hetzner Cloud account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Hetzner Cloud services",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/hetzner-accounts/",
+          "role": "secondary",
+          "name": "Hetzner Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/hetzner/",
+          "role": "secondary",
+          "name": "Hetzner",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "buy Hetzner cloud hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy Hetzner VPS",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "Hetzner cloud server pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Hetzner dedicated server pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Hetzner cloud infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/hetzner-accounts/",
+          "role": "secondary",
+          "name": "Hetzner Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Hetzner server management",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Hetzner cloud deployment",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Kamatera cloud accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/kamatera/",
+          "role": "secondary",
+          "name": "Kamatera",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Kamatera account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/kamatera-accounts/",
+          "role": "secondary",
+          "name": "Kamatera Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/kamatera/",
+          "role": "secondary",
+          "name": "Kamatera",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Kamatera account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Kamatera cloud services",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/kamatera/",
+          "role": "secondary",
+          "name": "Kamatera",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "buy Kamatera cloud hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy Kamatera VPS",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "Kamatera cloud server pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Kamatera cloud infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/kamatera-accounts/",
+          "role": "secondary",
+          "name": "Kamatera Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Kamatera free trial eligibility",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/kamatera-accounts/",
+          "role": "secondary",
+          "name": "Kamatera Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Kamatera cloud hosting setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Linode accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/linode-accounts/",
+          "role": "primary",
+          "name": "Linode Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/linode/",
+          "role": "secondary",
+          "name": "Linode",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Linode account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/linode-accounts/",
+          "role": "secondary",
+          "name": "Linode Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/linode/",
+          "role": "secondary",
+          "name": "Linode",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Linode account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Linode cloud services",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/linode/",
+          "role": "secondary",
+          "name": "Linode",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "buy Linode VPS",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy Linode cloud hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "Linode cloud server pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Linode cloud credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Linode credit consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Akamai cloud computing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/linode-accounts/",
+          "role": "secondary",
+          "name": "Linode Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Akamai cloud services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Akamai Linode hosting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Linode network configuration",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/linode-accounts/",
+          "role": "secondary",
+          "name": "Linode Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Oracle Cloud accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/oracle-cloud-accounts/",
+          "role": "primary",
+          "name": "Oracle Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/oracle-cloud/",
+          "role": "secondary",
+          "name": "Oracle Cloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Oracle Cloud account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/oracle-cloud-accounts/",
+          "role": "secondary",
+          "name": "Oracle Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/oracle-cloud/",
+          "role": "secondary",
+          "name": "Oracle Cloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Oracle Cloud account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Oracle Cloud infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/oracle-cloud/",
+          "role": "secondary",
+          "name": "Oracle Cloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Oracle OCI account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Oracle OCI pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Oracle Cloud free trial",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Oracle Cloud free trial eligibility",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/oracle-cloud-accounts/",
+          "role": "secondary",
+          "name": "Oracle Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Oracle Cloud pay as you go",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/oracle-cloud-accounts/",
+          "role": "secondary",
+          "name": "Oracle Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Oracle Cloud credits",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Oracle Cloud credit consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy Oracle Cloud services",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy Oracle Cloud hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "Oracle cloud server pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "OVHcloud accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/ovhcloud/",
+          "role": "secondary",
+          "name": "OVHcloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "OVHcloud account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/ovhcloud-accounts/",
+          "role": "secondary",
+          "name": "OVHcloud Account",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/ovhcloud/",
+          "role": "secondary",
+          "name": "OVHcloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "OVHcloud account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "OVH cloud services",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/ovhcloud/",
+          "role": "secondary",
+          "name": "OVHcloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "buy OVHcloud VPS",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy OVH cloud hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "OVHcloud server pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "OVHcloud 34 vCPU infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/ovhcloud-accounts/",
+          "role": "secondary",
+          "name": "OVHcloud Account",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "OVHcloud dedicated server pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "OVHcloud infrastructure services",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/ovhcloud-accounts/",
+          "role": "secondary",
+          "name": "OVHcloud Account",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Amazon SES",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS SES",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon SES account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS SES setup service",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon SES pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/amazon-ses-accounts/",
+          "role": "secondary",
+          "name": "Amazon SES Account",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Amazon SES SMTP setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "AWS SMTP configuration",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon SES email services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon SES API integration",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon SES email infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/amazon-ses-accounts/",
+          "role": "secondary",
+          "name": "Amazon SES Account",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Amazon SES quota management",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon SES transactional email",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon SES production access assistance",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Amazon SES regional configuration",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/amazon-ses-accounts/",
+          "role": "secondary",
+          "name": "Amazon SES Account",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "UpCloud accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/upcloud-accounts/",
+          "role": "primary",
+          "name": "Upcloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/upcloud/",
+          "role": "secondary",
+          "name": "UpCloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "UpCloud account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/upcloud-accounts/",
+          "role": "secondary",
+          "name": "Upcloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/upcloud/",
+          "role": "secondary",
+          "name": "UpCloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "UpCloud account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "UpCloud cloud services",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/upcloud/",
+          "role": "secondary",
+          "name": "UpCloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "buy UpCloud VPS",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy UpCloud hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "UpCloud cloud server pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "UpCloud cloud infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/upcloud-accounts/",
+          "role": "secondary",
+          "name": "Upcloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "UpCloud trial eligibility",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/upcloud-accounts/",
+          "role": "secondary",
+          "name": "Upcloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "IBM Cloud accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/ibm-cloud-accounts/",
+          "role": "primary",
+          "name": "IBM Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/ibm/",
+          "role": "secondary",
+          "name": "IBM Cloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "IBM Cloud account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/ibm-cloud-accounts/",
+          "role": "secondary",
+          "name": "IBM Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/ibm/",
+          "role": "secondary",
+          "name": "IBM Cloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "IBM Cloud account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "IBM Cloud services",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/ibm/",
+          "role": "secondary",
+          "name": "IBM Cloud",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "IBM Cloud free trial",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/ibm-cloud-accounts/",
+          "role": "secondary",
+          "name": "IBM Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "IBM Cloud $200 credit assistance",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "IBM Cloud credits",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/ibm-cloud-consulting/",
+          "role": "secondary",
+          "name": "Cloud credit consulting",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "IBM Cloud credit consulting",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/ibm-cloud-consulting/",
+          "role": "secondary",
+          "name": "Cloud credit consulting",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "IBM Cloud pay as you go",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/ibm-cloud-accounts/",
+          "role": "secondary",
+          "name": "IBM Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "IBM Cloud VPS hosting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy IBM Cloud services",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "IBM Cloud infrastructure",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "IBM Cloud server pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "IBM Cloud API integration",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Heroku accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/heroku/",
+          "role": "secondary",
+          "name": "Heroku",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Heroku account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/heroku-cloud-accounts/",
+          "role": "secondary",
+          "name": "Heroku Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/heroku/",
+          "role": "secondary",
+          "name": "Heroku",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Heroku account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Heroku cloud services",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/heroku/",
+          "role": "secondary",
+          "name": "Heroku",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Heroku hosting pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Heroku application hosting",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/heroku-cloud-accounts/",
+          "role": "secondary",
+          "name": "Heroku Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Heroku deployment services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Heroku application setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Heroku cloud infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/heroku-cloud-accounts/",
+          "role": "secondary",
+          "name": "Heroku Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "buy Heroku hosting plans",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "Heroku Dyno pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Heroku cloud management",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vultr accounts",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/vultr/",
+          "role": "secondary",
+          "name": "Vultr",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Vultr account pricing",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/vultr-cloud-accounts/",
+          "role": "secondary",
+          "name": "Vultr Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/providers/vultr/",
+          "role": "secondary",
+          "name": "Vultr",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Vultr account setup",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vultr cloud services",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/providers/vultr/",
+          "role": "secondary",
+          "name": "Vultr",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "buy Vultr VPS",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy Vultr cloud hosting",
+      "status": "DEFERRED_AUTHORIZATION",
+      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vultr cloud server pricing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vultr cloud credits",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/vultr-cloud-accounts/",
+          "role": "secondary",
+          "name": "Vultr Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Vultr credit consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vultr $95 credit eligibility",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vultr $200 credit eligibility",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vultr $250 credit eligibility",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vultr GPU cloud hosting",
+      "status": "EXCLUDED_UNSUPPORTED_OFFERING",
+      "reason": "No approved published GPU rental, model-hosting or deployment offering supports this keyword.",
+      "destinations": []
+    },
+    {
+      "keyword": "Vultr cloud infrastructure",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/vultr-cloud-accounts/",
+          "role": "secondary",
+          "name": "Vultr Cloud Accounts",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "Vultr high performance computing",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud infrastructure for startups",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud computing for developers",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud hosting for businesses",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/cloud-hosting/",
+          "role": "secondary",
+          "name": "Cloud hosting",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "cloud infrastructure for agencies",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud hosting for SaaS",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/cloud-hosting/",
+          "role": "secondary",
+          "name": "Cloud hosting",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "AI infrastructure for startups",
+      "status": "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE",
+      "reason": "No verified dedicated credential, model entitlement, program approval or service scope supports targeting this term.",
+      "destinations": []
+    },
+    {
+      "keyword": "AI API services for developers",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud deployment services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud migration services",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud account management",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "multi cloud management",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud billing management",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud cost optimization",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud infrastructure consulting",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud platform integration",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud server configuration",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/contact/",
+          "role": "secondary",
+          "name": "Contact",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "cloud resource management",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "cloud account security",
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/guides/",
+          "role": "secondary",
+          "name": "Buying Guide",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        },
+        {
+          "url": "/faq/",
+          "role": "secondary",
+          "name": "FAQ",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
+    },
+    {
+      "keyword": "cloud service setup assistance",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "BuyAWSAccountsAI",
+      "status": "EXCLUDED_OTHER_BRAND",
+      "reason": "Unrelated brand or domain; do not target on cloudvaultly.com.",
+      "destinations": []
+    },
+    {
+      "keyword": "Buy AWS Accounts AI",
+      "status": "EXCLUDED_OTHER_BRAND",
+      "reason": "Unrelated brand or domain; do not target on cloudvaultly.com.",
+      "destinations": []
+    },
+    {
+      "keyword": "buyawsaccountsai.com",
+      "status": "EXCLUDED_OTHER_BRAND",
+      "reason": "Unrelated brand or domain; do not target on cloudvaultly.com.",
+      "destinations": []
+    }
+  ],
+  "errors": []
+}

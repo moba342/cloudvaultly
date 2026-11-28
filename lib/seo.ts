@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_ORIGIN } from "./site-origin";
 import { seoFor } from "./seo-keywords";
 
 export function seoMetadata(url: string, image = "/share.png"): Metadata {
@@ -6,13 +7,13 @@ export function seoMetadata(url: string, image = "/share.png"): Metadata {
   return {
     title: { absolute: page.seoTitle },
     description: page.metaDescription,
-    alternates: { canonical: url },
+    alternates: { canonical: new URL(url, SITE_ORIGIN).href },
     robots: { index: true, follow: true },
     openGraph: {
       type: "website",
       title: page.seoTitle,
       description: page.metaDescription,
-      url,
+      url: new URL(url, SITE_ORIGIN).href,
       siteName: "Saphry",
       images: [
         {
