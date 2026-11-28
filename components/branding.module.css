@@ -1,0 +1,27 @@
+/* Preserve the measured existing logo slots so navigation and footer geometry stay fixed. */
+.logo {
+  width: 130.25px;
+  height: 44px;
+}
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 44px;
+  object-fit: contain;
+}
+@media (max-width: 1023px) {
+  .logo {
+    width: 120.421875px;
+  }
+}
+@media (max-width: 767px) {
+  .logo {
+    width: 117.015625px;
+  }
+}
+@media (max-width: 359px) {
+  .logo {
+    width: 114.015625px;
+  }
+}

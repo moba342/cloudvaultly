@@ -30,7 +30,29 @@ export const metadata: Metadata = {
     ],
   },
   twitter: { card: "summary_large_image" },
-  icons: { icon: "/icon.svg" },
+  icons: {
+    icon: [
+      { url: "/assets/icons/cloudvaultly-icon.svg", type: "image/svg+xml" },
+      {
+        url: "/assets/icons/cloudvaultly-icon-32.png",
+        type: "image/png",
+        sizes: "32x32",
+      },
+      {
+        url: "/assets/icons/cloudvaultly-icon-16.png",
+        type: "image/png",
+        sizes: "16x16",
+      },
+    ],
+    shortcut: "/assets/icons/favicon.ico",
+    apple: [
+      {
+        url: "/assets/icons/cloudvaultly-icon-180.png",
+        sizes: "180x180",
+        type: "image/png",
+      },
+    ],
+  },
   other: { "page-type": "software", "site-kind": "software" },
 };
 export const viewport: Viewport = {

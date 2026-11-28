@@ -1,1 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#FF7E00"/><g fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"><path d="m32 14 19 11-19 11-19-11z"/><path d="m13 33 19 11 19-11M13 41l19 11 19-11"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img"><title>CloudVaultly icon</title><path fill="#FF7E00" d="M47 6H23L6 23V41L23 58H47L58 47L50 39L41 48H28L16 36V28L28 16H41L50 25L58 17Z"/><path fill="#00F0FF" d="M32 26H38L42 30V36L38 40H32L28 36V30Z"/></svg>

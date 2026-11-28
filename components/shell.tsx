@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import brandStyles from "./branding.module.css";
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
 import {
@@ -10,7 +11,6 @@ import {
   Menu,
   X,
   GitCompareArrows,
-  Layers,
   Command,
   Cloud,
   Headphones,
@@ -21,13 +21,28 @@ import {
   matchesProductSearch,
   productCategoryLabel,
 } from "@/lib/product-categories";
-export function Logo() {
+export function Logo({
+  variant = "header",
+}: {
+  variant?: "header" | "footer";
+}) {
   return (
-    <Link prefetch={false} href="/" className="logo" aria-label="Saphry home">
-      <span className="brand-mark">
-        <Layers size={22} strokeWidth={2} />
-      </span>
-      saphry<span className="logo-dot">.</span>
+    <Link
+      prefetch={false}
+      href="/"
+      className={`logo ${brandStyles.logo}`}
+      aria-label="CloudVaultly home"
+    >
+      <img
+        className={brandStyles.image}
+        src={`/assets/branding/cloudvaultly-${variant}.svg`}
+        alt=""
+        width={323}
+        height={64}
+        loading={variant === "footer" ? "lazy" : "eager"}
+        decoding="async"
+        fetchPriority={variant === "header" ? "high" : undefined}
+      />
     </Link>
   );
 }
@@ -251,7 +266,7 @@ export function Footer() {
       <div className="wrap">
         <div className="footer-main">
           <div className="footer-brand">
-            <Logo />
+            <Logo variant="footer" />
             <p>
               Cloud infrastructure.
               <br />
@@ -305,7 +320,7 @@ export function Footer() {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© 2026 Saphry</span>
+          <span>© 2026 CloudVaultly</span>
           <div>
             <Link prefetch={false} href="/policies/privacy/">
               Privacy

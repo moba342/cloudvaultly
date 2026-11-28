@@ -18,7 +18,7 @@ for (const width of [1768, 820, 390, 320]) {
     await expect(
       page
         .getByRole("banner")
-        .getByRole("link", { name: "Saphry home", exact: true }),
+        .getByRole("link", { name: "CloudVaultly home", exact: true }),
     ).toBeVisible();
     await expect(page.getByTestId("homepage-hero")).toBeVisible();
     await expect(page.locator(".product-card")).toHaveCount(20);
