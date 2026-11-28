@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { Checkout } from "@/components/checkout/checkout";
 export const metadata = {
   title: { absolute: "Checkout | CloudVaultly" },
@@ -7,5 +8,15 @@ export const metadata = {
   robots: { index: false, follow: false },
 };
 export default function Page() {
-  return <Checkout />;
+  return (
+    <Suspense
+      fallback={
+        <p role="status" className="wrap page-body">
+          Loading checkout…
+        </p>
+      }
+    >
+      <Checkout />
+    </Suspense>
+  );
 }

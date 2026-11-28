@@ -138,7 +138,8 @@
   margin-left: 3px;
 }
 .page input,
-.page textarea {
+.page textarea,
+.walletAddress {
   width: 100%;
   min-width: 0;
   background: #080809;
@@ -152,7 +153,8 @@
   outline-offset: 3px;
 }
 .page input:focus,
-.page textarea:focus {
+.page textarea:focus,
+.walletAddress:focus {
   outline: 2px solid var(--accent);
 }
 .page input[aria-invalid="true"] {
@@ -375,6 +377,7 @@
 }
 .totals > div,
 .statusRows > div {
+  min-width: 0;
   display: flex;
   justify-content: space-between;
   gap: 20px;
@@ -433,10 +436,13 @@
 }
 .statusRows {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
   margin: 0;
 }
 .statusRows dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
   color: #d4d4d8;
 }
 .draft {

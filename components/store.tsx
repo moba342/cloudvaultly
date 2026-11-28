@@ -11,6 +11,7 @@ import {
 import { products } from "@/lib/catalog";
 import {
   addLine,
+  consumeLines,
   cleanLines,
   STORAGE_KEY,
   lineKey,
@@ -20,7 +21,8 @@ type Store = {
   lines: RequestLine[];
   compare: string[];
   ready: boolean;
-  add: (slug: string, variation: string) => void;
+  add: (slug: string, variation: string, quantity?: number) => void;
+  consume: (submitted: RequestLine[]) => void;
   remove: (slug: string, variation: string) => void;
   quantity: (slug: string, variation: string, n: number) => void;
   toggleCompare: (slug: string) => void;
@@ -65,8 +67,8 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     const t = setTimeout(() => setNotice(""), 3500);
     return () => clearTimeout(t);
   }, [notice]);
-  const add = useCallback((slug: string, variation: string) => {
-    setLines((l) => addLine(l, { slug, variation }));
+  const add = useCallback((slug: string, variation: string, quantity = 1) => {
+    setLines((l) => addLine(l, { slug, variation, quantity }));
     setNotice("Configuration added to your cart");
   }, []);
   const remove = useCallback(
@@ -101,6 +103,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     },
     [compare],
   );
+  const consume = useCallback(
+    (submitted: RequestLine[]) =>
+      setLines((current) => consumeLines(current, submitted)),
+    [],
+  );
   const clear = useCallback(() => setLines([]), []);
   const value = useMemo(
     () => ({
@@ -112,8 +119,19 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       quantity,
       toggleCompare,
       clear,
+      consume,
     }),
-    [lines, compare, ready, add, remove, quantity, toggleCompare, clear],
+    [
+      lines,
+      compare,
+      ready,
+      add,
+      remove,
+      quantity,
+      toggleCompare,
+      clear,
+      consume,
+    ],
   );
   return (
     <Context.Provider value={value}>

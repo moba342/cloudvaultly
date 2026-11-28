@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test("configured BEP-20 wallet is explicit and inactive without verified checkout infrastructure", async ({
+test("live direct USDT wallet instructions use only configured addresses and never imply payment confirmation", async ({
   page,
 }) => {
   for (const width of [1440, 820, 390, 320]) {
@@ -18,19 +18,17 @@ test("configured BEP-20 wallet is explicit and inactive without verified checkou
       .click();
     await page.goto("/checkout/", { waitUntil: "networkidle" });
     const method = page.getByRole("region", {
-      name: "USDT (BEP-20) receiving configuration",
+      name: "Direct USDT payment",
     });
-    await expect(method).toHaveAttribute("data-payment-active", "false");
-    const wallet = method.getByRole("textbox", {
-      name: "USDT BEP-20 receiving address",
-    });
-    await expect(wallet).toHaveValue(
-      "0x3bdb1efb243d1afcdf9780a84b5326e65dacf6c6",
-    );
-    await expect(wallet).toHaveAttribute("readonly", "");
+    await expect(method).toHaveAttribute("data-payment-active", "manual");
+    await expect(method).toHaveAttribute("data-live-payments", "true");
     await expect(method).toContainText("BNB Smart Chain (BEP-20)");
-    await expect(method).toContainText("Payment activation is pending");
-    await expect(method).toContainText("no USD-to-USDT payment quote");
+    await expect(
+      method.getByRole("textbox", { name: "USDT BEP20 receiving address" }),
+    ).toHaveValue("0x3bdb1efb243d1afcdf9780a84b5326e65dacf6c6");
+    await expect(method).toContainText("Payment is checked manually");
+    await expect(method).toContainText("$15 order requires 15 USDT");
+    await expect(method).not.toContainText("NOWPayments");
     await expect(
       page.getByRole("button", {
         name: /Confirm payment|Pay with USDT|Payment successful/i,

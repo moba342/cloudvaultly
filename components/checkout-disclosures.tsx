@@ -23,8 +23,10 @@ export function CheckoutDisclosures() {
       </p>
       <p>
         Eligible guest orders are saved as pending payment. An order receipt is
-        not payment confirmation. Online payments are not connected; downloading
-        a local draft does not create an order or incur a charge.
+        not payment confirmation. Direct USDT transfers use the address, network
+        and exact amount on the accepted order receipt. Payments are verified
+        manually. Downloading a local draft does not create an order or incur a
+        charge.
       </p>
     </section>
   );

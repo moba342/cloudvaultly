@@ -9,6 +9,8 @@ import {
   OrderError,
   safeEqual,
   digest,
+  remainingQuantity,
+  type Journal,
 } from "./core";
 import { encryptionKey } from "./repository";
 
@@ -95,13 +97,34 @@ export async function readBody(request: Request) {
     "https://cloudvaultly.com",
     ...(process.env.VERCEL_URL ? [`https://${process.env.VERCEL_URL}`] : []),
   ]);
-  if (!process.env.VERCEL) allowed.add(new URL(request.url).origin);
+  if (!process.env.VERCEL) {
+    const url = new URL(request.url);
+    const host = request.headers.get("host");
+    // NextURL normalizes 127.0.0.1 / ::1 to localhost. Recover the actual
+    // loopback origin from Host, preserving port/protocol and CSRF checks.
+    if (url.hostname === "localhost" && host) {
+      try {
+        const actual = new URL(`${url.protocol}//${host}`);
+        if (
+          /^(?:127(?:\.\d{1,3}){3}|\[::1\]|localhost)$/.test(actual.hostname) &&
+          actual.port === url.port &&
+          actual.host === host
+        )
+          allowed.add(actual.origin);
+      } catch {
+        /* Malformed Host cannot add an allowed origin. */
+      }
+    } else allowed.add(url.origin);
+  }
   if (
     !origin ||
     !allowed.has(origin) ||
     request.headers.get("sec-fetch-site") === "cross-site"
   )
     throw new OrderError(403, "Submit this form from CloudVaultly.");
+  return readJsonBody(request);
+}
+export async function readJsonBody(request: Request) {
   if (!request.headers.get("content-type")?.startsWith("application/json"))
     throw new OrderError(415, "Use JSON.");
   const reader = request.body?.getReader();
@@ -153,4 +176,46 @@ export function adminAuthorized(request: Request) {
       `Bearer ${token}`,
     ),
   );
+}
+
+export function inventoryFor(
+  line: Line,
+  state: Journal | null,
+  now = Date.now(),
+) {
+  const availability = getAvailability(
+    line.slug,
+    line.variation,
+    undefined,
+    now,
+  );
+  if (!state)
+    return availability.quantity === null
+      ? availability
+      : {
+          ...availability,
+          status: null,
+          label: null,
+          schemaAvailability: undefined,
+          known: false,
+          orderable: false,
+          quantity: null,
+        };
+  const quantity = remainingQuantity(
+    state.orders,
+    line,
+    availability.quantity,
+    now,
+  );
+  if (quantity === null || !availability.orderable) return availability;
+  return quantity === 0
+    ? {
+        ...availability,
+        quantity: 0,
+        status: "out-of-stock" as const,
+        label: "Out of Stock",
+        orderable: false,
+        schemaAvailability: "https://schema.org/OutOfStock",
+      }
+    : { ...availability, quantity };
 }

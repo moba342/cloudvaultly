@@ -217,10 +217,12 @@ export function StudioConfigurator({
     selected.priceCents === undefined
       ? "Request a quote"
       : formatUSD(selected.priceCents);
-  const availability = getAvailability(product.slug, selected.id);
+  const ordering = useOrdering(`${product.slug}:${selected.id}`);
+  const availability =
+    ordering.inventory[`${product.slug}:${selected.id}`] ??
+    getAvailability(product.slug, selected.id);
   const cartAllowed =
     !availability.known || canOrderQuantity(availability, quantity);
-  const ordering = useOrdering();
   const eligibility = {
     allowed:
       cartAllowed &&
@@ -238,12 +240,16 @@ export function StudioConfigurator({
     : "This configuration is not currently eligible for direct ordering.";
   const addSelection = () => {
     if (!cartAllowed) return;
-    for (let i = 0; i < quantity; i++) add(product.slug, selected.id);
+    add(product.slug, selected.id, quantity);
   };
   const buyNow = () => {
     if (!eligibility.allowed) return;
-    addSelection();
-    router.push("/checkout/");
+    const selection = new URLSearchParams({
+      buy: product.slug,
+      variation: selected.id,
+      quantity: String(quantity),
+    });
+    router.push(`/checkout/?${selection}`);
   };
   const total =
     selected.priceCents === undefined
@@ -365,6 +371,7 @@ export function StudioConfigurator({
                     <AvailabilityBadge
                       product={product.slug}
                       variation={v.id}
+                      inventory={ordering.inventory[`${product.slug}:${v.id}`]}
                     />
                   </motion.label>
                 );
@@ -380,7 +387,11 @@ export function StudioConfigurator({
           <div className={styles.summaryIdentity}>
             <p className={styles.eyebrow}>YOUR SELECTED CONFIGURATION</p>
             <h2 id="selection-title">{selected.name}</h2>
-            <AvailabilityBadge product={product.slug} variation={selected.id} />
+            <AvailabilityBadge
+              product={product.slug}
+              variation={selected.id}
+              inventory={ordering.inventory[`${product.slug}:${selected.id}`]}
+            />
           </div>
           <div
             className={styles.livePrice}

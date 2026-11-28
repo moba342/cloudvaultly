@@ -1,16 +1,23 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
+import type { Availability } from "@/lib/availability";
 export type OrderingOptions = {
   ready: boolean;
   eligible: string[];
+  inventory: Record<string, Availability>;
   paymentMode: string;
+  wallets: { id: string; name: string; address: string; token: string }[];
 };
-export function useOrdering() {
+export function useOrdering(watchKey = "") {
   const [options, setOptions] = useState<OrderingOptions>({
     ready: false,
     eligible: [],
-    paymentMode: "pending-payment",
+    inventory: {},
+    paymentMode: "direct-wallet",
+    wallets: [],
   });
+  const [revision, setRevision] = useState(0);
+  const refresh = useCallback(() => setRevision((value) => value + 1), []);
   useEffect(() => {
     const controller = new AbortController();
     fetch("/api/orders/options/", {
@@ -21,16 +28,32 @@ export function useOrdering() {
         if (!response.ok) throw new Error("Ordering unavailable");
         const data = await response.json();
         if (
-          typeof data.ready === "boolean" &&
-          Array.isArray(data.eligible) &&
-          data.eligible.every((id: unknown) => typeof id === "string")
+          typeof data.ready !== "boolean" ||
+          !Array.isArray(data.eligible) ||
+          !data.eligible.every((id: unknown) => typeof id === "string")
         )
-          setOptions(data);
+          throw new Error("Invalid availability response");
+        setOptions({
+          ready: data.ready,
+          eligible: data.eligible,
+          inventory: data.inventory || {},
+          paymentMode: data.paymentMode,
+          wallets: Array.isArray(data.wallets) ? data.wallets : [],
+        });
       })
       .catch(() => {
-        /* Keep ordering closed if readiness cannot be verified. */
+        if (!controller.signal.aborted)
+          setOptions((previous) => ({
+            ...previous,
+            ready: false,
+            eligible: [],
+          }));
       });
     return () => controller.abort();
-  }, []);
-  return options;
+  }, [watchKey, revision]);
+  useEffect(() => {
+    window.addEventListener("focus", refresh);
+    return () => window.removeEventListener("focus", refresh);
+  }, [refresh]);
+  return { ...options, refresh };
 }

@@ -2,6 +2,7 @@ import { publicOrder, OrderError } from "@/lib/orders/core";
 import { repository } from "@/lib/orders/repository";
 import {
   ownsOrder,
+  guestAccess,
   errorResponse,
   responseHeaders,
 } from "@/lib/orders/service";
@@ -13,7 +14,10 @@ export async function GET(
 ) {
   try {
     const { id } = await context.params;
-    if (!/^CV-[A-F0-9]{24}$/.test(id))
+    if (
+      !/^CV-[A-F0-9]{24}$/.test(id) ||
+      !guestAccess(request).some((capability) => capability.id === id)
+    )
       throw new OrderError(404, "Order not found or access denied.");
     const { state } = await repository.read();
     const order = state.orders.find((o) => o.id === id);

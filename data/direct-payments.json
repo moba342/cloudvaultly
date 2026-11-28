@@ -1,0 +1,21 @@
+{
+  "token": "USDT",
+  "settlement": "manual",
+  "liveEnabled": true,
+  "priceRule": "same-numeric-usd-amount",
+  "pricingApproval": "Owner confirmed $15 requires 15 USDT on 2026-11-29. This is merchant pricing, not a market exchange-rate claim.",
+  "networks": [
+    {
+      "id": "bep20",
+      "name": "BNB Smart Chain (BEP-20)",
+      "address": "0x3bdb1efb243d1afcdf9780a84b5326e65dacf6c6",
+      "enabled": true
+    },
+    {
+      "id": "trc20",
+      "name": "TRON (TRC20)",
+      "address": null,
+      "enabled": false
+    }
+  ]
+}

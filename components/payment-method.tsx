@@ -1,31 +1,65 @@
-import method from "@/data/payment-method.json";
-
-/** Receiving configuration only: never a payment session or paid-order signal. */
-export function PaymentMethod() {
+"use client";
+import { configuredWallets } from "@/lib/direct-payments.mjs";
+export function PaymentMethod({
+  selected,
+  onSelect,
+}: {
+  selected?: string;
+  onSelect?: (network: string) => void;
+}) {
+  const wallets = configuredWallets();
   return (
     <section
       id="payment-method"
       className="field-note"
       aria-labelledby="payment-method-title"
-      data-payment-active="false"
+      data-payment-active={wallets.length ? "manual" : "false"}
+      data-live-payments={wallets.length ? "true" : "false"}
     >
-      <h3 id="payment-method-title">USDT (BEP-20) receiving configuration</h3>
-      <p>{method.network}. Payment activation is pending.</p>
-      <label>
-        Public receiving wallet — not an active payment request
-        <input
-          value={method.recipientAddress}
-          readOnly
-          autoComplete="off"
-          spellCheck={false}
-          aria-label="USDT BEP-20 receiving address"
-        />
-      </label>
+      <h3 id="payment-method-title">Direct USDT payment</h3>
       <p>
-        Do not send funds without an active, confirmed invoice. Catalog totals
-        are in USD; no USD-to-USDT payment quote has been issued. Token contract
-        validation and transaction verification are not connected. Saved orders
-        remain unpaid until a real payment is independently verified.
+        Pay directly to the receiving wallet on your selected network. Payment
+        is checked manually.
+      </p>
+      {wallets.length > 1 && onSelect ? (
+        <fieldset>
+          <legend>Payment network</legend>
+          {wallets.map((wallet) => (
+            <label key={wallet.id}>
+              <input
+                type="radio"
+                name="payment-network"
+                value={wallet.id}
+                checked={selected === wallet.id}
+                onChange={() => onSelect(wallet.id)}
+              />{" "}
+              {wallet.name}
+            </label>
+          ))}
+        </fieldset>
+      ) : null}
+      {wallets
+        .filter((wallet) => !selected || wallet.id === selected)
+        .map((wallet) => (
+          <div key={wallet.id}>
+            <label htmlFor={`wallet-${wallet.id}`}>
+              USDT receiving address — {wallet.name}
+            </label>
+            <input
+              id={`wallet-${wallet.id}`}
+              aria-label={`USDT ${wallet.id.toUpperCase()} receiving address`}
+              value={wallet.address}
+              readOnly
+              autoComplete="off"
+              spellCheck={false}
+            />
+            <p>Send USDT on {wallet.name} only.</p>
+          </div>
+        ))}
+      <p>
+        Merchant pricing: a $15 order requires 15 USDT. Pay only the exact USDT
+        amount and network shown on an accepted order receipt. A transfer,
+        screenshot or transaction hash alone does not confirm payment.
       </p>
     </section>
   );

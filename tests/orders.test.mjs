@@ -7,10 +7,17 @@ const source = await readFile(
   new URL("../lib/orders/core.ts", import.meta.url),
   "utf8",
 );
-const { placeOrder, validateOrder, isAuthorized, publicOrder, digest } =
-  await import(
-    `data:text/javascript;base64,${Buffer.from(stripTypeScriptTypes(source, { mode: "transform" })).toString("base64")}`
-  );
+const {
+  placeOrder,
+  validateOrder,
+  isAuthorized,
+  publicOrder,
+  digest,
+  remainingQuantity,
+  privateOrders,
+} = await import(
+  `data:text/javascript;base64,${Buffer.from(stripTypeScriptTypes(source, { mode: "transform" })).toString("base64")}`
+);
 const catalog = [
   {
     slug: "fixture-compute",
@@ -228,4 +235,49 @@ test("production authorization starts closed without invented third-party record
     ),
   );
   assert.deepEqual(config.variations, {});
+});
+
+test("public stock snapshots subtract only active matching reservations", async () => {
+  const settings = options();
+  const order = await placeOrder(settings);
+  const orders = [order];
+  const line = { slug: "fixture-compute", variation: "small", quantity: 1 };
+  assert.equal(remainingQuantity(orders, line, 5), 3);
+  assert.equal(
+    remainingQuantity(orders, { ...line, variation: "large" }, 5),
+    5,
+  );
+  assert.equal(remainingQuantity(orders, line, null), null);
+  assert.equal(
+    remainingQuantity(orders, line, 5, Date.parse(order.expiresAt) + 1),
+    5,
+  );
+  assert.equal(
+    remainingQuantity([{ ...order, status: "cancelled" }], line, 5),
+    5,
+  );
+  assert.equal(remainingQuantity(orders, line, 1), 0);
+});
+test("private order dashboard lists only capability-authorized orders without identity or authentication data", async () => {
+  const settings = options();
+  const order = await placeOrder(settings);
+  assert.deepEqual(privateOrders([order], []), []);
+  assert.deepEqual(
+    privateOrders([order], [{ id: order.id, code: "wrong" }]),
+    [],
+  );
+  const visible = privateOrders(
+    [order],
+    [{ id: order.id, code: settings.accessCode }],
+  );
+  assert.equal(visible.length, 1);
+  assert.equal(visible[0].id, order.id);
+  assert.equal(visible[0].paymentStatus, "unpaid");
+  for (const field of [
+    "customer",
+    "accessHash",
+    "idempotencyHash",
+    "requestHash",
+  ])
+    assert.equal(visible[0][field], undefined);
 });

@@ -114,3 +114,33 @@ test("unexpected backend errors never expose customer data, credentials or stora
   assert.match(response.headers.get("X-Robots-Tag"), /noindex/);
   assert.doesNotMatch(await response.text(), /fixture-secret/);
 });
+
+test("Next loopback normalization preserves real same-origin checkout without accepting another host or port", async () => {
+  const request = (origin, host = "127.0.0.1:4180") =>
+    new Request("http://localhost:4180/api/orders/", {
+      method: "POST",
+      headers: {
+        Origin: origin,
+        Host: host,
+        "Content-Type": "application/json",
+      },
+      body: "{}",
+    });
+  assert.deepEqual(await readBody(request("http://127.0.0.1:4180")), {});
+  await assert.rejects(
+    () => readBody(request("http://127.0.0.1:4181")),
+    /Submit this form/,
+  );
+  await assert.rejects(
+    () => readBody(request("http://localhost:4180")),
+    /Submit this form/,
+  );
+  await assert.rejects(
+    () => readBody(request("http://attacker.invalid:4180")),
+    /Submit this form/,
+  );
+  await assert.rejects(
+    () => readBody(request("http://localhost:4180", "attacker.invalid:4180")),
+    /Submit this form/,
+  );
+});

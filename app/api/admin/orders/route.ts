@@ -48,7 +48,15 @@ export async function POST(request: Request) {
       const { state, version } = await repository.read();
       const order = state.orders.find((o) => o.id === input.id);
       if (!order) throw new OrderError(404, "Order not found.");
-      if (order.paymentStatus !== "unpaid")
+      if (
+        order.stockCommittedAt ||
+        !["unpaid", "failed"].includes(order.paymentStatus) ||
+        (order.payment &&
+          !(
+            order.payment.verifiedAt &&
+            ["failed", "expired"].includes(order.payment.providerStatus || "")
+          ))
+      )
         throw new OrderError(
           409,
           "A paid order cannot be cancelled through this endpoint.",

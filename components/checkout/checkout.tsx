@@ -1,5 +1,8 @@
 "use client";
 import Link from "next/link";
+import { useRouter, useSearchParams } from "next/navigation";
+import { configuredWallets } from "@/lib/direct-payments.mjs";
+import { checkoutSelection } from "@/lib/checkout-selection.mjs";
 import contact from "@/data/contact.json";
 import {
   OrderReceipt,
@@ -41,20 +44,48 @@ import { CheckoutDisclosures } from "@/components/checkout-disclosures";
 import styles from "./checkout.module.css";
 
 export function Checkout() {
-  const { lines, ready, quantity, clear } = useStore();
-  const ordering = useOrdering();
+  const {
+    lines: cartLines,
+    ready,
+    quantity: cartQuantity,
+    consume,
+  } = useStore();
+  const query = useSearchParams();
+  const router = useRouter();
+  const selection = checkoutSelection(query.toString(), cartLines, products);
+  const lines = selection.lines;
+  const quantity = (slug: string, variation: string, value: number) => {
+    if (selection.mode === "cart") return cartQuantity(slug, variation, value);
+    const next = new URLSearchParams(query.toString());
+    next.set("quantity", String(Math.max(1, Math.min(99, value))));
+    router.replace(`/checkout/?${next}`, { scroll: false });
+  };
+  const ordering = useOrdering(
+    lines.map((line) => `${line.slug}:${line.variation}`).join(","),
+  );
+  const [paymentNetwork, setPaymentNetwork] = useState(
+    configuredWallets()[0]?.id || "",
+  );
   const [submitting, setSubmitting] = useState(false);
   const [receipt, setReceipt] = useState<{
     order: OrderReceiptData;
     recoveryCode: string;
+    paymentAvailable?: boolean;
   } | null>(null);
   const submissionKey = useRef<string | null>(null);
   const submissionFingerprint = useRef("");
-  const canSubmit =
+  const eligibleSelection =
     ordering.ready &&
     lines.length > 0 &&
     lines.every((line) =>
       ordering.eligible.includes(`${line.slug}:${line.variation}`),
+    );
+  const canSubmit =
+    eligibleSelection &&
+    lines.every(
+      (line) =>
+        line.quantity <=
+        (ordering.inventory[`${line.slug}:${line.variation}`]?.quantity ?? 99),
     );
   const reduced = useReducedMotion();
   const [errors, setErrors] = useState<CheckoutErrors>({});
@@ -70,6 +101,10 @@ export function Checkout() {
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setFailure("");
+    if (eligibleSelection && !canSubmit) {
+      setFailure("Reduce the quantity to match available stock.");
+      return;
+    }
     const form = event.currentTarget;
     const data = new FormData(form);
     const input = Object.fromEntries(
@@ -97,7 +132,11 @@ export function Checkout() {
     }
     if (canSubmit) {
       setSubmitting(true);
-      const fingerprint = JSON.stringify({ customer: input, lines });
+      const fingerprint = JSON.stringify({
+        customer: input,
+        lines,
+        paymentNetwork,
+      });
       if (submissionFingerprint.current !== fingerprint) {
         submissionKey.current = crypto.randomUUID();
         submissionFingerprint.current = fingerprint;
@@ -118,15 +157,18 @@ export function Checkout() {
           );
         if (
           !/^CV-[A-F0-9]{24}$/.test(data.order?.id || "") ||
-          data.order.paymentStatus !== "unpaid"
+          !["unpaid", "paid", "failed", "refunded"].includes(
+            data.order.paymentStatus,
+          )
         )
           throw new Error(
             "An order receipt could not be verified. Please retry with the same details.",
           );
         setReceipt(data);
-        clear();
+        if (selection.mode === "cart") consume(lines);
         window.scrollTo({ top: 0, behavior: "instant" });
       } catch (error) {
+        ordering.refresh();
         setFailure(
           error instanceof Error
             ? error.message
@@ -194,6 +236,7 @@ export function Checkout() {
         <OrderReceipt
           order={receipt.order}
           recoveryCode={receipt.recoveryCode}
+          paymentAvailable={receipt.paymentAvailable}
         />
       ) : !ready ? (
         <p role="status" className={styles.loading}>
@@ -204,7 +247,8 @@ export function Checkout() {
           <ShoppingBag size={36} aria-hidden="true" />
           <h2>Your checkout starts with a product</h2>
           <p>
-            Select a configuration to see its pricing and checkout details here.
+            {selection.error ||
+              "Select a configuration to see its pricing and checkout details here."}
           </p>
           <Link
             href="/cloud-service-pricing/"
@@ -286,7 +330,7 @@ export function Checkout() {
                               line.quantity - 1,
                             )
                           }
-                          disabled={line.quantity <= 1}
+                          disabled={submitting || line.quantity <= 1}
                           aria-label={`Decrease ${product.name} checkout quantity`}
                         >
                           <Minus size={14} aria-hidden="true" />
@@ -303,7 +347,7 @@ export function Checkout() {
                               line.quantity + 1,
                             )
                           }
-                          disabled={line.quantity >= 99}
+                          disabled={submitting || line.quantity >= 99}
                           aria-label={`Increase ${product.name} checkout quantity`}
                         >
                           <Plus size={14} aria-hidden="true" />
@@ -365,9 +409,11 @@ export function Checkout() {
               Place order
             </button>
             <p className={styles.note} id="place-order-note">
-              {canSubmit
-                ? "Submit your order as pending payment. No account or online payment is required to submit."
-                : "Direct ordering is not available for these selections. You can save a local draft; no order will be submitted."}
+              {eligibleSelection && !canSubmit
+                ? "Reduce the quantity to match available stock."
+                : canSubmit
+                  ? "Submit your order as pending payment. No account or online payment is required to submit."
+                  : "Direct ordering is not available for these selections. You can save a local draft; no order will be submitted."}
             </p>
             <Link
               href="/cloud-service-pricing/"
@@ -393,7 +439,7 @@ export function Checkout() {
                 <div>
                   <h2 id="customer-details-title">Your details</h2>
                   <p>
-                    {canSubmit
+                    {eligibleSelection
                       ? "Guest checkout — your name and email are required. No registration needed."
                       : "Optional for a local request draft."}
                   </p>
@@ -435,7 +481,7 @@ export function Checkout() {
                     <label htmlFor={`checkout-${field.name}`}>
                       {field.label}{" "}
                       <span>
-                        {canSubmit && field.name !== "company"
+                        {eligibleSelection && field.name !== "company"
                           ? "(required)"
                           : "(optional)"}
                       </span>
@@ -444,7 +490,7 @@ export function Checkout() {
                       id={`checkout-${field.name}`}
                       name={field.name}
                       type={field.type}
-                      required={canSubmit && field.name !== "company"}
+                      required={eligibleSelection && field.name !== "company"}
                       autoComplete={field.autoComplete}
                       maxLength={field.max}
                       aria-invalid={Boolean(errors[field.name])}
@@ -490,11 +536,14 @@ export function Checkout() {
                 <Wallet size={22} aria-hidden="true" />
                 <div>
                   <h2 id="checkout-payment-title">Payment method</h2>
-                  <p>USDT on BNB Smart Chain.</p>
+                  <p>Direct USDT wallet transfer.</p>
                 </div>
                 <span>02</span>
               </div>
-              <PaymentMethod />
+              <PaymentMethod
+                selected={paymentNetwork}
+                onSelect={setPaymentNetwork}
+              />
             </section>
             <section className={styles.terms}>
               <CheckoutDisclosures />
@@ -513,10 +562,10 @@ export function Checkout() {
               <button
                 className="btn primary"
                 type="submit"
-                disabled={submitting}
+                disabled={submitting || (eligibleSelection && !canSubmit)}
               >
                 <DownloadSimple size={18} aria-hidden="true" />
-                {canSubmit
+                {eligibleSelection
                   ? submitting
                     ? "Submitting order…"
                     : "Place order — pending payment"

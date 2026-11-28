@@ -1,3 +1,4 @@
+import type { DirectQuote } from "../direct-payments.mjs";
 import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
 
 export class OrderError extends Error {
@@ -25,8 +26,20 @@ export type Order = {
   id: string;
   createdAt: string;
   expiresAt: string;
-  status: "pending-payment" | "cancelled";
-  paymentStatus: "unpaid";
+  status: "pending-payment" | "confirmed" | "cancelled";
+  paymentStatus: "unpaid" | "paid" | "failed" | "refunded";
+  payment?: SandboxPayment;
+  manualPayment?: DirectQuote;
+  manualVerification?: {
+    networkId: string;
+    transactionId: string;
+    recipient: string;
+    amount: string;
+    source: "merchant-manual-review";
+    verifiedAt: string;
+  };
+  paymentHistory?: SandboxPayment[];
+  stockCommittedAt?: string;
   currency: "USD";
   subtotalCents: number;
   customer: {
@@ -43,6 +56,19 @@ export type Order = {
   accessHash: string;
   requestHash: string;
   idempotencyHash: string;
+};
+export type SandboxPayment = {
+  provider: "nowpayments";
+  mode: "sandbox";
+  creation: "creating" | "ready" | "uncertain";
+  attempt: string;
+  paymentId?: string;
+  payAmount?: string;
+  payCurrency: "usdttrc20";
+  address?: string;
+  providerStatus?: string;
+  verifiedAt?: string;
+  ipnVerifiedAt?: string;
 };
 export type Journal = {
   version: 1;
@@ -159,12 +185,21 @@ export async function placeOrder(options: {
   eligibility: (line: Line, now: number) => Eligibility;
   rateKey: string;
   now?: number;
+  paymentQuote?: (totalCents: number) => DirectQuote | null;
 }) {
   const now = options.now ?? Date.now();
   if (!/^[0-9a-f-]{36}$/i.test(options.key))
     throw new OrderError(400, "Invalid submission key.");
   const validated = validateOrder(options.input, options.catalog);
-  const requestHash = digest(JSON.stringify(validated));
+  const manualPayment = options.paymentQuote?.(validated.subtotalCents) ?? null;
+  if (options.paymentQuote && !manualPayment)
+    throw new OrderError(409, "This payment network is not configured.");
+  const requestHash = digest(
+    JSON.stringify({
+      ...validated,
+      ...(manualPayment ? { manualPayment } : {}),
+    }),
+  );
   const idempotencyHash = digest(options.key);
   const accessHash = digest(options.accessCode);
   for (let attempt = 0; attempt < 8; attempt++) {
@@ -195,26 +230,13 @@ export async function placeOrder(options: {
           409,
           "A selected configuration is not currently eligible for ordering.",
         );
-      const reserved = state.orders
-        .filter(
-          (order) =>
-            order.status === "pending-payment" &&
-            Date.parse(order.expiresAt) > now,
-        )
-        .reduce(
-          (sum, order) =>
-            sum +
-            order.lines
-              .filter(
-                (l) => l.slug === line.slug && l.variation === line.variation,
-              )
-              .reduce((n, l) => n + l.quantity, 0),
-          0,
-        );
-      if (
-        eligibility.quantity !== null &&
-        reserved + line.quantity > eligibility.quantity
-      )
+      const remaining = remainingQuantity(
+        state.orders,
+        line,
+        eligibility.quantity,
+        now,
+      );
+      if (remaining !== null && line.quantity > remaining)
         throw new OrderError(
           409,
           "The requested quantity is no longer available.",
@@ -241,6 +263,7 @@ export async function placeOrder(options: {
       status: "pending-payment",
       paymentStatus: "unpaid",
       currency: "USD",
+      ...(manualPayment ? { manualPayment } : {}),
       requestHash,
       idempotencyHash,
       accessHash,
@@ -259,14 +282,92 @@ export function publicOrder(order: Order, now = Date.now()) {
     createdAt: order.createdAt,
     expiresAt: order.expiresAt,
     status:
-      order.status === "cancelled"
-        ? "cancelled"
-        : Date.parse(order.expiresAt) <= now
-          ? "expired"
-          : "pending-payment",
+      order.status === "confirmed"
+        ? "confirmed"
+        : order.status === "cancelled"
+          ? "cancelled"
+          : !holdsReservation(order, now) && Date.parse(order.expiresAt) <= now
+            ? "expired"
+            : "pending-payment",
     paymentStatus: order.paymentStatus,
+    manualPayment: order.manualPayment,
+    manualVerification: order.manualVerification
+      ? {
+          source: order.manualVerification.source,
+          verifiedAt: order.manualVerification.verifiedAt,
+          transactionId: order.manualVerification.transactionId,
+        }
+      : undefined,
+    payment: order.payment
+      ? {
+          provider: order.payment.provider,
+          mode: order.payment.mode,
+          creation: order.payment.creation,
+          paymentId: order.payment.paymentId,
+          payAmount: order.payment.payAmount,
+          payCurrency: order.payment.payCurrency,
+          address: order.payment.address,
+          providerStatus: order.payment.providerStatus,
+          verifiedAt: order.payment.verifiedAt,
+        }
+      : undefined,
     currency: order.currency,
     subtotalCents: order.subtotalCents,
     lines: order.lines,
   };
+}
+
+export function remainingQuantity(
+  orders: Order[],
+  line: Line,
+  quantity: number | null,
+  now = Date.now(),
+) {
+  if (quantity === null) return null;
+  const reserved = orders
+    .filter((order) => holdsReservation(order, now))
+    .reduce(
+      (sum, order) =>
+        sum +
+        order.lines
+          .filter(
+            (item) =>
+              item.slug === line.slug && item.variation === line.variation,
+          )
+          .reduce((total, item) => total + item.quantity, 0),
+      0,
+    );
+  return Math.max(0, quantity - reserved);
+}
+export function privateOrders(
+  orders: Order[],
+  capabilities: { id: string; code: string }[],
+  now = Date.now(),
+) {
+  const hashes = new Map(
+    capabilities.map((capability) => [capability.id, digest(capability.code)]),
+  );
+  return orders
+    .filter((order) => {
+      const hash = hashes.get(order.id);
+      return hash !== undefined && safeEqual(hash, order.accessHash);
+    })
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+    .map((order) => publicOrder(order, now));
+}
+
+export function holdsReservation(order: Order, now = Date.now()) {
+  if (order.stockCommittedAt || order.status === "confirmed") return true;
+  if (order.status === "cancelled") return false;
+  if (
+    order.payment &&
+    order.payment.creation !== "uncertain" &&
+    order.payment.verifiedAt &&
+    ["failed", "expired", "refunded"].includes(
+      order.payment.providerStatus || "",
+    )
+  )
+    return false;
+  if (order.payment) return true;
+  return Date.parse(order.expiresAt) > now;
 }

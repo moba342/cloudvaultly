@@ -4,13 +4,38 @@ import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { MagnifyingGlass, ShoppingBag } from "@phosphor-icons/react";
 import { Breadcrumb } from "@/components/commerce";
+import styles from "./orders.module.css";
 import { OrderReceipt, type Receipt } from "./order-receipt";
 export function OrderTracking() {
   const params = useSearchParams();
   const initial = params.get("order") || "";
+  const [recent, setRecent] = useState<Receipt[]>([]);
+  const [recentError, setRecentError] = useState("");
+  const [paymentAvailable, setPaymentAvailable] = useState(false);
   const [order, setOrder] = useState<Receipt | null>(null);
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch("/api/orders/", { cache: "no-store", signal: controller.signal })
+      .then(async (response) => {
+        if (!response.ok)
+          throw new Error("Your saved orders could not be loaded.");
+        const data = await response.json();
+        if (!Array.isArray(data.orders))
+          throw new Error("Your saved orders could not be loaded.");
+        setRecent(data.orders);
+      })
+      .catch((error) => {
+        if (!controller.signal.aborted)
+          setRecentError(
+            error instanceof Error
+              ? error.message
+              : "Order service is unavailable.",
+          );
+      });
+    return () => controller.abort();
+  }, []);
   async function lookup(id: string) {
     setOrder(null);
     const response = await fetch(`/api/orders/${encodeURIComponent(id)}/`, {
@@ -20,6 +45,7 @@ export function OrderTracking() {
     if (!response.ok)
       throw new Error(data.error || "Order not found or access denied.");
     setOrder(data.order);
+    setPaymentAvailable(data.paymentAvailable === true);
   }
   useEffect(() => {
     if (/^CV-[A-F0-9]{24}$/.test(initial))
@@ -111,7 +137,61 @@ export function OrderTracking() {
           Get help with an order
         </Link>
       </div>
-      {order && <OrderReceipt order={order} />}
+      <section
+        className="tracking-panel form-panel"
+        aria-labelledby="private-orders-title"
+      >
+        <h2 id="private-orders-title">Your private orders</h2>
+        <p>
+          Recent orders accessible from this browser. Use your private access
+          code above to recover an order on another device.
+        </p>
+        {recentError ? (
+          <p role="status">{recentError}</p>
+        ) : recent.length ? (
+          <ul className={styles.recentOrders}>
+            {recent.map((item) => (
+              <li key={item.id}>
+                <Link href={`/orders/?order=${encodeURIComponent(item.id)}`}>
+                  {item.id}
+                </Link>{" "}
+                —{" "}
+                {item.status === "pending-payment"
+                  ? "Pending payment"
+                  : item.status === "confirmed"
+                    ? "Order confirmed"
+                    : item.status === "expired"
+                      ? "Expired"
+                      : "Cancelled"}{" "}
+                ·{" "}
+                {item.paymentStatus === "paid"
+                  ? item.payment?.mode === "sandbox"
+                    ? "Historical sandbox payment"
+                    : "Payment verified by merchant"
+                  : item.paymentStatus === "failed"
+                    ? "Payment failed"
+                    : item.paymentStatus === "refunded"
+                      ? "Refunded"
+                      : "Unpaid"}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p>No saved orders are accessible in this browser.</p>
+        )}
+      </section>
+      {order && (
+        <OrderReceipt
+          order={order}
+          paymentAvailable={paymentAvailable}
+          onUpdate={(updated) => {
+            setOrder(updated);
+            setRecent((previous) =>
+              previous.map((item) => (item.id === updated.id ? updated : item)),
+            );
+          }}
+        />
+      )}
     </div>
   );
 }
