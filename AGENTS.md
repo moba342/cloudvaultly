@@ -112,3 +112,18 @@ Use the reference-inspired dark rounded-panel template: orange ambient halo, cen
 ## Automatic Production Publishing
 
 The owner authorizes automatic upload and production deployment of completed changes after required validation passes. Publish all project source and approved assets to `moba342/cloudvaultly`, branch `saphry-marketplace`, then deploy Vercel project `cloudvaultly-ki83` under `mo-ba2` to https://cloudvaultly.com. Verify deployment readiness, public page access, changed assets and responsive behavior. Do not ask for deployment confirmation again unless the target or scope changes. Never create local commits, force-push, rewrite history, upload secrets, or activate uncleared catalog records. Use a non-destructive remote update workflow and report actual live verification results.
+
+## Repository & Asset Downloads
+
+These links track the current published source branch (`saphry-marketplace`). The complete ZIP includes repository source, documentation and committed assets; dependencies, build output, ignored files and environment secrets are excluded.
+
+- [Download all repository files (ZIP)](https://github.com/moba342/cloudvaultly/archive/refs/heads/saphry-marketplace.zip)
+- [Browse every repository file](https://github.com/moba342/cloudvaultly/tree/saphry-marketplace)
+- [Download AGENTS.md](https://raw.githubusercontent.com/moba342/cloudvaultly/saphry-marketplace/AGENTS.md)
+- [Download all published product hero images (WebP ZIP)](https://raw.githubusercontent.com/moba342/cloudvaultly/saphry-marketplace/docs/assets/product-heroes/cloudvaultly-product-heroes-web.zip)
+- [Download CloudVaultly brand assets (ZIP)](https://raw.githubusercontent.com/moba342/cloudvaultly/saphry-marketplace/docs/branding/cloudvaultly-brand-assets.zip)
+- [Download product image mapping (CSV)](https://raw.githubusercontent.com/moba342/cloudvaultly/saphry-marketplace/docs/assets/product-heroes/PRODUCT-IMAGE-MAPPING.csv)
+- [Download keyword mapping (CSV)](https://raw.githubusercontent.com/moba342/cloudvaultly/saphry-marketplace/KEYWORD-MAPPING.csv)
+- [Download product SEO report (CSV)](https://raw.githubusercontent.com/moba342/cloudvaultly/saphry-marketplace/PRODUCT-SEO-REPORT.csv)
+
+Original high-resolution product PNGs are included in the complete repository ZIP under `docs/assets/product-heroes/`; optimized storefront assets are under `public/assets/products/`. Keep these links current when changing the repository or production branch. Documentation-only concepts remain excluded from storefront publication even when included in the repository download. Private repositories require an authorized GitHub login.
