@@ -1,0 +1,37 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  border: 1px solid #ffffff20;
+  border-radius: 999px;
+  background: #ffffff06;
+  color: #a1a1aa;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.badge > span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+.badge[data-availability="in-stock"],
+.badge[data-availability="available-to-order"] {
+  color: #27e89a;
+  border-color: #27e89a30;
+  background: #27e89a0b;
+}
+.badge[data-availability="limited-stock"] {
+  color: #ffba35;
+  border-color: #ffba3533;
+  background: #ff85000a;
+}
+.badge[data-availability="out-of-stock"] {
+  color: #c4a0a0;
+  border-color: #c4a0a033;
+  background: #c4a0a008;
+}

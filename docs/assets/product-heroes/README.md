@@ -8,6 +8,6 @@ High-resolution PNG originals are retained here. Public WebP exports live in `pu
 
 AWS, Azure, Google Cloud and IBM retain their genuine existing SVG marks as separate deterministic overlays. A neutral backing preserves original mark colors. Other platforms use plain provider-name tiles rather than fabricated official marks. Amazon SES has its own name. No endorsement or sales authorization is asserted.
 
-Alibaba and Atlantic remain private design concepts in this directory, without public product records, routes or storefront exports. Feature pills reference catalog labels; availability remains unverified. No stock, verified delivery, warranty or delivery-speed claims are invented.
+Alibaba and Atlantic remain private design concepts in this directory, without public product records, routes or storefront exports. Feature pills reference catalog labels. Availability capsules were removed with imagegen from all 20 public compositions; original sources remain archived. Live availability is controlled separately by `data/product-availability.json`, and unknown records show no badge. No stock, verified delivery, warranty or delivery-speed claims are invented.
 
 Regenerate with `node scripts/export-product-heroes.mjs`; the older `scripts/export-product-art.mjs` delegates to this exporter. Preserve catalog IDs, names, prices, variations, layouts, typography, Hero and motion. Check actual dimensions, catalog coverage, private-concept exclusion, TypeScript, build, SEO, unit and browser tests before publication.

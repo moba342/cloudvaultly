@@ -18,12 +18,15 @@ import { configurationFacts } from "@/lib/product-configuration.mjs";
 import { ProviderIcon } from "./shell";
 import { useStore } from "./store";
 import styles from "./product-card.module.css";
+import { AvailabilityBadge } from "./availability-badge";
+import { getAvailability } from "@/lib/availability";
 
 export function ProductCard({ product: p }: { product: Product }) {
   const router = useRouter();
   const hintId = useId();
   const { add, compare, toggleCompare } = useStore();
   const [added, setAdded] = useState(false);
+  const availability = getAvailability(p.slug);
   const multiple = p.variations.length > 1;
   const quoteOnly = p.variations.some((v) => v.priceCents === undefined);
   const minimum = Math.min(
@@ -77,10 +80,7 @@ export function ProductCard({ product: p }: { product: Product }) {
           </span>
           {provider}
         </span>
-        <span className={styles.stock} data-status="unverified">
-          <span aria-hidden="true" />
-          Availability unverified
-        </span>
+        <AvailabilityBadge product={p.slug} />
       </div>
       <Link
         prefetch={false}
@@ -133,6 +133,7 @@ export function ProductCard({ product: p }: { product: Product }) {
             type="button"
             className={styles.primary}
             aria-label={`Add ${p.name} to cart`}
+            disabled={availability.known && !availability.orderable}
             aria-describedby={multiple ? hintId : undefined}
             onClick={() => {
               if (multiple) {

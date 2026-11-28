@@ -1,3 +1,5 @@
+import { AvailabilityBadge } from "@/components/availability-badge";
+import { getAvailability } from "@/lib/availability";
 import Link from "next/link";
 import { seoFor } from "@/lib/seo-keywords";
 import {
@@ -212,10 +214,7 @@ export function ConfigurationStudio({ product }: { product: Product }) {
                     <ProviderIcon id={product.provider} />
                     {provider.name}
                   </span>
-                  <span className={styles.stock}>
-                    <i aria-hidden="true" />
-                    Availability unverified
-                  </span>
+                  <AvailabilityBadge product={product.slug} />
                 </div>
                 <div className={`${styles.art} detail-art`}>
                   {product.image && (
@@ -325,7 +324,16 @@ export function ConfigurationStudio({ product }: { product: Product }) {
                           ? "Quote required"
                           : formatUSD(v.priceCents)}
                       </td>
-                      <td>Requires confirmation</td>
+                      <td>
+                        {getAvailability(product.slug, v.id).known ? (
+                          <AvailabilityBadge
+                            product={product.slug}
+                            variation={v.id}
+                          />
+                        ) : (
+                          "—"
+                        )}
+                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -359,10 +367,14 @@ export function ConfigurationStudio({ product }: { product: Product }) {
                 <dt>Configuration count</dt>
                 <dd>{product.variations.length}</dd>
               </div>
-              <div>
-                <dt>Inventory status</dt>
-                <dd>Availability unverified</dd>
-              </div>
+              {getAvailability(product.slug).known && (
+                <div>
+                  <dt>Availability</dt>
+                  <dd>
+                    <AvailabilityBadge product={product.slug} />
+                  </dd>
+                </div>
+              )}
               {product.specs.map(([key, value]) => (
                 <div key={key}>
                   <dt>{key}</dt>

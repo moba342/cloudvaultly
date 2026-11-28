@@ -80,7 +80,10 @@ test("all catalog configurations retain prices, names and IDs on studio pages", 
       );
       const card = page.locator(`[data-variation-id="${variation.id}"]`);
       await expect(card).toContainText("Selected");
-      await expect(card).toContainText("Availability requires confirmation");
+      await expect(card).not.toContainText(
+        "Availability requires confirmation",
+      );
+      await expect(card.locator("[data-availability]")).toHaveCount(0);
     }
     await expect(
       page.getByRole("button", { name: "Purchasing unavailable", exact: true }),

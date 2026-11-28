@@ -11,6 +11,11 @@ export function configurationFacts(variation: {
 }): [string, string][];
 export function purchaseEligibility(input: {
   priceCents?: number;
+  catalogAvailability?: {
+    known: boolean;
+    orderable: boolean;
+    quantity: number | null;
+  };
   verification?: OfferingVerification;
   checkoutReady?: boolean;
   quantity?: number;

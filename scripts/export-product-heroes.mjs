@@ -106,7 +106,7 @@ fs.writeFileSync(
         branding: x.branding,
       })),
       availability:
-        "Unverified; source labels are not entitlements or stock guarantees.",
+        "No stock claims embedded. Public statuses are controlled by data/product-availability.json.",
     },
     null,
     2,

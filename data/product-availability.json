@@ -1,0 +1,485 @@
+{
+  "version": 1,
+  "products": {
+    "cloud-hosting": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "website": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "application": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "ibm-cloud-consulting": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "eligibility": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "planning": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "aws-vcpu-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-04": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-05": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-06": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-07": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-08": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-09": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "aws-credit-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-04": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "aws-bedrock-ai-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-04": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-05": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-06": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-07": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-08": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-09": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "azure-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-04": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "azure-gpt-ai-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-04": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "digital-ocean-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-04": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "google-cloud-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-04": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-05": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-06": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "gcp-gemini-ai-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-04": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "hetzner-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "kamatera-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "linode-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "oracle-cloud-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "ovhcloud-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "amazon-ses-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "upcloud-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "ibm-cloud-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "heroku-cloud-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    },
+    "vultr-cloud-accounts": {
+      "status": null,
+      "limitedStockThreshold": 5,
+      "variations": {
+        "option-01": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-02": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        },
+        "option-03": {
+          "status": "inherit",
+          "quantity": null,
+          "expiresAt": null
+        }
+      }
+    }
+  }
+}

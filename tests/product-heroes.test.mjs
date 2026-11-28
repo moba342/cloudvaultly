@@ -52,7 +52,9 @@ test("product hero exports maintain 3:2 proportions and verified claim boundarie
     );
     assert.equal(
       item.availability,
-      item.private ? "Concept only" : "Availability unverified",
+      item.private
+        ? "Concept only"
+        : "Not embedded; controlled by centralized availability configuration",
     );
   }
 });

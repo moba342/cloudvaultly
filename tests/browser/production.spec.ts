@@ -723,7 +723,7 @@ test("homepage cards require product-page configuration before adding exact-pric
   ).toHaveAttribute("href", `/products/${product.slug}/`);
   await expect(
     card.getByText("Availability unverified", { exact: true }),
-  ).toBeVisible();
+  ).toHaveCount(0);
   await expect(card.getByRole("combobox")).toHaveCount(0);
   await expect(card.locator("strong")).toContainText("$15");
   await card

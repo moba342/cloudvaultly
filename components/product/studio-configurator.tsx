@@ -32,6 +32,8 @@ import {
 import { formatUSD } from "@/lib/pricing";
 import { useStore } from "@/components/store";
 import styles from "./studio.module.css";
+import { AvailabilityBadge } from "@/components/availability-badge";
+import { getAvailability, canOrderQuantity } from "@/lib/availability";
 
 type SelectionState = {
   product: Product;
@@ -41,6 +43,7 @@ type SelectionState = {
   addSelection: () => void;
   buyNow: () => void;
   allowed: boolean;
+  cartAllowed: boolean;
   reason: string;
   heroRef: React.RefObject<HTMLDivElement | null>;
 };
@@ -59,6 +62,7 @@ export function HeroPurchase() {
     addSelection,
     buyNow,
     allowed,
+    cartAllowed,
     reason,
     heroRef,
   } = selection;
@@ -136,6 +140,7 @@ export function HeroPurchase() {
           className={styles.amberButton}
           aria-label="Add selected configuration to cart"
           onClick={addSelection}
+          disabled={!cartAllowed}
         >
           <ShoppingCart size={18} />
           Add to Cart
@@ -166,8 +171,7 @@ export function HeroPurchase() {
       </div>
       <p className={styles.heroDisclosure}>
         Cart additions prepare a local service request. Payments are not
-        connected; availability, authorization and delivery require
-        confirmation.
+        connected; no payment is collected when adding items to your cart.
       </p>
     </div>
   );
@@ -215,10 +219,14 @@ export function StudioConfigurator({
     selected.priceCents === undefined
       ? "Request a quote"
       : formatUSD(selected.priceCents);
+  const availability = getAvailability(product.slug, selected.id);
+  const cartAllowed =
+    !availability.known || canOrderQuantity(availability, quantity);
   // No verification evidence or validated checkout has been supplied for this catalog.
   const eligibility = purchaseEligibility({
     priceCents: selected.priceCents,
     checkoutReady: false,
+    catalogAvailability: availability,
     quantity,
   });
   const setQuantity = (value: number) => {
@@ -227,7 +235,11 @@ export function StudioConfigurator({
     );
     setHasInteracted(true);
   };
+  const reason = !cartAllowed
+    ? "This configuration or quantity is unavailable."
+    : "Online checkout is not available yet.";
   const addSelection = () => {
+    if (!cartAllowed) return;
     for (let i = 0; i < quantity; i++) add(product.slug, selected.id);
   };
   const buyNow = () => {
@@ -249,7 +261,8 @@ export function StudioConfigurator({
         addSelection,
         buyNow,
         allowed: eligibility.allowed,
-        reason: eligibility.reason,
+        cartAllowed,
+        reason,
         heroRef,
       }}
     >
@@ -351,10 +364,10 @@ export function StudioConfigurator({
                         </>
                       )}
                     </span>
-                    <span className={styles.availability}>
-                      <span aria-hidden="true" />
-                      Availability requires confirmation
-                    </span>
+                    <AvailabilityBadge
+                      product={product.slug}
+                      variation={v.id}
+                    />
                   </motion.label>
                 );
               })}
@@ -369,7 +382,7 @@ export function StudioConfigurator({
           <div className={styles.summaryIdentity}>
             <p className={styles.eyebrow}>YOUR SELECTED CONFIGURATION</p>
             <h2 id="selection-title">{selected.name}</h2>
-            <p>Availability and authorization require confirmation.</p>
+            <AvailabilityBadge product={product.slug} variation={selected.id} />
           </div>
           <div
             className={styles.livePrice}
@@ -389,6 +402,7 @@ export function StudioConfigurator({
               className={`${styles.amberButton} ${styles.requestButton}`}
               aria-label="Add to request"
               onClick={addSelection}
+              disabled={!cartAllowed}
             >
               <ShoppingBag size={16} />
               Add to Cart
@@ -397,7 +411,7 @@ export function StudioConfigurator({
               type="button"
               className={styles.outlineButton}
               disabled={!eligibility.allowed}
-              title={eligibility.reason}
+              title={reason}
               onClick={buyNow}
             >
               <Zap size={15} />
@@ -424,11 +438,11 @@ export function StudioConfigurator({
             </p>
           </div>
           <div className={styles.purchaseState}>
-            <button type="button" disabled title={eligibility.reason}>
+            <button type="button" disabled title={reason}>
               <LockKeyhole size={13} />
               Purchasing unavailable
             </button>
-            <span>{eligibility.reason}</span>
+            <span>{reason}</span>
             <Link href="/contact/" prefetch={false}>
               Ask about this service <ArrowUpRight size={12} />
             </Link>
@@ -461,6 +475,7 @@ export function StudioConfigurator({
                 className={`${styles.amberButton} ${styles.stickyButton}`}
                 aria-label="Add selection to request"
                 onClick={addSelection}
+                disabled={!cartAllowed}
               >
                 <ShoppingBag size={15} />
                 <span>Add to Cart</span>
@@ -469,7 +484,7 @@ export function StudioConfigurator({
                 type="button"
                 className={styles.outlineButton}
                 disabled={!eligibility.allowed}
-                title={eligibility.reason}
+                title={reason}
                 onClick={buyNow}
               >
                 <Zap size={14} />
