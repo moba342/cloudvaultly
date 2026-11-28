@@ -4,17 +4,11 @@ import { useEffect, useRef } from "react";
 import {
   ArrowUpRight,
   ShieldCheck,
-  Stack as Layers,
   Cpu,
-  Cloud,
   Check,
   GitDiff as GitCompareArrows,
   FileText as FileCheck2,
-  Globe as Globe2,
-  Terminal,
 } from "@phosphor-icons/react";
-import { providers } from "@/lib/catalog";
-import { productCategories } from "@/lib/product-categories";
 import {
   HomeValue,
   HomeBenefits,
@@ -25,205 +19,10 @@ import {
   HomeClose,
 } from "./home-sections";
 import styles from "./home-marketplace.module.css";
-import { ProviderIcon } from "./shell";
 import { Catalog } from "./catalog";
-import { BackgroundPaths } from "./ui/background-paths";
-const homeProviders = providers.filter((p) =>
-  ["aws", "azure", "google-cloud", "ibm"].includes(p.slug),
-);
-export function Infrastructure() {
-  return (
-    <div
-      className="infrastructure"
-      data-visual
-      role="img"
-      aria-label="Cloud infrastructure illustration showing connected compute racks and cloud providers"
-    >
-      <div className="infra-grid" />
-      <div className="infra-halo" />
-      <div className="infra-label">
-        <span className="tiny-square" /> INFRASTRUCTURE, CONNECTED{" "}
-        <span className="infra-coordinate">01 / CLOUD</span>
-      </div>
-      <svg
-        className="circuit-lines"
-        viewBox="0 0 600 520"
-        fill="none"
-        aria-hidden="true"
-      >
-        <defs>
-          <linearGradient id="circuit" x1="0" y1="0" x2="500" y2="500">
-            <stop stopColor="#16444a" />
-            <stop offset=".5" stopColor="#00F0FF" />
-            <stop offset="1" stopColor="#183b40" />
-          </linearGradient>
-        </defs>
-        <path
-          d="M80 120H210V200H300M520 145H420V215H350M70 380H170V320H280M530 360H460V300H350M300 440V360M300 80V160"
-          stroke="url(#circuit)"
-          strokeWidth="1.2"
-        />
-        <path
-          d="M80 125H205V205H280M515 150H425V220H365M75 385H175V325H280"
-          stroke="#28545a"
-          strokeWidth=".5"
-        />
-        {[
-          [80, 120],
-          [520, 145],
-          [70, 380],
-          [530, 360],
-          [300, 80],
-          [300, 440],
-        ].map(([x, y], i) => (
-          <circle key={i} cx={x} cy={y} r="3" fill="#00F0FF" />
-        ))}
-      </svg>
-      <div className="infra-platform">
-        <span className="platform-outline" />
-        <span className="platform-outline inner" />
-      </div>
-      <div className="rack-stack">
-        <div className="rack-top">
-          <Layers size={40} strokeWidth={1} />
-          <span>COMPUTE</span>
-        </div>
-        {[0, 1, 2].map((n) => (
-          <div className="rack-unit" key={n}>
-            <div className="rack-slots">
-              {Array.from({ length: 12 }, (_, i) => (
-                <i key={i} />
-              ))}
-            </div>
-            <div className="rack-lights">
-              <span />
-              <span />
-              <span />
-            </div>
-            <span className="rack-number">0{n + 1}</span>
-          </div>
-        ))}
-      </div>
-      <div className="infra-provider provider-aws">
-        <ProviderIcon id="aws" />
-      </div>
-      <div className="infra-provider provider-azure">
-        <ProviderIcon id="azure" />
-      </div>
-      <div className="infra-provider provider-google">
-        <ProviderIcon id="google-cloud" />
-      </div>
-      <div className="infra-small-tag tag-gpu">
-        <Cpu size={13} /> GPU / vCPU
-      </div>
-      <div className="infra-small-tag tag-api">
-        <Terminal size={13} /> AI & APIs
-      </div>
-      <div className="infra-bottom">
-        <span>CONFIGURED FOR YOUR WORKLOAD</span>
-        <Globe2 size={14} />
-      </div>
-    </div>
-  );
-}
 export function Home() {
   return (
     <>
-      <section className="hero" data-enter aria-labelledby="hero-title">
-        <BackgroundPaths />
-        <div className="wrap">
-          <div className="hero-grid">
-            <div className={`hero-copy hero__text ${styles.heroCopy}`}>
-              <div className="hero-eyebrow">
-                THE CLOUD, ON YOUR TERMS <span className="eyebrow-line" />
-              </div>
-              <h1 id="hero-title">
-                Cloud infrastructure
-                <br />
-                for your <span className="gradient-text">next build.</span>
-              </h1>
-              <p className="hero-lead hero__lead">
-                Compute, AI APIs, and cloud services.
-                <br />
-                Find the right cloud for your next build.
-              </p>
-              <div className="hero-actions">
-                <Link prefetch={false} href="/catalog/" className="btn primary">
-                  Browse products{" "}
-                </Link>
-                <Link
-                  prefetch={false}
-                  href="/contact/"
-                  className="btn secondary"
-                >
-                  Talk to an expert{" "}
-                </Link>
-              </div>
-              <div className="hero-assurance">
-                <ShieldCheck size={16} />
-                <span>
-                  Clear scope. Transparent quotes. Customer-owned accounts.
-                </span>
-              </div>
-              <div className="hero-categories">
-                <div>
-                  <strong>AWS accounts</strong>
-                </div>
-                <div>
-                  <strong>Azure AI</strong>
-                </div>
-                <div>
-                  <strong>Google Cloud</strong>
-                </div>
-              </div>
-            </div>
-            <div
-              className={`hero-art hero__art ${styles.heroArt}`}
-              data-enter-media
-            >
-              <Infrastructure />
-              <Link
-                prefetch={false}
-                href="/catalog/"
-                className="infra-floating"
-              >
-                <span className="floating-icon">
-                  <Cloud size={21} />
-                </span>
-                <div>
-                  <small>YOUR NEXT DEPLOYMENT</small>
-                  <strong>Find your cloud configuration</strong>
-                </div>
-              </Link>
-            </div>
-          </div>
-          <div className="provider-strip">
-            <p>
-              {productCategories.length} product categories.
-              <br />
-              <span>One marketplace.</span>
-            </p>
-            <div className="provider-logos">
-              {homeProviders.map((p) => (
-                <Link
-                  prefetch={false}
-                  href={`/providers/${p.slug}/`}
-                  aria-label={`View ${p.name} services`}
-                  key={p.slug}
-                >
-                  <ProviderIcon id={p.icon} />
-                  <span>{p.short}</span>
-                </Link>
-              ))}
-            </div>
-            <span className="provider-strip-note">
-              Independent.
-              <br />
-              Provider agnostic.
-            </span>
-          </div>
-        </div>
-      </section>
       <>
         <section
           className={`marketplace-section ${styles.home}`}
@@ -234,9 +33,9 @@ export function Home() {
             <div className="section-heading">
               <div>
                 <p className="eyebrow">THE PRODUCT COLLECTION</p>
-                <h2 id="marketplace-title">
+                <h1 id="marketplace-title">
                   Your next configuration starts here.
-                </h2>
+                </h1>
                 <p>Choose a platform. Explore the details. Find your fit.</p>
               </div>
               <Link prefetch={false} href="/catalog/" className="text-link">

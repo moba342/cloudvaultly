@@ -13,19 +13,15 @@ for (const width of [1768, 820, 390, 320]) {
     await page.route("**/fonts/**", (route) => route.abort());
     await page.goto(`${baseURL}/`, { waitUntil: "load" });
     const heading = page.getByRole("heading", { level: 1 });
-    await expect(heading).toContainText("Cloud infrastructure");
+    await expect(heading).toContainText("Your next configuration starts here.");
     await expect(heading).toBeInViewport();
     await expect(
       page
         .getByRole("banner")
         .getByRole("link", { name: "Saphry home", exact: true }),
     ).toBeVisible();
-    await expect(
-      page
-        .locator(".hero")
-        .getByRole("link", { name: "Browse products", exact: true }),
-    ).toBeVisible();
-    await expect(page.locator(".infrastructure")).toBeVisible();
+    await expect(page.locator(".hero")).toHaveCount(0);
+    await expect(page.locator(".product-card")).toHaveCount(20);
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= innerWidth,
@@ -40,15 +36,11 @@ for (const width of [1768, 820, 390, 320]) {
   });
 }
 
-test("hero content stays visible while animation and hydration are running", async ({
+test("product-led homepage remains visible after navigation and under reduced motion", async ({
   page,
 }) => {
   await page.goto("/", { waitUntil: "domcontentloaded" });
-  for (const selector of [".hero-copy", ".hero-art"]) {
-    const element = page.locator(selector);
-    await expect(element).toBeVisible();
-    await expect(element).toHaveCSS("opacity", "1");
-  }
+  await expect(page.locator("#marketplace-title")).toBeInViewport();
   await page
     .getByRole("banner")
     .getByRole("link", { name: "All Products", exact: true })
@@ -57,8 +49,8 @@ test("hero content stays visible while animation and hydration are running", asy
     .getByRole("banner")
     .getByRole("link", { name: "Home", exact: true })
     .click();
-  await expect(page.locator(".hero h1")).toBeInViewport();
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await expect(page.locator(".hero-copy")).toHaveCSS("animation-name", "none");
-  await expect(page.locator(".hero-art")).toHaveCSS("animation-name", "none");
+  await expect(page.locator("#marketplace-title")).toBeInViewport();
+  await expect(page.locator(".hero")).toHaveCount(0);
+  await expect(page.locator(".product-card")).toHaveCount(20);
 });

@@ -73,7 +73,7 @@ function layoutOnly(
 }
 
 for (const viewport of viewports) {
-  test(`preserves the hero and palette with the redesigned homepage at ${viewport.width}px`, async ({
+  test(`preserves the header, palette and product-led homepage at ${viewport.width}px`, async ({
     page,
   }) => {
     await page.setViewportSize(viewport);
@@ -83,28 +83,15 @@ for (const viewport of viewports) {
     );
     const actual = layoutOnly(await captureVisualContract(page));
     const expected = layoutOnly(baseline[viewport.width]);
-    // The owner explicitly requested a new homepage below the hero. Preserve the
-    // existing hero/header geometry; validate the new section flow independently.
-    for (const selector of [
-      ".site-header",
-      ".hero",
-      ".hero h1",
-      ".hero__lead",
-      ".hero .btn.primary",
-      ".hero-art",
-      ".provider-strip",
-    ]) {
-      // The primary action now says Browse products; allow its text-driven width.
-      if (selector === ".hero .btn.primary") {
-        expect(
-          { ...actual[selector], width: expected[selector].width },
-          selector,
-        ).toEqual(expected[selector]);
-        expect(actual[selector].width).toBeGreaterThanOrEqual(
-          expected[selector].width,
-        );
-      } else expect(actual[selector], selector).toEqual(expected[selector]);
-    }
+    expect(actual[".site-header"]).toEqual(expected[".site-header"]);
+    await expect(page.locator(".hero")).toHaveCount(0);
+    await expect(
+      page.getByRole("heading", {
+        level: 1,
+        name: "Your next configuration starts here.",
+        exact: true,
+      }),
+    ).toBeVisible();
     expect({
       ...actual[".site-footer"],
       y: expected[".site-footer"].y,
@@ -141,11 +128,11 @@ for (const viewport of viewports) {
       "background-color",
       "rgb(0, 0, 0)",
     );
-    await expect(page.locator(".hero .btn.primary")).toHaveCSS(
+    await expect(page.locator("#next-build .btn.primary")).toHaveCSS(
       "background-color",
       "rgb(255, 126, 0)",
     );
-    await expect(page.locator(".hero .btn.primary")).toHaveCSS(
+    await expect(page.locator("#next-build .btn.primary")).toHaveCSS(
       "color",
       "rgb(0, 0, 0)",
     );

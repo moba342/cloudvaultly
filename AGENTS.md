@@ -76,3 +76,7 @@ Keep six role-specific testimonial drafts in `data/internal/testimonial-drafts.j
 Never recreate AWS Cloud Compute (`aws-cloud-compute`), Azure AI & API Services (`azure-ai-api`), Authorized Account Setup (`authorized-cloud-setup`), or GPU Infrastructure (`gpu-infrastructure`) as products, category filters, duplicate detail pages, SEO entries or recommendations. Keep approved AWS vCPU, AWS Bedrock, Azure GPT AI and other master account products unchanged. Public categories come only from the shared product-category system, not the removed legacy service-category list.
 
 `lib/product-redirects.ts` retains only redirects to approved replacements: AWS Cloud Compute → AWS vCPU Accounts; Azure AI & API Services → Azure GPT AI Accounts; Authorized Account Setup → Azure Accounts. The static Next.js export emits immediate permanent meta redirects, canonical replacement URLs and noindex metadata, without product UI or structured data. GPU Infrastructure has no equivalent approved offering and returns 404; never misrepresent AI access as GPU capacity. Redirect aliases stay out of the sitemap, search and catalog. Persisted cart/comparison entries for deleted products must be discarded while valid account selections remain unchanged.
+
+## Current Homepage Structure
+
+The owner removed the homepage Hero section. Start the homepage with the existing product collection and use its title as the page h1. Preserve the remaining sections, catalog filters, cards, pricing and functionality. Do not restore the Hero or its background animations unless explicitly requested.

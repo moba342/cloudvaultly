@@ -9,7 +9,7 @@
   align-items: end;
   margin-bottom: 24px;
 }
-.home :global(.section-heading h2) {
+.home :global(.section-heading h1) {
   max-width: 700px;
   font-size: clamp(32px, 3.2vw, 46px);
   margin: 14px 0;
@@ -692,7 +692,7 @@
   .home :global(.section-heading .text-link) {
     margin-top: 18px;
   }
-  .home :global(.section-heading h2) {
+  .home :global(.section-heading h1) {
     font-size: 32px;
   }
   .home :global(.catalog-status) {
@@ -833,32 +833,5 @@
 @media (max-width: 360px) {
   .actions {
     grid-template-columns: 1fr;
-  }
-}
-
-/* First-screen content is visible without hydration, fonts, or animation support.
-   Entrance transforms are progressive enhancements and never control opacity. */
-@media (prefers-reduced-motion: no-preference) {
-  .heroCopy {
-    animation: hero-copy-entrance 650ms ease-out;
-  }
-  .heroArt {
-    animation: hero-art-entrance 900ms ease-out;
-  }
-}
-@keyframes hero-copy-entrance {
-  from {
-    transform: translateY(12px);
-  }
-  to {
-    transform: none;
-  }
-}
-@keyframes hero-art-entrance {
-  from {
-    transform: scale(0.98);
-  }
-  to {
-    transform: none;
   }
 }

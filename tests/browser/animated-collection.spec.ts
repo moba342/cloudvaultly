@@ -82,50 +82,15 @@ test("showcase reduced motion keeps all products readable and clickable", async 
   await expect(showcase.getByText("From $15", { exact: true })).toBeVisible();
 });
 
-test("hero keeps every path but bounds animated work and pauses outside the viewport", async ({
+test("homepage removes the hero and its background animation work", async ({
   page,
 }) => {
   await page.goto("/", { waitUntil: "networkidle" });
-  const root = page.locator(".hero-background-paths");
-  await expect(root.locator("path")).toHaveCount(72);
-  await expect(root).toHaveAttribute("data-active", "true");
-  expect(
-    await root.evaluate(
-      (el) =>
-        el
-          .getAnimations({ subtree: true })
-          .filter((a) => a.playState === "running").length,
-    ),
-  ).toBe(24);
-  await page.locator("#marketplace-value").scrollIntoViewIfNeeded();
-  await expect(root).toHaveAttribute("data-active", "false");
-  expect(
-    await root.evaluate(
-      (el) =>
-        el
-          .getAnimations({ subtree: true })
-          .filter((a) => a.playState === "running").length,
-    ),
-  ).toBe(0);
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.evaluate(() => scrollTo(0, 0));
-  await expect(root).toHaveAttribute("data-active", "true");
-  expect(
-    await root.evaluate(
-      (el) =>
-        el
-          .getAnimations({ subtree: true })
-          .filter((a) => a.playState === "running").length,
-    ),
-  ).toBe(12);
-  await page.emulateMedia({ reducedMotion: "reduce" });
-  await expect(root).toHaveAttribute("data-active", "false");
-  expect(
-    await root.evaluate(
-      (el) =>
-        el
-          .getAnimations({ subtree: true })
-          .filter((a) => a.playState === "running").length,
-    ),
-  ).toBe(0);
+  await expect(
+    page.locator(".hero, .hero-background-paths, .infrastructure"),
+  ).toHaveCount(0);
+  await expect(
+    page.locator("main > section, main > :first-child").first(),
+  ).toHaveAttribute("id", "marketplace");
+  await expect(page.locator(".product-card")).toHaveCount(20);
 });

@@ -4,8 +4,8 @@ test("primary buttons show the supplied corner and drawer interaction without ch
   page,
 }) => {
   await page.goto("/", { waitUntil: "networkidle" });
-  const primary = page.locator(".hero .btn.primary");
-  const secondary = page.locator(".hero .btn.secondary");
+  const primary = page.locator("#next-build .btn.primary");
+  const secondary = page.locator("#next-build .btn.secondary");
   await expect(primary).toHaveAccessibleName("Browse products");
   await expect(primary).toHaveAttribute("href", "/catalog/");
   await expect(primary).toHaveCSS("border-radius", "16px");

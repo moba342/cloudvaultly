@@ -13,16 +13,9 @@ export async function captureVisualContract(page: Page) {
   await page.waitForFunction(() =>
     document.querySelector('[data-moment-mounted="1"]'),
   );
-  await page.waitForTimeout(1200); // Let the existing hero's entrance finish.
   return page.evaluate(() => {
     const selectors = [
       ".site-header",
-      ".hero",
-      ".hero h1",
-      ".hero__lead",
-      ".hero .btn.primary",
-      ".hero-art",
-      ".provider-strip",
       ".marketplace-section",
       ".product-card",
       "#marketplace-value",
