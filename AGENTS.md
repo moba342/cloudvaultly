@@ -24,7 +24,9 @@ Use two-space indentation, strict TypeScript, and descriptive names. Export comp
 
 ## Iconography
 
-Use `@phosphor-icons/react` for new and updated UI icons; migrate existing Lucide icons when editing their components. Prefer named imports, `weight="regular"`, and existing icon sizes. Server Components must import from `@phosphor-icons/react/ssr`. Avoid namespace imports. Preserve layouts, animations, accessible control labels, and official provider logos.
+Phosphor is the project standard for UI icons. Use the already installed `@phosphor-icons/react` package for all new icons; do not introduce new Lucide imports or another UI icon library. Migrate existing Lucide icons to their Phosphor equivalents when updating a component, without unrelated visual changes.
+
+Use named imports such as `import { ShoppingCart } from "@phosphor-icons/react"` in Client Components. Server Components must use `@phosphor-icons/react/ssr`. Prefer `weight="regular"` and preserve existing icon sizes, colors, alignment, animations, and accessible control labels. Mark decorative icons `aria-hidden="true"`; give icon-only controls accessible names. Keep authentic cloud-provider logos and product illustrations unchanged. Avoid namespace imports.
 
 ## Product Assets & Pricing
 
