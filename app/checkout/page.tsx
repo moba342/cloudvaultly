@@ -1,6 +1,9 @@
-import { Checkout } from "@/components/commerce";
+import { Checkout } from "@/components/checkout/checkout";
 export const metadata = {
-  title: "Review quote request",
+  title: { absolute: "Checkout | CloudVaultly" },
+  description:
+    "Review selected CloudVaultly configurations, exact USD pricing and payment information.",
+  alternates: { canonical: "https://cloudvaultly.com/checkout/" },
   robots: { index: false, follow: false },
 };
 export default function Page() {

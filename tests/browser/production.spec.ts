@@ -297,7 +297,7 @@ test("mobile search, configurations, comparison, cart, and quote download work",
   const downloadPromise = page.waitForEvent("download");
   await page.getByRole("button", { name: "Download quote request" }).click();
   const download = await downloadPromise;
-  expect(download.suggestedFilename()).toBe("saphry-quote-request.txt");
+  expect(download.suggestedFilename()).toBe("cloudvaultly-quote-request.txt");
   const file = await download.path();
   expect(file).not.toBeNull();
   if (!file) throw new Error("Quote download file missing");

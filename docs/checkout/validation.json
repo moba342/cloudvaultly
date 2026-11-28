@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-28",
+  "typeScript": "PASS",
+  "productionBuild": "PASS",
+  "seoAndUrlAudits": "PASS: existing 41 indexable routes and redirect architecture preserved",
+  "unitTests": {
+    "passed": 39,
+    "failed": 0,
+    "skipped": 0
+  },
+  "browserTests": {
+    "passed": 73,
+    "failed": 0,
+    "skipped": 0
+  },
+  "checkoutWidths": [
+    1440,
+    1024,
+    820,
+    768,
+    390,
+    320
+  ],
+  "designGate": "FAIL 16: marketing-layout heuristics recorded in design-review.md and design-gate.txt; not represented as a pass",
+  "livePaymentAndOrderIntegration": "NOT CONNECTED: production has only NEXT_PUBLIC_SITE_URL; the public wallet is receiving configuration, not an order/payment API",
+  "confirmedOrders": "Unavailable until server-side inventory, invoices, durable orders and verified payment confirmation are connected",
+  "localDrafts": "Functional local download; never represented as a submitted or accepted order"
+}
