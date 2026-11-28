@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "description": "Server-only authorization records. Owner confirmed intent to sell and availability, but supplied no provider authorization references. Do not infer authorization from catalog entries or logos.",
+  "variations": {}
+}

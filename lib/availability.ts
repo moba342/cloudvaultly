@@ -13,7 +13,7 @@ export type AvailabilityConfiguration = {
   products: Record<
     string,
     {
-      status: AvailabilityStatus | null;
+      status: string | null;
       limitedStockThreshold?: number;
       variations: Record<string, AvailabilityRecord>;
     }

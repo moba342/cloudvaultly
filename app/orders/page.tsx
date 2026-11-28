@@ -1,5 +1,6 @@
 import manual from "@/data/seo-primary-urls.json";
-import { OrderTracking } from "@/components/commerce";
+import { Suspense } from "react";
+import { OrderTracking } from "@/components/orders/order-tracking";
 const copy = manual.pages.find((p) => p.url === "/orders/")!;
 export const metadata = {
   title: { absolute: copy.title },
@@ -8,5 +9,9 @@ export const metadata = {
   robots: { index: false, follow: false },
 };
 export default function Page() {
-  return <OrderTracking />;
+  return (
+    <Suspense fallback={<p role="status">Loading order tracking…</p>}>
+      <OrderTracking />
+    </Suspense>
+  );
 }

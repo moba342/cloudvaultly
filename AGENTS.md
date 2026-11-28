@@ -10,9 +10,9 @@ Use Node.js 22.13 or newer (Node.js 24 is recommended for the native TypeScript 
 
 - `npm ci`: install locked dependencies.
 - `npm run dev`: start the local development server.
-- `npm run build`: generate the static Next.js export in `out/`.
+- `npm run build`: build the Next.js production runtime and copy pre-rendered inspection artifacts to `out/`.
 - `npm run typecheck`: check strict TypeScript types.
-- `npm run start`: serve the production export.
+- `npm run start`: serve the real Next.js production runtime with canonical redirects.
 - `npm run test:browser`: run Playwright production checks.
 - `npm test`: run state and exported-route tests after building.
 
@@ -189,3 +189,16 @@ For CLI production publishing, honor `.vercelignore`: exclude browser profiles a
 The owner confirmed all currently published products and variations are available. Their centralized status is Available to Order (20 product groups, 72 variations); quantities remain unknown, and unpublished/internal records remain private. This supersedes the previous unknown public availability state. Do not infer provider authorization, stock counts, delivery guarantees or connected payment/order services from this availability confirmation.
 
 `data/contact.json` is the single support-contact source. The owner-supplied Telegram identity is `@Benjmin_Martinez`, linked at `https://t.me/Benjmin_Martinez` on Contact, the footer and checkout. External links open the profile only, with no automatic messages or transmission of customer data. Do not invent WhatsApp numbers, response times or account-verification badges.
+
+
+## Secure Guest Customer Ordering — 2026-11-29
+
+The latest owner brief permits direct order submission before online payment is connected. For authorized, eligible, available fixed-price variations, use selection → cart/Buy Now → guest checkout → durably saved pending-payment order → private confirmation/tracking. Do not impose quotes, registration, support contact or redundant manual approval on eligible orders. Preserve genuine quote-only items. This supersedes earlier rules requiring an active payment gateway merely to submit a pending-payment order; it never removes provider authorization, server validation, inventory or payment verification.
+
+Deploy the Next.js runtime, including `app/api/orders/` and authenticated management routes. `out/` is read-only inspection output copied from actual pre-rendered pages, not a standalone deployment. Use the private, encrypted Vercel Blob journal through `lib/orders/`; atomic ETag transactions combine orders, finite-stock reservations, idempotency and rate limits. Return a unique reference only after persistence. Never silently replace this with browser storage or a download. Observe the documented capacity limits; migrate to a transactional database before exceeding them.
+
+Require name/email for submitted guest orders; company/requirements are optional. Validate exact catalog prices, quantities, availability and authentic server-only per-variation authorization records in `data/internal/order-authorization.json` on every submission. Unknown/missing/expired authorization fails closed. The owner's availability confirmation and general “yes” do not create independent provider authorization evidence. Keep unpublished master entries private.
+
+Separate order acceptance from payment: receipts remain Pending payment / Unpaid. Preserve the public USDT address, but do not request payment without a verified token contract and exact server-issued USDT invoice. No USD/USDT parity assumption, fake gateway connection, screenshot confirmation or arbitrary mark-paid endpoint. Use signed HttpOnly capability cookies and private access-code recovery for guest tracking; never expose orders by reference or email alone. Server keys stay out of client bundles, logs and Git. See `docs/commerce/customer-ordering.md` for initialization, recovery, management, operational limits and integration gaps.
+
+`data/contact.json` now also contains owner-supplied WhatsApp `+1 251 353 2578` (`https://wa.me/12513532578`). Share Telegram and WhatsApp support links on checkout/receipts and support surfaces, preserving current styling. Links must not automatically send messages or customer details. Run all production, TypeScript, unit, browser and SEO/URL checks before automatic publishing; distinguish synthetic browser fixtures, real storage checks and genuinely enabled live offerings in the final report.

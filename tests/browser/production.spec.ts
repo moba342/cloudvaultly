@@ -282,7 +282,7 @@ test("mobile search, configurations, comparison, cart, and quote download work",
   await page.reload({ waitUntil: "networkidle" });
   await expect(page.locator(".cart-line")).toHaveCount(2);
   await expect(page.locator(".cart-count")).toHaveText("3");
-  await page.getByRole("link", { name: "Review quote request" }).click();
+  await page.getByRole("link", { name: "Continue to checkout" }).click();
   await page
     .getByRole("textbox", { name: "Full name" })
     .fill("Production Smoke Test");

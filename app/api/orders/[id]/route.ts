@@ -1,0 +1,29 @@
+import { publicOrder, OrderError } from "@/lib/orders/core";
+import { repository } from "@/lib/orders/repository";
+import {
+  ownsOrder,
+  errorResponse,
+  responseHeaders,
+} from "@/lib/orders/service";
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+export async function GET(
+  request: Request,
+  context: { params: Promise<{ id: string }> },
+) {
+  try {
+    const { id } = await context.params;
+    if (!/^CV-[A-F0-9]{24}$/.test(id))
+      throw new OrderError(404, "Order not found or access denied.");
+    const { state } = await repository.read();
+    const order = state.orders.find((o) => o.id === id);
+    if (!order || !ownsOrder(request, id, order.accessHash))
+      throw new OrderError(404, "Order not found or access denied.");
+    return Response.json(
+      { order: publicOrder(order) },
+      { headers: responseHeaders },
+    );
+  } catch (error) {
+    return errorResponse(error);
+  }
+}

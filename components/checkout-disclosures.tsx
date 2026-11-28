@@ -22,8 +22,9 @@ export function CheckoutDisclosures() {
         and credits remain subject to the provider’s terms.
       </p>
       <p>
-        Online payments and order submission are not connected. Downloading a
-        local request does not create an order or incur a charge.
+        Eligible guest orders are saved as pending payment. An order receipt is
+        not payment confirmation. Online payments are not connected; downloading
+        a local draft does not create an order or incur a charge.
       </p>
     </section>
   );

@@ -4,7 +4,7 @@
   "token": "USDT",
   "network": "BNB Smart Chain (BEP-20)",
   "recipientAddress": "0x3bdb1efb243d1afcdf9780a84b5326e65dacf6c6",
-  "activationStatus": "pending-backend-and-inventory",
+  "activationStatus": "pending-invoice-and-transaction-verification",
   "invoiceCurrency": "USD",
   "tokenContractAddress": null
 }

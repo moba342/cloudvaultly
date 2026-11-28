@@ -473,8 +473,8 @@ export function Cart() {
       <Breadcrumb items={[{ label: "Your cart" }]} />
       <PageHeading
         label="YOUR CLOUD, CONFIGURED"
-        title="Your service request."
-        description="Review your configurations before preparing a quote request."
+        title="Your shopping cart."
+        description="Review your selected configurations and continue to checkout."
       />
       {!ready ? (
         <p role="status">Loading your request…</p>
@@ -557,9 +557,11 @@ export function Cart() {
               className="btn primary full mt-6"
               href="/checkout/"
             >
-              Review quote request
+              Continue to checkout
             </Link>
-            <p className="under-button">A request is not a confirmed order.</p>
+            <p className="under-button">
+              Review eligibility and payment details at checkout.
+            </p>
           </div>
         </div>
       )}
@@ -781,8 +783,13 @@ export function Contact() {
             </a>
             <div className="support-channel">
               <ContactChatCircle size={18} aria-hidden="true" />
-              <span>WhatsApp support</span>
-              <small>Not connected</small>
+              <a
+                href={contact.whatsapp.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp support {contact.whatsapp.label}
+              </a>
             </div>
           </div>
           <div className="support-card">

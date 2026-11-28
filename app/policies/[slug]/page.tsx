@@ -7,15 +7,15 @@ const policies: Record<
 > = {
   privacy: {
     title: "Privacy notice",
-    intro: "How this build handles information on your device.",
+    intro: "How CloudVaultly handles marketplace selections and guest orders.",
     sections: [
       [
         "Browser storage",
-        "The service request and comparison selection are saved in your browser’s local storage. Removing site data clears these selections.",
+        "Cart and comparison selections are saved in your browser’s local storage. Private guest order access uses a signed HttpOnly cookie lasting up to 30 days. Removing site data clears browser selections and access; saved server orders remain. Keep your private recovery code secure.",
       ],
       [
         "Inquiry details",
-        "The current inquiry and checkout forms generate a file on your device. They do not send your name, email, or project requirements to a support team.",
+        "Local inquiry and request drafts generate files on your device. Submitting an eligible guest order sends your name, email, optional company and requirements, and selected configurations to CloudVaultly’s order service. Orders are encrypted in private Vercel storage and available only through authenticated management or private guest access. Saved orders are retained until the operator applies its secure retention process; contact support for privacy requests.",
       ],
       [
         "Sensitive information",

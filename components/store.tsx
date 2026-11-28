@@ -67,7 +67,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }, [notice]);
   const add = useCallback((slug: string, variation: string) => {
     setLines((l) => addLine(l, { slug, variation }));
-    setNotice("Configuration added to your request");
+    setNotice("Configuration added to your cart");
   }, []);
   const remove = useCallback(
     (slug: string, variation: string) =>

@@ -1,6 +1,11 @@
 "use client";
 import Link from "next/link";
 import contact from "@/data/contact.json";
+import {
+  OrderReceipt,
+  type Receipt as OrderReceiptData,
+} from "@/components/orders/order-receipt";
+import { useOrdering } from "@/components/orders/use-ordering";
 import { TelegramLogo } from "@phosphor-icons/react";
 import { useRef, useState, type FormEvent } from "react";
 import { motion, useReducedMotion } from "framer-motion";
@@ -36,7 +41,21 @@ import { CheckoutDisclosures } from "@/components/checkout-disclosures";
 import styles from "./checkout.module.css";
 
 export function Checkout() {
-  const { lines, ready, quantity } = useStore();
+  const { lines, ready, quantity, clear } = useStore();
+  const ordering = useOrdering();
+  const [submitting, setSubmitting] = useState(false);
+  const [receipt, setReceipt] = useState<{
+    order: OrderReceiptData;
+    recoveryCode: string;
+  } | null>(null);
+  const submissionKey = useRef<string | null>(null);
+  const submissionFingerprint = useRef("");
+  const canSubmit =
+    ordering.ready &&
+    lines.length > 0 &&
+    lines.every((line) =>
+      ordering.eligible.includes(`${line.slug}:${line.variation}`),
+    );
   const reduced = useReducedMotion();
   const [errors, setErrors] = useState<CheckoutErrors>({});
   const [draft, setDraft] = useState<CheckoutDraft | null>(null);
@@ -48,7 +67,7 @@ export function Checkout() {
       ? `${formatUSD(pricing.subtotalCents)} + quote`
       : "Quote required"
     : formatUSD(pricing.subtotalCents);
-  function submit(event: FormEvent<HTMLFormElement>) {
+  async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setFailure("");
     const form = event.currentTarget;
@@ -60,6 +79,12 @@ export function Checkout() {
       ]),
     );
     const result = validateCheckoutDetails(input);
+    if (canSubmit) {
+      if (!input.name.trim())
+        result.errors.name = "Full name: enter your name.";
+      if (!input.email.trim())
+        result.errors.email = "Email address: enter your email.";
+    }
     setErrors(result.errors);
     const first = Object.keys(result.errors)[0];
     if (first) {
@@ -68,6 +93,48 @@ export function Checkout() {
           `[name="${first}"]`,
         )
         ?.focus();
+      return;
+    }
+    if (canSubmit) {
+      setSubmitting(true);
+      const fingerprint = JSON.stringify({ customer: input, lines });
+      if (submissionFingerprint.current !== fingerprint) {
+        submissionKey.current = crypto.randomUUID();
+        submissionFingerprint.current = fingerprint;
+      }
+      try {
+        const response = await fetch("/api/orders/", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Idempotency-Key": submissionKey.current!,
+          },
+          body: fingerprint,
+        });
+        const data = await response.json();
+        if (!response.ok)
+          throw new Error(
+            data.error || "Your order could not be saved. Please retry.",
+          );
+        if (
+          !/^CV-[A-F0-9]{24}$/.test(data.order?.id || "") ||
+          data.order.paymentStatus !== "unpaid"
+        )
+          throw new Error(
+            "An order receipt could not be verified. Please retry with the same details.",
+          );
+        setReceipt(data);
+        clear();
+        window.scrollTo({ top: 0, behavior: "instant" });
+      } catch (error) {
+        setFailure(
+          error instanceof Error
+            ? error.message
+            : "Your order could not be saved. Your cart is unchanged.",
+        );
+      } finally {
+        setSubmitting(false);
+      }
       return;
     }
     try {
@@ -123,7 +190,12 @@ export function Checkout() {
           <span>03</span>Confirmation
         </li>
       </ol>
-      {!ready ? (
+      {receipt ? (
+        <OrderReceipt
+          order={receipt.order}
+          recoveryCode={receipt.recoveryCode}
+        />
+      ) : !ready ? (
         <p role="status" className={styles.loading}>
           Loading your selected configurations…
         </p>
@@ -283,17 +355,19 @@ export function Checkout() {
               has been issued.
             </p>
             <button
-              type="button"
+              type="submit"
+              form="checkout-form"
               className={`btn secondary ${styles.placeOrder}`}
-              disabled
+              disabled={!canSubmit || submitting}
               aria-describedby="place-order-note"
             >
               <LockKey size={17} aria-hidden="true" />
               Place order
             </button>
             <p className={styles.note} id="place-order-note">
-              Order submission is not connected. You can download your
-              selections without placing an order.
+              {canSubmit
+                ? "Submit your order as pending payment. No account or online payment is required to submit."
+                : "Direct ordering is not available for these selections. You can save a local draft; no order will be submitted."}
             </p>
             <Link
               href="/cloud-service-pricing/"
@@ -303,7 +377,13 @@ export function Checkout() {
               Continue shopping <ArrowRight size={15} aria-hidden="true" />
             </Link>
           </aside>
-          <form className={styles.form} onSubmit={submit} noValidate>
+          <form
+            id="checkout-form"
+            className={styles.form}
+            onSubmit={submit}
+            noValidate
+            aria-busy={submitting}
+          >
             <section
               className={styles.panel}
               aria-labelledby="customer-details-title"
@@ -312,7 +392,11 @@ export function Checkout() {
                 <User size={22} aria-hidden="true" />
                 <div>
                   <h2 id="customer-details-title">Your details</h2>
-                  <p>Optional for a local request draft.</p>
+                  <p>
+                    {canSubmit
+                      ? "Guest checkout — your name and email are required. No registration needed."
+                      : "Optional for a local request draft."}
+                  </p>
                 </div>
                 <span>01</span>
               </div>
@@ -349,12 +433,18 @@ export function Checkout() {
                     }
                   >
                     <label htmlFor={`checkout-${field.name}`}>
-                      {field.label} <span>(optional)</span>
+                      {field.label}{" "}
+                      <span>
+                        {canSubmit && field.name !== "company"
+                          ? "(required)"
+                          : "(optional)"}
+                      </span>
                     </label>
                     <input
                       id={`checkout-${field.name}`}
                       name={field.name}
                       type={field.type}
+                      required={canSubmit && field.name !== "company"}
                       autoComplete={field.autoComplete}
                       maxLength={field.max}
                       aria-invalid={Boolean(errors[field.name])}
@@ -384,8 +474,10 @@ export function Checkout() {
                   />
                   <p id="requirements-note" className={styles.note}>
                     Keep passwords, API keys and identity documents out of your
-                    request. These details stay on this page and in your
-                    downloaded file.
+                    order.{" "}
+                    {canSubmit
+                      ? "Your details are stored securely with your order."
+                      : "Draft details stay on this page and in your downloaded file."}
                   </p>
                 </div>
               </div>
@@ -418,9 +510,17 @@ export function Checkout() {
               </p>
             )}
             <div className={styles.actions}>
-              <button className="btn primary" type="submit">
+              <button
+                className="btn primary"
+                type="submit"
+                disabled={submitting}
+              >
                 <DownloadSimple size={18} aria-hidden="true" />
-                Download quote request
+                {canSubmit
+                  ? submitting
+                    ? "Submitting order…"
+                    : "Place order — pending payment"
+                  : "Download quote request"}
               </button>
               <span>
                 <LockKey size={15} aria-hidden="true" />
@@ -440,8 +540,8 @@ export function Checkout() {
                 <div>
                   <h2 id="order-confirmation-title">Order confirmation</h2>
                   <p>
-                    Your receipt will appear here after an order is accepted and
-                    payment is verified.
+                    Your saved order receipt will appear after submission.
+                    Payment confirmation is separate.
                   </p>
                 </div>
                 <span>03</span>
@@ -483,8 +583,9 @@ export function Checkout() {
               ) : (
                 <p className={styles.note}>
                   <Clock size={15} aria-hidden="true" />
-                  Order submission and payment confirmation are not connected to
-                  this checkout.
+                  {canSubmit
+                    ? "Submit your order to receive a private order reference. Payment remains pending."
+                    : "No order has been submitted for these selections."}
                 </p>
               )}
               <a
@@ -496,6 +597,14 @@ export function Checkout() {
               >
                 <TelegramLogo size={17} aria-hidden="true" /> Contact{" "}
                 {contact.telegram.label} on Telegram
+              </a>
+              <a
+                href={contact.whatsapp.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.continue}
+              >
+                WhatsApp support {contact.whatsapp.label}
               </a>
             </section>
           </form>

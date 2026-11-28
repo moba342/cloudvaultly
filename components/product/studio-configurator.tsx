@@ -25,11 +25,9 @@ import {
   ArrowDown,
 } from "lucide-react";
 import type { Product } from "@/lib/catalog";
-import {
-  configurationFacts,
-  purchaseEligibility,
-} from "@/lib/product-configuration.mjs";
+import { configurationFacts } from "@/lib/product-configuration.mjs";
 import { formatUSD } from "@/lib/pricing";
+import { useOrdering } from "@/components/orders/use-ordering";
 import { useStore } from "@/components/store";
 import styles from "./studio.module.css";
 import { AvailabilityBadge } from "@/components/availability-badge";
@@ -222,13 +220,13 @@ export function StudioConfigurator({
   const availability = getAvailability(product.slug, selected.id);
   const cartAllowed =
     !availability.known || canOrderQuantity(availability, quantity);
-  // No verification evidence or validated checkout has been supplied for this catalog.
-  const eligibility = purchaseEligibility({
-    priceCents: selected.priceCents,
-    checkoutReady: false,
-    catalogAvailability: availability,
-    quantity,
-  });
+  const ordering = useOrdering();
+  const eligibility = {
+    allowed:
+      cartAllowed &&
+      ordering.ready &&
+      ordering.eligible.includes(`${product.slug}:${selected.id}`),
+  };
   const setQuantity = (value: number) => {
     setQuantityValue(
       Math.min(99, Math.max(1, Number.isFinite(value) ? Math.trunc(value) : 1)),
@@ -237,7 +235,7 @@ export function StudioConfigurator({
   };
   const reason = !cartAllowed
     ? "This configuration or quantity is unavailable."
-    : "Online checkout is not available yet.";
+    : "This configuration is not currently eligible for direct ordering.";
   const addSelection = () => {
     if (!cartAllowed) return;
     for (let i = 0; i < quantity; i++) add(product.slug, selected.id);

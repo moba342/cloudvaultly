@@ -11,7 +11,10 @@ test("manual USDT wallet retains the exact owner-supplied receiving identity wit
   assert.equal(method.token, "USDT");
   assert.equal(method.network, "BNB Smart Chain (BEP-20)");
   assert.equal(method.invoiceCurrency, "USD");
-  assert.equal(method.activationStatus, "pending-backend-and-inventory");
+  assert.equal(
+    method.activationStatus,
+    "pending-invoice-and-transaction-verification",
+  );
   assert.equal(method.tokenContractAddress, null);
   assert.equal(method.kind, "manual-wallet");
 });

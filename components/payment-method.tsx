@@ -23,8 +23,9 @@ export function PaymentMethod() {
       </label>
       <p>
         Do not send funds without an active, confirmed invoice. Catalog totals
-        are in USD; no USD-to-USDT payment quote has been issued. Inventory,
-        transaction verification and order tracking are not connected.
+        are in USD; no USD-to-USDT payment quote has been issued. Token contract
+        validation and transaction verification are not connected. Saved orders
+        remain unpaid until a real payment is independently verified.
       </p>
     </section>
   );
