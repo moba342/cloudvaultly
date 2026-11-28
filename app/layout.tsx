@@ -10,22 +10,22 @@ const origin = SITE_ORIGIN;
 export const metadata: Metadata = {
   ...(origin ? { metadataBase: new URL(origin) } : {}),
   title: {
-    default: "Saphry — Cloud infrastructure for your next build",
-    template: "%s | Saphry",
+    default: "CloudVaultly — Cloud infrastructure for your next build",
+    template: "%s | CloudVaultly",
   },
   description:
     "Compare cloud accounts, vCPU configurations, AI account products, and cloud credit options across leading providers.",
   openGraph: {
     type: "website",
-    siteName: "Saphry",
-    title: "Saphry — Cloud infrastructure for your next build",
+    siteName: "CloudVaultly",
+    title: "CloudVaultly — Cloud infrastructure for your next build",
     description: "Find cloud services that fit the way you build.",
     images: [
       {
         url: "/share.png",
         width: 1200,
         height: 630,
-        alt: "Saphry cloud infrastructure marketplace",
+        alt: "CloudVaultly cloud infrastructure marketplace",
       },
     ],
   },

@@ -1,3 +1,4 @@
+import { productPath } from "./routes.mjs";
 import configuration from "../data/product-availability.json" with { type: "json" };
 
 export type AvailabilityStatus =
@@ -192,7 +193,7 @@ export function availabilityOffers(
         price: (variation.priceCents / 100).toFixed(2),
         availability: availability.schemaAvailability,
         url: new URL(
-          `/products/${product.slug}/#configuration-${variation.id}`,
+          productPath(product.slug) + `#configuration-${variation.id}`,
           options.origin,
         ).href,
       },

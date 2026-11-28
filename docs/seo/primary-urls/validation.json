@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-28",
+  "scope": "Local production validation; held commercial copy is not represented as implemented",
+  "typeScript": "PASS: npx tsc --noEmit",
+  "productionBuild": "PASS: npm run build",
+  "seoAudit": "PASS: 41 canonical pages; current active assignments covered; no duplicate primary keywords, titles or descriptions",
+  "urlAudit": "PASS: 41 direct redirects; 19 unpublished aliases not activated; no broken canonical links or fragments",
+  "unitTests": {
+    "passed": 35,
+    "failed": 0,
+    "skipped": 0
+  },
+  "browserTests": {
+    "passed": 61,
+    "failed": 0,
+    "skipped": 0
+  },
+  "preservation": "PASS: 251 protected catalog, asset and stylesheet files match the previous published commit",
+  "lint": "No standalone lint configuration installed; relevant formatting checked",
+  "commercialCopy": {
+    "implementedPages": 10,
+    "heldForScopeConfirmation": 31
+  },
+  "searchConsole": "NOT TESTED: no authorized account connection; no sitemap submission or indexing request made",
+  "liveVerification": "Performed separately after production deployment; final user report records actual result"
+}

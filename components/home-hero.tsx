@@ -23,15 +23,28 @@ export function HomeHero() {
           Independent marketplace · {products.length} published products
         </div>
         <h1 id="home-hero-title" className={styles.title}>
-          Premium <span>Cloud Products Marketplace</span> <br />
-          &amp; Infrastructure
+          {seo.manualEditorial ? (
+            <>
+              Buy <span>Cloud Computing Services</span> for Your Projects
+            </>
+          ) : (
+            seo.h1
+          )}
         </h1>
-        <p className={styles.description}>{seo.openingParagraph}</p>
+        <p className={styles.description}>
+          {[seo.openingParagraph, seo.editorialContext]
+            .filter(Boolean)
+            .join(" ")}
+        </p>
         <div className={styles.actions}>
           <Link className="btn primary" href="#marketplace">
             Browse Products <ArrowRight size={18} aria-hidden="true" />
           </Link>
-          <Link className="btn secondary" prefetch={false} href="/catalog/">
+          <Link
+            className="btn secondary"
+            prefetch={false}
+            href="/cloud-service-pricing/"
+          >
             View Catalog
           </Link>
         </div>

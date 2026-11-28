@@ -1,4 +1,8 @@
 "use client";
+import { providerPath } from "@/lib/routes.mjs";
+
+import { productPath } from "@/lib/routes.mjs";
+
 import Link from "next/link";
 import brandStyles from "./branding.module.css";
 import providerLogoManifest from "@/public/assets/logos/manifest.json";
@@ -105,10 +109,10 @@ export function Header() {
           >
             {[
               ["Home", "/"],
-              ["All Products", "/catalog/"],
-              ["Product Categories", "/categories/"],
-              ["Compare", "/compare/"],
-              ["Guides", "/guides/"],
+              ["All Products", "/cloud-service-pricing/"],
+              ["Product Categories", "/shop-cloud-services-by-category/"],
+              ["Compare", "/compare-cloud-service-prices/"],
+              ["Guides", "/cloud-service-buying-guide/"],
               ["FAQ", "/faq/"],
               ["Contact Us", "/contact/"],
             ].map(([label, href]) => (
@@ -135,7 +139,7 @@ export function Header() {
             <Link
               prefetch={false}
               className="icon-button compare-nav"
-              href="/compare/"
+              href="/compare-cloud-service-prices/"
               aria-label={`Compare ${compare.length} services`}
             >
               <GitCompareArrows size={19} />
@@ -207,7 +211,7 @@ export function Header() {
                 <Link
                   prefetch={false}
                   key={p.slug}
-                  href={`/products/${p.slug}/`}
+                  href={productPath(p.slug)}
                   onClick={() => setSearch(false)}
                 >
                   <ProviderIcon id={p.provider} />
@@ -302,27 +306,26 @@ export function Footer() {
           </div>
           <div>
             <h3>Marketplace</h3>
-            <Link prefetch={false} href="/catalog/">
+            <Link prefetch={false} href="/cloud-service-pricing/">
               All Products
             </Link>
-            <Link prefetch={false} href="/catalog/?category=aws">
+            <Link prefetch={false} href="/cloud-service-pricing/?category=aws">
               AWS
             </Link>
-            <Link prefetch={false} href="/catalog/?category=azure">
+            <Link
+              prefetch={false}
+              href="/cloud-service-pricing/?category=azure"
+            >
               Microsoft Azure
             </Link>
-            <Link prefetch={false} href="/compare/">
+            <Link prefetch={false} href="/compare-cloud-service-prices/">
               Compare services
             </Link>
           </div>
           <div>
             <h3>Cloud providers</h3>
             {providers.slice(0, 4).map((p) => (
-              <Link
-                prefetch={false}
-                key={p.slug}
-                href={`/providers/${p.slug}/`}
-              >
+              <Link prefetch={false} key={p.slug} href={providerPath(p.slug)}>
                 {p.name}
               </Link>
             ))}

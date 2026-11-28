@@ -5,7 +5,7 @@ test("product hero is two-column on desktop, image-first on mobile and preserves
 }) => {
   for (const width of [1440, 1024, 820, 390, 320]) {
     await page.setViewportSize({ width, height: 1000 });
-    await page.goto("/products/aws-vcpu-accounts/", {
+    await page.goto("/products/buy-aws-ec2-setup/", {
       waitUntil: "networkidle",
     });
     const visual = page.getByTestId("product-visual");
@@ -49,7 +49,7 @@ test("product hero is two-column on desktop, image-first on mobile and preserves
 test("hero, configuration and summary share exact quantity pricing without enabling unverified payments", async ({
   page,
 }) => {
-  await page.goto("/products/aws-vcpu-accounts/", { waitUntil: "networkidle" });
+  await page.goto("/products/buy-aws-ec2-setup/", { waitUntil: "networkidle" });
   await page
     .getByRole("spinbutton", { name: "Quantity", exact: true })
     .fill("3");
@@ -79,7 +79,7 @@ test("hero, configuration and summary share exact quantity pricing without enabl
   await expect(
     page.locator('.quantity-control [aria-label="Quantity 3"]'),
   ).toHaveText("3");
-  await page.goto("/products/cloud-hosting/");
+  await page.goto("/products/buy-cloud-hosting-plans/");
   await page
     .getByRole("spinbutton", { name: "Quantity", exact: true })
     .fill("5");

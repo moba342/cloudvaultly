@@ -1,3 +1,5 @@
+import { productId, productRouteSlug } from "@/lib/routes.mjs";
+import { productPath } from "@/lib/routes.mjs";
 import { availabilityOffers } from "@/lib/availability";
 import { seoMetadata } from "@/lib/seo";
 import { notFound } from "next/navigation";
@@ -6,7 +8,7 @@ import { products, providerFor } from "@/lib/catalog";
 import { ConfigurationStudio } from "@/components/product/configuration-studio";
 export function generateStaticParams() {
   return [
-    ...products.map((p) => ({ slug: p.slug })),
+    ...products.map((p) => ({ slug: productRouteSlug(p.slug) })),
     ...Object.keys(productRedirects).map((slug) => ({ slug })),
   ];
 }
@@ -23,13 +25,13 @@ export async function generateMetadata({
       robots: { index: false, follow: true },
       alternates: { canonical: destination },
     };
-  const p = products.find((p) => p.slug === slug);
+  const p = products.find((p) => p.slug === productId(slug));
   if (!p)
     return {
       title: "Product not found",
       robots: { index: false, follow: false },
     };
-  return seoMetadata(`/products/${slug}/`, p.image);
+  return seoMetadata(productPath(slug), p.image);
 }
 export default async function Page({
   params,
@@ -47,7 +49,7 @@ export default async function Page({
         </p>
       </>
     );
-  const p = products.find((p) => p.slug === slug);
+  const p = products.find((p) => p.slug === productId(slug));
   if (!p) notFound();
   const offers = availabilityOffers(p, {
     checkoutReady: false,
@@ -56,10 +58,11 @@ export default async function Page({
   const data = {
     "@context": "https://schema.org",
     "@type": "Service",
+    url: new URL(productPath(p.slug), "https://cloudvaultly.com").href,
     name: p.name,
     description: p.description,
     serviceType: p.category,
-    provider: { "@type": "Organization", name: "Saphry" },
+    provider: { "@type": "Organization", name: "CloudVaultly" },
     category: providerFor(p.provider).name,
     ...(offers.length ? { offers } : {}),
   };

@@ -1,6 +1,5 @@
-import { seoMetadata } from "@/lib/seo";
-import { Comparison } from "@/components/commerce";
-export const metadata = seoMetadata("/compare/");
+import { RouteAlias, aliasMetadata } from "@/components/route-alias";
+export const metadata = aliasMetadata("/compare-cloud-service-prices/");
 export default function Page() {
-  return <Comparison />;
+  return <RouteAlias destination="/compare-cloud-service-prices/" />;
 }

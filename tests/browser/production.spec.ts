@@ -1,3 +1,4 @@
+import { productPath } from "../../lib/routes.mjs";
 import { test as base, expect } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { captureVisualContract, viewports } from "./visual-contract";
@@ -215,8 +216,8 @@ test("pinned chapters scroll and remount after client navigation", async ({
       );
     }
     await expect(section.locator(".mo-pc__p-in")).toHaveCount(3);
-    await page.locator('header a[href="/catalog/"]').click();
-    await expect(page).toHaveURL(/\/catalog\/$/);
+    await page.locator('header a[href="/cloud-service-pricing/"]').click();
+    await expect(page).toHaveURL(/\/cloud-service-pricing\/$/);
     await page
       .getByRole("banner")
       .getByRole("link", { name: "CloudVaultly home", exact: true })
@@ -244,7 +245,9 @@ test("mobile search, configurations, comparison, cart, and quote download work",
   await page.goto("/", { waitUntil: "networkidle" });
   await page.getByRole("button", { name: "Open menu" }).click();
   await page
-    .locator('nav[aria-label="Main navigation"] a[href="/catalog/"]')
+    .locator(
+      'nav[aria-label="Main navigation"] a[href="/cloud-service-pricing/"]',
+    )
     .click();
   await expect(page.getByRole("button", { name: "Open menu" })).toBeVisible();
   await page.getByRole("button", { name: "Search products" }).click();
@@ -301,7 +304,9 @@ test("mobile search, configurations, comparison, cart, and quote download work",
   expect(readFileSync(file, "utf8")).toContain(
     "AWS 64vCPUs accounts / Quantity: 2",
   );
-  await page.goto("/compare/", { waitUntil: "networkidle" });
+  await page.goto("/compare-cloud-service-prices/", {
+    waitUntil: "networkidle",
+  });
   await expect(page.locator(".comparison-table")).toContainText(
     "AWS vCPU Accounts",
   );
@@ -371,7 +376,7 @@ test("all owner-supplied account variations retain their confirmed USD prices", 
 test("account selection updates prices, cart quantities, and downloaded request", async ({
   page,
 }) => {
-  await page.goto("/products/aws-vcpu-accounts/");
+  await page.goto("/products/buy-aws-ec2-setup/");
   await expect(page.locator(".detail-price strong")).toHaveText("$15");
   await page.getByRole("radio", { name: /AWS 64vCPUs accounts/ }).check();
   await expect(page.locator(".detail-price strong")).toHaveText("$110");
@@ -412,7 +417,7 @@ test("new product illustrations load and long account labels fit on mobile", asy
   page,
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/products/aws-bedrock-ai-accounts/");
+  await page.goto("/products/buy-aws-bedrock-api-setup/");
   await expect(page.getByRole("radio")).toHaveCount(9);
   const image = page.locator(".detail-art img");
   await expect(image).toBeVisible();
@@ -428,7 +433,7 @@ test("new product illustrations load and long account labels fit on mobile", asy
       () => document.documentElement.scrollWidth <= innerWidth,
     ),
   ).toBe(true);
-  await page.goto("/providers/digital-ocean/");
+  await page.goto("/providers/buy-digitalocean-cloud-services/");
   await expect(page.locator("h1")).toContainText("DigitalOcean");
   await expect(page.locator(".product-card")).toHaveCount(1);
 });
@@ -436,7 +441,7 @@ test("new product illustrations load and long account labels fit on mobile", asy
 test("request drafts do not require contact information or manual confirmation", async ({
   page,
 }) => {
-  await page.goto("/products/aws-vcpu-accounts/");
+  await page.goto("/products/buy-aws-ec2-setup/");
   await page
     .getByRole("button", { name: "Add to request", exact: true })
     .click();
@@ -538,10 +543,10 @@ for (const width of [1440, 1024, 390]) {
     ]);
     for (const href of [
       "/",
-      "/catalog/",
-      "/categories/",
-      "/compare/",
-      "/guides/",
+      "/cloud-service-pricing/",
+      "/shop-cloud-services-by-category/",
+      "/compare-cloud-service-prices/",
+      "/cloud-service-buying-guide/",
       "/faq/",
       "/contact/",
     ]) {
@@ -555,7 +560,7 @@ for (const width of [1440, 1024, 390]) {
     await menu
       .getByRole("link", { name: "Product Categories", exact: true })
       .click();
-    await expect(page).toHaveURL(/\/categories\/$/);
+    await expect(page).toHaveURL(/\/shop-cloud-services-by-category\/$/);
     if (width <= 1100)
       await expect(
         page.getByRole("button", { name: "Open menu", exact: true }),
@@ -572,8 +577,10 @@ for (const width of [1440, 1024, 390]) {
       "Microsoft Azure",
     );
     await finishRouteImages();
-    await page.goto("/guides/", { waitUntil: "networkidle" });
-    await expect(page.locator("h1")).toHaveText("Cloud Product Buying Guide");
+    await page.goto("/cloud-service-buying-guide/", {
+      waitUntil: "networkidle",
+    });
+    await expect(page.locator("h1")).toHaveText("Cloud Service Buying Guide");
     await expect(page.locator(".policy-content section")).toHaveCount(3);
   });
 }
@@ -625,7 +632,7 @@ test("product categories partition the published catalog without exposing intern
 test("every product category filters correctly, persists in URLs, and resets to all products", async ({
   page,
 }) => {
-  await page.goto("/catalog/", { waitUntil: "networkidle" });
+  await page.goto("/cloud-service-pricing/", { waitUntil: "networkidle" });
   const nav = page.getByRole("group", {
     name: "Product categories",
     exact: true,
@@ -658,7 +665,7 @@ test("every product category filters correctly, persists in URLs, and resets to 
   await nav.getByRole("button", { name: "All Products", exact: true }).click();
   await expect(page.locator(".product-card")).toHaveCount(products.length);
   await page.waitForLoadState("networkidle");
-  await page.goto("/catalog/?category=amazon-ses", {
+  await page.goto("/cloud-service-pricing/?category=amazon-ses", {
     waitUntil: "networkidle",
   });
   await expect(page.locator(".product-info h3")).toHaveText(
@@ -690,7 +697,7 @@ for (const width of [820, 390])
     page,
   }) => {
     await page.setViewportSize({ width, height: 900 });
-    await page.goto("/catalog/", { waitUntil: "networkidle" });
+    await page.goto("/cloud-service-pricing/", { waitUntil: "networkidle" });
     const nav = page.locator(".catalog-tabs");
     expect(await nav.evaluate((el) => el.scrollWidth > el.clientWidth)).toBe(
       true,
@@ -720,7 +727,7 @@ test("homepage cards require product-page configuration before adding exact-pric
   });
   await expect(
     card.getByRole("link", { name: "View Details", exact: true }),
-  ).toHaveAttribute("href", `/products/${product.slug}/`);
+  ).toHaveAttribute("href", productPath(product.slug));
   await expect(
     card.getByText("Availability unverified", { exact: true }),
   ).toHaveCount(0);
@@ -730,11 +737,11 @@ test("homepage cards require product-page configuration before adding exact-pric
     .getByRole("button", { name: `Add ${product.name} to cart`, exact: true })
     .click();
   await expect(page).toHaveURL(
-    new RegExp(`/products/${product.slug}/#configurations$`),
+    new RegExp(productPath(product.slug) + `#configurations$`),
   );
   await page.goto("/cart/");
   await expect(page.locator(".cart-line")).toHaveCount(0);
-  await page.goto(`/products/${product.slug}/#configurations`);
+  await page.goto(productPath(product.slug) + `#configurations`);
   const variation = product.variations[3];
   await page.getByRole("radio", { name: variation.name, exact: true }).check();
   await expect(page.locator(".detail-price strong")).toHaveText(
@@ -755,7 +762,9 @@ test("homepage cards require product-page configuration before adding exact-pric
   await quoteCard
     .getByRole("button", { name: `Add ${unpriced.name} to cart`, exact: true })
     .click();
-  await expect(page).toHaveURL(/\/products\/cloud-hosting\/#configurations$/);
+  await expect(page).toHaveURL(
+    /\/products\/buy-cloud-hosting-plans\/#configurations$/,
+  );
   await page
     .getByRole("radio", { name: "Application hosting", exact: true })
     .check();
@@ -809,10 +818,14 @@ test("homepage factual proof, metrics, FAQ and provider navigation stay accurate
   await faq.locator("summary").click();
   await expect(faq).not.toHaveAttribute("open", "");
   await expect(
-    page.locator("#provider-reach a[href^='/providers/']"),
+    page.locator(
+      "#provider-reach a[href^='/providers/'], #provider-reach a[href='/compare-cloud-provider-pricing/']",
+    ),
   ).toHaveCount(14);
-  await page.locator("#provider-reach a[href='/providers/aws/']").click();
-  await expect(page).toHaveURL(/\/providers\/aws\/$/);
+  await page
+    .locator("#provider-reach a[href='/providers/buy-aws-cloud-services/']")
+    .click();
+  await expect(page).toHaveURL(/\/providers\/buy-aws-cloud-services\/$/);
 });
 
 test("homepage remains usable at 320px with full-width product actions", async ({
@@ -853,7 +866,7 @@ test("retired services disappear from discovery while approved equivalents remai
   expect(products).toHaveLength(20);
   for (const slug of retired)
     expect(products.some((p) => p.slug === slug)).toBe(false);
-  await page.goto("/catalog/", { waitUntil: "networkidle" });
+  await page.goto("/cloud-service-pricing/", { waitUntil: "networkidle" });
   await expect(page.locator(".product-card")).toHaveCount(20);
   for (const slug of retired)
     await expect(page.locator(`a[href='/products/${slug}/']`)).toHaveCount(0);
@@ -889,7 +902,7 @@ test("retired services disappear from discovery while approved equivalents remai
     dialog.getByRole("link", { name: /AWS vCPU Accounts/ }),
   ).toHaveCount(1);
   const xml = await (await request.get("/sitemap.xml")).text();
-  for (const slug of retired) expect(xml).not.toContain(`/products/${slug}/`);
+  for (const slug of retired) expect(xml).not.toContain(productPath(slug));
   expect((await request.get("/products/gpu-infrastructure/")).status()).toBe(
     404,
   );
@@ -912,7 +925,7 @@ test("retired aliases reach approved replacements with and without JavaScript", 
       page.on("pageerror", (e) => errors.push(e.message));
       for (const [old, replacement] of Object.entries(redirects)) {
         await page.goto(`${baseURL}/products/${old}/`);
-        await expect(page).toHaveURL(`${baseURL}/products/${replacement}/`);
+        await expect(page).toHaveURL(`${baseURL}${productPath(replacement)}`);
         await expect(page.locator("h1")).toHaveText(
           products.find((p) => p.slug === replacement)!.name,
         );
@@ -967,7 +980,9 @@ test("persisted retired cart and comparison entries are discarded without changi
     .toEqual([
       { slug: "aws-vcpu-accounts", variation: "option-04", quantity: 2 },
     ]);
-  await page.goto("/compare/", { waitUntil: "networkidle" });
+  await page.goto("/compare-cloud-service-prices/", {
+    waitUntil: "networkidle",
+  });
   await expect(page.locator(".comparison-table")).toContainText(
     "AWS vCPU Accounts",
   );

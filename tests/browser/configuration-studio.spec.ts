@@ -1,3 +1,5 @@
+import seoDatabase from "../../data/seo-keywords.json" with { type: "json" };
+import { productPath } from "../../lib/routes.mjs";
 import { test as base, expect } from "@playwright/test";
 import { products } from "../../lib/catalog";
 import { formatUSD } from "../../lib/pricing";
@@ -33,7 +35,7 @@ for (const [width, columns] of [
     page,
   }) => {
     await page.setViewportSize({ width, height: 900 });
-    await page.goto("/products/aws-bedrock-ai-accounts/", {
+    await page.goto("/products/buy-aws-bedrock-api-setup/", {
       waitUntil: "networkidle",
     });
     const grid = page.getByTestId("configuration-grid");
@@ -61,8 +63,10 @@ test("all catalog configurations retain prices, names and IDs on studio pages", 
 }) => {
   test.setTimeout(90000);
   for (const product of products) {
-    await page.goto(`/products/${product.slug}/`, { waitUntil: "networkidle" });
-    await expect(page.locator("h1")).toHaveText(product.name);
+    await page.goto(productPath(product.slug), { waitUntil: "networkidle" });
+    await expect(page.locator("h1")).toHaveText(
+      seoDatabase.pages.find((p) => p.url === productPath(product.slug))!.h1,
+    );
     const radios = page.getByRole("radio");
     await expect(radios).toHaveCount(product.variations.length);
     for (const variation of product.variations) {
@@ -107,7 +111,7 @@ test("keyboard selection, table, FAQ, and sticky request summary remain accessib
   page,
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/products/aws-vcpu-accounts/", { waitUntil: "networkidle" });
+  await page.goto("/products/buy-aws-ec2-setup/", { waitUntil: "networkidle" });
   const first = page.getByRole("radio", {
     name: "AWS Free Trial accounts",
     exact: true,
@@ -162,7 +166,7 @@ test("product facts, prices and FAQs are server rendered without JavaScript", as
     baseURL,
   });
   const page = await context.newPage();
-  await page.goto("/products/azure-accounts/");
+  await page.goto("/products/buy-azure-account-setup/");
   await expect(page.locator("h1")).toHaveText("Azure Accounts");
   await expect(page.getByRole("radio")).toHaveCount(4);
   await expect(page.getByTestId("configuration-grid")).toContainText("$7,550");
@@ -181,7 +185,7 @@ test("reduced-motion studio supports selection and product navigation without st
   page,
 }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await page.goto("/products/aws-vcpu-accounts/");
+  await page.goto("/products/buy-aws-ec2-setup/");
   await page
     .getByRole("radio", { name: "AWS 1920vCPUs accounts", exact: true })
     .check();

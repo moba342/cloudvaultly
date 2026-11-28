@@ -8,9 +8,9 @@ Duplicate primary assignments: 0. Duplicate titles: 0. Duplicate descriptions: 0
 
 No duplicate primary assignments is a static collision check; actual search cannibalization requires Search Console query and landing-page data.
 
-Buy-now and for-sale terms deferred: no verified provider authorization, inventory or payment integration.
+Purchase-oriented inquiry copy is active for existing service scopes. 31 setup/integration drafts await scope confirmation; real purchases still require authorization, inventory and connected payments.
 
-Master-list keywords integrated in page metadata and introductory copy; catalog identities, prices, specifications and variation descriptions are preserved.
+Active keyword strategies cover all 41 canonical pages. Supplied copy is active on 10 scope-compatible pages; 31 commercial drafts remain held separately. Catalog identities, prices, specifications and variation descriptions are preserved.
 
 See [audit.json](audit.json) for every URL, keyword, previous title, updated metadata, H1, structured-data presence and missing terms.
 

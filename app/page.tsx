@@ -10,13 +10,13 @@ export default function Page() {
       {
         "@type": "Organization",
         "@id": `${origin}/#organization`,
-        name: "Saphry",
+        name: "CloudVaultly",
         url: origin,
       },
       {
         "@type": "WebSite",
         "@id": `${origin}/#website`,
-        name: "Saphry",
+        name: "CloudVaultly",
         url: origin,
         publisher: { "@id": `${origin}/#organization` },
       },

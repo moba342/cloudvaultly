@@ -1,0 +1,1771 @@
+{
+  "pages": [
+    {
+      "type": "Core",
+      "page": "Buy Cloud Computing Services for Your Projects",
+      "old": "/",
+      "url": "/",
+      "primary": "buy cloud computing services",
+      "secondary": [
+        "order cloud infrastructure services",
+        "buy cloud services online",
+        "purchase cloud infrastructure",
+        "cloud services marketplace pricing",
+        "cloud computing services quote"
+      ],
+      "title": "Buy Cloud Computing Services | CloudVaultly",
+      "description": "Explore cloud computing, hosting and AI integration services. Compare configurations across providers and prepare a purchase inquiry based on your workload.",
+      "h1": "Buy Cloud Computing Services for Your Projects",
+      "intro": "Explore services for your own cloud environment. Review compute, AI and hosting options, compare listed prices, and confirm the service scope before committing.",
+      "h2": "Cloud infrastructure service options; Compare pricing and configurations; Prepare your purchase inquiry",
+      "sections": {
+        "Cloud infrastructure service options": "Select compute, application hosting or AI integration based on your project rather than a platform name alone.",
+        "Compare pricing and configurations": "Open the catalog for listed USD prices and distinguish one-time service fees from ongoing provider charges.",
+        "Prepare your purchase inquiry": "Shortlist the configuration, describe your workload and confirm the final scope before purchase."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "Keep",
+      "cta": "Review configurations",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Homepage"
+    },
+    {
+      "type": "Core",
+      "page": "Cloud Service Pricing and Product Catalog",
+      "old": "/catalog/",
+      "url": "/cloud-service-pricing/",
+      "primary": "cloud service pricing",
+      "secondary": [
+        "compare cloud service packages",
+        "cloud service catalog prices",
+        "purchase cloud service configurations",
+        "order cloud service packages",
+        "cloud configuration quote"
+      ],
+      "title": "Cloud Service Pricing & Product Catalog | CloudVaultly",
+      "description": "Browse cloud service packages, compare listed configuration prices and review technical requirements before preparing a purchase inquiry with CloudVaultly.",
+      "h1": "Cloud Service Pricing and Product Catalog",
+      "intro": "Find the service category that fits your project, open its configuration details, and review listed service fees separately from provider usage charges.",
+      "h2": "Browse service packages; Compare configuration pricing; Select a service for your project",
+      "sections": {
+        "Browse service packages": "Filter the catalog by platform and open the product detail to see its configuration options.",
+        "Compare configuration pricing": "Compare listed configuration prices on the same basis; quote-only services need an individual scope.",
+        "Select a service for your project": "Save your chosen configurations in the request cart and review the technical requirements before contacting the seller."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Core",
+      "page": "Shop Cloud Services by Category",
+      "old": "/categories/",
+      "url": "/shop-cloud-services-by-category/",
+      "primary": "shop cloud services by category",
+      "secondary": [
+        "buy compute services",
+        "buy AI integration services",
+        "purchase infrastructure services",
+        "shop cloud service packages",
+        "cloud service category pricing"
+      ],
+      "title": "Shop Cloud Services by Category | CloudVaultly",
+      "description": "Browse compute, hosting, AI and cloud consulting categories. Compare service options and open individual configurations to review pricing and scope.",
+      "h1": "Shop Cloud Services by Category",
+      "intro": "Start with your workload rather than a provider name. Browse categories for the right type of setup, integration or consulting service before comparing plans.",
+      "h2": "Compute and hosting services; AI integration options; Cloud consulting packages",
+      "sections": {
+        "Compute and hosting services": "Browse infrastructure by platform and identify the category that matches your application.",
+        "AI integration options": "For AI projects, compare model integration requirements with the compute and hosting needs of your application.",
+        "Cloud consulting packages": "Open the relevant product page for details, or compare selected configurations before preparing a request."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Core",
+      "page": "Compare Cloud Provider Pricing",
+      "old": "/providers/",
+      "url": "/compare-cloud-provider-pricing/",
+      "primary": "compare cloud provider pricing",
+      "secondary": [
+        "shop cloud services by provider",
+        "cloud platform service prices",
+        "cloud provider service quotes",
+        "compare cloud platform offers",
+        "purchase cloud platform services"
+      ],
+      "title": "Compare Cloud Provider Pricing & Services | CloudVaultly",
+      "description": "Explore cloud platforms and compare their listed service options, pricing and requirements. Select a provider to review configurations before purchase.",
+      "h1": "Compare Cloud Provider Pricing",
+      "intro": "Choose the platform your team already uses or compare options for a new project. Each provider listing links to relevant services and their configuration details.",
+      "h2": "Browse supported cloud providers; Compare platform service pricing; Find a suitable service",
+      "sections": {
+        "Browse supported cloud providers": "Start with the provider that supports your application stack or existing cloud environment.",
+        "Compare platform service pricing": "Review the platform-specific service fees and the provider\u2019s own usage charges separately.",
+        "Find a suitable service": "Follow the provider listing to the individual product page where configurations and scope are described."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Core",
+      "page": "Compare Cloud Service Prices",
+      "old": "/compare/",
+      "url": "/compare-cloud-service-prices/",
+      "primary": "compare cloud service prices",
+      "secondary": [
+        "compare cloud service quotes",
+        "compare cloud setup costs",
+        "cloud infrastructure price comparison",
+        "compare cloud configuration offers",
+        "compare cloud deployment pricing"
+      ],
+      "title": "Compare Cloud Service Prices & Specifications | CloudVaultly",
+      "description": "Compare selected cloud configurations side by side, including listed service fees and technical requirements, before making a purchase decision.",
+      "h1": "Compare Cloud Service Prices",
+      "intro": "Compare the options you are considering on the same basis. Review the setup scope, technical fit and quoted fee separately from recurring usage.",
+      "h2": "Compare selected configurations; Review service cost differences; Choose the right service scope",
+      "sections": {
+        "Compare selected configurations": "Add up to three listed services to the comparison view.",
+        "Review service cost differences": "Review capacity, platform, requirements and listed service fees together; missing values are not confirmed capabilities.",
+        "Choose the right service scope": "Open the preferred product and check its configuration details before preparing the purchase request."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Core",
+      "page": "Cloud Service Buying Guide",
+      "old": "/guides/",
+      "url": "/cloud-service-buying-guide/",
+      "primary": "cloud service buying guide",
+      "secondary": [
+        "cloud purchase planning",
+        "cloud service purchase checklist",
+        "cloud service quote comparison guide",
+        "cloud hosting buying checklist",
+        "cloud setup purchase guide"
+      ],
+      "title": "Cloud Service Buying Guide | CloudVaultly",
+      "description": "Plan your cloud service purchase with practical guidance on comparing quotes, ownership, usage charges and configuration requirements before committing.",
+      "h1": "Cloud Service Buying Guide",
+      "intro": "Use these guides to prepare a realistic cloud purchasing decision. Check ownership, provider eligibility, ongoing usage costs and the deliverables included in a service quote.",
+      "h2": "Before purchasing a cloud service; Compare quotes and ownership terms; Understand recurring usage charges",
+      "sections": {
+        "Before purchasing a cloud service": "Define your workload, region, budget and ownership requirements before selecting a service.",
+        "Compare quotes and ownership terms": "Ask for a written scope that separates service fees, eligible credits, taxes and ongoing provider charges.",
+        "Understand recurring usage charges": "Keep credentials out of your request and confirm the delivery method before payment."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Product",
+      "page": "AWS EC2 Setup Service and vCPU Options",
+      "old": "/products/aws-vcpu-accounts/",
+      "url": "/products/buy-aws-ec2-setup/",
+      "primary": "buy AWS EC2 setup services",
+      "secondary": [
+        "order AWS compute setup",
+        "AWS vCPU setup pricing",
+        "purchase EC2 deployment assistance",
+        "AWS instance setup quote",
+        "hire AWS compute consultant"
+      ],
+      "title": "Buy AWS EC2 Setup Services & vCPU Pricing | CloudVaultly",
+      "description": "Compare AWS compute configurations and request EC2 setup assistance for your own account. Review capacity, regional quotas and service pricing before committing.",
+      "h1": "Buy AWS EC2 setup services",
+      "intro": "Choose an AWS EC2 configuration around your workload, region and instance requirements. Review the service fee separately from AWS usage charges, and confirm applicable vCPU quotas before selecting a configuration.",
+      "h2": "AWS compute configuration comparison; EC2 capacity and regional quota requirements; Setup pricing and service scope",
+      "sections": {
+        "AWS compute configuration comparison": "Compare compute options against your expected CPU demand, memory and regional instance availability.",
+        "EC2 capacity and regional quota requirements": "Check the service quota for the intended instance family; a configuration label does not establish approved capacity.",
+        "Setup pricing and service scope": "Ask for a setup quote that distinguishes configuration work from EC2 usage, storage and data transfer charges."
+      },
+      "variants": [
+        {
+          "label": "Free trial",
+          "keyword": "AWS free trial eligibility assistance pricing"
+        },
+        {
+          "label": "8 vCPU",
+          "keyword": "AWS 8 vCPU compute setup pricing"
+        },
+        {
+          "label": "32 vCPU",
+          "keyword": "AWS 32 vCPU compute setup pricing"
+        },
+        {
+          "label": "64 vCPU",
+          "keyword": "AWS 64 vCPU compute setup pricing"
+        },
+        {
+          "label": "128 vCPU",
+          "keyword": "AWS 128 vCPU compute setup pricing"
+        },
+        {
+          "label": "256 vCPU",
+          "keyword": "AWS 256 vCPU capacity planning pricing"
+        },
+        {
+          "label": "512 vCPU",
+          "keyword": "AWS 512 vCPU capacity planning pricing"
+        },
+        {
+          "label": "640 vCPU",
+          "keyword": "AWS 640 vCPU capacity planning pricing"
+        },
+        {
+          "label": "1920 vCPU",
+          "keyword": "AWS 1920 vCPU capacity planning pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "AWS account setup; AWS compute"
+    },
+    {
+      "type": "Product",
+      "page": "AWS Credit Consulting for Eligible Businesses",
+      "old": "/products/aws-credit-accounts/",
+      "url": "/products/buy-aws-credit-consulting/",
+      "primary": "buy AWS credit consulting services",
+      "secondary": [
+        "hire AWS Activate credit consultant",
+        "AWS startup credit consulting pricing",
+        "order AWS credit eligibility review",
+        "purchase AWS cloud cost consulting",
+        "AWS credit application assistance quote"
+      ],
+      "title": "Buy AWS Credit Consulting Services | CloudVaultly",
+      "description": "Explore AWS credit consulting for eligible businesses. Review program criteria, application requirements and consulting fees before requesting a tailored scope.",
+      "h1": "Buy AWS credit consulting services",
+      "intro": "AWS credit programs have different eligibility and usage conditions. Compare consulting scopes to prepare an application and forecast cloud spending for your own business; awards remain at the provider\u2019s discretion.",
+      "h2": "AWS credit program options; Eligibility and application preparation; Consulting fees versus cloud credits",
+      "sections": {
+        "AWS credit program options": "Compare credit-program guidance by the business stage and intended AWS workload.",
+        "Eligibility and application preparation": "Prepare accurate eligibility information and budget forecasts before applying through the provider.",
+        "Consulting fees versus cloud credits": "The service fee covers only the agreed consulting scope; the provider determines credit awards and restrictions."
+      },
+      "variants": [
+        {
+          "label": "5K",
+          "keyword": "AWS $5K credit eligibility consulting pricing"
+        },
+        {
+          "label": "10K",
+          "keyword": "AWS $10K credit eligibility consulting pricing"
+        },
+        {
+          "label": "25K",
+          "keyword": "AWS $25K credit eligibility consulting pricing"
+        },
+        {
+          "label": "100K",
+          "keyword": "AWS $100K credit eligibility consulting pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "AWS credit consulting"
+    },
+    {
+      "type": "Product",
+      "page": "AWS Bedrock API Setup and Integration Services",
+      "old": "/products/aws-bedrock-ai-accounts/",
+      "url": "/products/buy-aws-bedrock-api-setup/",
+      "primary": "buy AWS Bedrock API setup services",
+      "secondary": [
+        "order Amazon Bedrock integration",
+        "AWS Bedrock API setup pricing",
+        "purchase Bedrock AI deployment services",
+        "hire Bedrock integration consultant",
+        "Amazon Bedrock integration quote"
+      ],
+      "title": "Buy AWS Bedrock API Setup & Integration | CloudVaultly",
+      "description": "Compare Amazon Bedrock integration options for your application. Request help with model availability, request quotas, token capacity and AWS billing requirements.",
+      "h1": "Buy AWS Bedrock API setup services",
+      "intro": "Plan an Amazon Bedrock integration around the model, AWS region and expected inference volume. Review access requirements and quota approvals before designing production workloads or committing to service fees.",
+      "h2": "Bedrock integration configurations; Model and regional access requirements; API pricing and quota planning",
+      "sections": {
+        "Bedrock integration configurations": "Identify the foundation model, AWS region and inference volume that your application requires.",
+        "Model and regional access requirements": "Review model access and applicable service quotas directly with the provider; throughput is not guaranteed.",
+        "API pricing and quota planning": "Separate integration work from token consumption and other AWS costs when comparing quotes."
+      },
+      "variants": [
+        {
+          "label": "32 vCPU / 10 RPM",
+          "keyword": "AWS Bedrock low-volume API setup pricing"
+        },
+        {
+          "label": "32 vCPU / 50 RPM",
+          "keyword": "AWS Bedrock API throughput planning pricing"
+        },
+        {
+          "label": "256 vCPU / listed 10K RPM",
+          "keyword": "AWS Bedrock inference capacity consulting pricing"
+        },
+        {
+          "label": "512 vCPU / high TPM",
+          "keyword": "AWS Bedrock token capacity planning pricing"
+        },
+        {
+          "label": "640 vCPU / high TPM",
+          "keyword": "AWS Bedrock production workload planning pricing"
+        },
+        {
+          "label": "1920 vCPU / high TPM",
+          "keyword": "AWS Bedrock enterprise integration planning pricing"
+        },
+        {
+          "label": "5K credits",
+          "keyword": "AWS Bedrock integration and $5K credit eligibility pricing"
+        },
+        {
+          "label": "10K credits",
+          "keyword": "AWS Bedrock integration and $10K credit eligibility pricing"
+        },
+        {
+          "label": "25K credits",
+          "keyword": "AWS Bedrock integration and $25K credit eligibility pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "AWS Bedrock; Claude API"
+    },
+    {
+      "type": "Product",
+      "page": "Microsoft Azure Account Setup Service",
+      "old": "/products/azure-accounts/",
+      "url": "/products/buy-azure-account-setup/",
+      "primary": "buy Azure account setup services",
+      "secondary": [
+        "order Microsoft Azure subscription setup",
+        "Azure billing setup pricing",
+        "purchase Azure onboarding services",
+        "hire Azure setup consultant",
+        "Azure account setup quote"
+      ],
+      "title": "Buy Azure Account Setup Services | CloudVaultly",
+      "description": "Compare Azure subscription setup options, billing requirements and credit eligibility. Request a scoped service for your own Microsoft Azure environment.",
+      "h1": "Buy Azure account setup services",
+      "intro": "Evaluate Azure subscription options based on your application, billing preferences and deployment region. Trial and credit programs depend on eligibility; paid cloud usage is billed separately by the provider.",
+      "h2": "Azure subscription options; Billing and eligibility requirements; Azure setup pricing",
+      "sections": {
+        "Azure subscription options": "Choose the Azure subscription and billing approach that matches your organization.",
+        "Billing and eligibility requirements": "Check eligibility for any trial or promotional program and use your own account ownership details.",
+        "Azure setup pricing": "Confirm onboarding deliverables, access roles and the setup fee before purchasing assistance."
+      },
+      "variants": [
+        {
+          "label": "Free trial / $200",
+          "keyword": "Azure $200 trial eligibility assistance pricing"
+        },
+        {
+          "label": "Pay as you go",
+          "keyword": "Azure pay as you go setup service pricing"
+        },
+        {
+          "label": "5K credits",
+          "keyword": "Azure $5K credit consulting pricing"
+        },
+        {
+          "label": "10K credits / AI",
+          "keyword": "Azure $10K credit and AI eligibility review pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Azure account setup; Azure credit consulting"
+    },
+    {
+      "type": "Product",
+      "page": "Azure OpenAI Integration Service",
+      "old": "/products/azure-gpt-ai-accounts/",
+      "url": "/products/buy-azure-openai-integration/",
+      "primary": "buy Azure OpenAI integration services",
+      "secondary": [
+        "order Azure OpenAI API setup",
+        "Azure AI integration pricing",
+        "purchase Azure AI deployment assistance",
+        "hire Azure OpenAI consultant",
+        "Azure GPT integration quote"
+      ],
+      "title": "Buy Azure OpenAI Integration Services | CloudVaultly",
+      "description": "Plan Azure AI integration with model deployment, token capacity and billing considerations. Compare consulting options and request an implementation scope.",
+      "h1": "Buy Azure OpenAI integration services",
+      "intro": "Define the model, deployment type and token demand for your Azure AI workload. A scoped integration review can clarify regional availability, quota approvals and the cost of running your application.",
+      "h2": "Azure AI deployment options; Token capacity and model availability; Integration fees and usage costs",
+      "sections": {
+        "Azure AI deployment options": "Select a deployment type based on your application\u2019s model and latency needs.",
+        "Token capacity and model availability": "Review regional model availability, token capacity and provider-approved quotas before estimating throughput.",
+        "Integration fees and usage costs": "Request a quote for integration work; model usage and cloud resources are billed separately."
+      },
+      "variants": [
+        {
+          "label": "5K credits",
+          "keyword": "Azure AI $5K credit eligibility review pricing"
+        },
+        {
+          "label": "10K credits",
+          "keyword": "Azure AI $10K credit eligibility review pricing"
+        },
+        {
+          "label": "25K credits",
+          "keyword": "Azure AI $25K credit eligibility review pricing"
+        },
+        {
+          "label": "100K credits",
+          "keyword": "Azure AI $100K credit eligibility review pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Azure OpenAI"
+    },
+    {
+      "type": "Product",
+      "page": "DigitalOcean Droplet Setup Service",
+      "old": "/products/digital-ocean-accounts/",
+      "url": "/products/buy-digitalocean-droplet-setup/",
+      "primary": "buy DigitalOcean Droplet setup services",
+      "secondary": [
+        "order DigitalOcean Droplet deployment",
+        "DigitalOcean VPS setup pricing",
+        "purchase DigitalOcean deployment services",
+        "hire DigitalOcean infrastructure consultant",
+        "DigitalOcean server setup quote"
+      ],
+      "title": "Buy DigitalOcean Droplet Setup Services | CloudVaultly",
+      "description": "Compare DigitalOcean deployment options for your applications. Request Droplet setup assistance, sizing guidance and a review of infrastructure costs.",
+      "h1": "Buy DigitalOcean Droplet setup services",
+      "intro": "Choose a Droplet deployment plan by application requirements, storage needs and expected traffic. Confirm applicable resource limits and acceptable-use requirements before deployment.",
+      "h2": "Droplet sizing and deployment options; Network and resource requirements; DigitalOcean setup costs",
+      "sections": {
+        "Droplet sizing and deployment options": "Size your Droplet deployment for the application, storage and expected traffic.",
+        "Network and resource requirements": "Review backup, networking and scaling requirements before selecting the service.",
+        "DigitalOcean setup costs": "Compare setup fees separately from DigitalOcean resource charges and any recurring operating costs."
+      },
+      "variants": [
+        {
+          "label": "3 Droplets trial",
+          "keyword": "DigitalOcean small deployment planning pricing"
+        },
+        {
+          "label": "10 Droplets trial",
+          "keyword": "DigitalOcean multi-Droplet deployment planning pricing"
+        },
+        {
+          "label": "200 Droplets catalog option",
+          "keyword": "DigitalOcean infrastructure scaling consultation pricing"
+        },
+        {
+          "label": "500 Droplets catalog option",
+          "keyword": "DigitalOcean fleet capacity planning pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "DigitalOcean"
+    },
+    {
+      "type": "Product",
+      "page": "Google Cloud Account Setup Service",
+      "old": "/products/google-cloud-accounts/",
+      "url": "/products/buy-google-cloud-account-setup/",
+      "primary": "buy Google Cloud account setup services",
+      "secondary": [
+        "order GCP project setup",
+        "Google Cloud billing setup pricing",
+        "purchase GCP onboarding services",
+        "hire Google Cloud setup consultant",
+        "Google Cloud account setup quote"
+      ],
+      "title": "Buy Google Cloud Account Setup Services | CloudVaultly",
+      "description": "Explore Google Cloud project and billing setup services. Compare trial eligibility, paid billing requirements and credit program guidance for your own organization.",
+      "h1": "Buy Google Cloud account setup services",
+      "intro": "Prepare your Google Cloud environment by defining projects, billing ownership, access roles and spending controls. Credit eligibility and awards must be verified with Google Cloud before planning around them.",
+      "h2": "Google Cloud billing options; Trial and credit eligibility; Project setup and cost controls",
+      "sections": {
+        "Google Cloud billing options": "Organize Google Cloud projects, billing ownership and access roles for your application.",
+        "Trial and credit eligibility": "Check eligibility for credits directly with the provider before including awards in your budget.",
+        "Project setup and cost controls": "Ask for a scoped quote covering the agreed project setup and spending controls."
+      },
+      "variants": [
+        {
+          "label": "Free trial $300",
+          "keyword": "GCP $300 trial eligibility assistance pricing"
+        },
+        {
+          "label": "Paid $300",
+          "keyword": "GCP paid billing and credit review pricing"
+        },
+        {
+          "label": "2K",
+          "keyword": "GCP $2K credit eligibility consulting pricing"
+        },
+        {
+          "label": "5K",
+          "keyword": "GCP $5K credit eligibility consulting pricing"
+        },
+        {
+          "label": "10K",
+          "keyword": "GCP $10K credit eligibility consulting pricing"
+        },
+        {
+          "label": "25K",
+          "keyword": "GCP $25K credit eligibility consulting pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Google Cloud setup; Google Cloud credit consulting"
+    },
+    {
+      "type": "Product",
+      "page": "Google Vertex AI and Gemini API Setup Service",
+      "old": "/products/gcp-gemini-ai-accounts/",
+      "url": "/products/buy-vertex-ai-integration/",
+      "primary": "buy Vertex AI integration services",
+      "secondary": [
+        "order Gemini API integration",
+        "Vertex AI setup pricing",
+        "purchase Google Cloud AI deployment assistance",
+        "hire Vertex AI consultant",
+        "Gemini API setup quote"
+      ],
+      "title": "Buy Vertex AI & Gemini API Integration | CloudVaultly",
+      "description": "Plan a Google Cloud AI integration with Vertex AI and Gemini. Review project billing, model access requirements and workload costs before requesting a quote.",
+      "h1": "Buy Vertex AI integration services",
+      "intro": "Start with your application\u2019s model, region, latency and token requirements. A Vertex AI integration review helps distinguish confirmed model access from quota requests and anticipated cloud costs.",
+      "h2": "Vertex AI integration options; Gemini model availability and quotas; AI project billing and credit eligibility",
+      "sections": {
+        "Vertex AI integration options": "Identify the Gemini model and integration approach required by your application.",
+        "Gemini model availability and quotas": "Check regional model support and provider-approved quotas before estimating token consumption.",
+        "AI project billing and credit eligibility": "Review project billing, integration fees and eligibility conditions independently."
+      },
+      "variants": [
+        {
+          "label": "2K credits",
+          "keyword": "Vertex AI $2K credit eligibility review pricing"
+        },
+        {
+          "label": "5K credits",
+          "keyword": "Vertex AI $5K credit eligibility review pricing"
+        },
+        {
+          "label": "10K credits",
+          "keyword": "Vertex AI $10K credit eligibility review pricing"
+        },
+        {
+          "label": "25K credits",
+          "keyword": "Vertex AI $25K credit eligibility review pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Vertex AI; Gemini API"
+    },
+    {
+      "type": "Product",
+      "page": "Hetzner Cloud Server Setup",
+      "old": "/products/hetzner-accounts/",
+      "url": "/products/buy-hetzner-server-setup/",
+      "primary": "buy Hetzner server setup services",
+      "secondary": [
+        "order Hetzner server deployment",
+        "Hetzner VPS setup pricing",
+        "purchase Hetzner configuration services",
+        "hire Hetzner infrastructure consultant",
+        "Hetzner server setup quote"
+      ],
+      "title": "Buy Hetzner Server Setup Services | CloudVaultly",
+      "description": "Compare Hetzner Cloud deployment options and request server setup assistance. Review workload sizing, applicable account requirements and project costs.",
+      "h1": "Buy Hetzner server setup services",
+      "intro": "Plan a Hetzner Cloud deployment by server size, region, storage and network requirements. Review provider-approved resource limits and the total cost of operating the environment.",
+      "h2": "Hetzner deployment options; Server sizing and capacity; Setup service pricing",
+      "sections": {
+        "Hetzner deployment options": "Choose server size and region based on application demand and storage requirements.",
+        "Server sizing and capacity": "Check resource capacity and backup needs before planning a multi-server deployment.",
+        "Setup service pricing": "Compare the setup fee against recurring server and storage charges."
+      },
+      "variants": [
+        {
+          "label": "Trial catalog option",
+          "keyword": "Hetzner account eligibility review pricing"
+        },
+        {
+          "label": "50 servers catalog option",
+          "keyword": "Hetzner server fleet planning pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Hetzner"
+    },
+    {
+      "type": "Product",
+      "page": "Kamatera Cloud Setup Service",
+      "old": "/products/kamatera-accounts/",
+      "url": "/products/buy-kamatera-cloud-setup/",
+      "primary": "buy Kamatera cloud setup services",
+      "secondary": [
+        "order Kamatera server setup",
+        "Kamatera VPS deployment pricing",
+        "purchase Kamatera configuration services",
+        "hire Kamatera cloud consultant",
+        "Kamatera server setup quote"
+      ],
+      "title": "Buy Kamatera Cloud Setup Services | CloudVaultly",
+      "description": "Explore Kamatera cloud server setup for your workload. Request assistance with server sizing, billing, network configuration and service pricing.",
+      "h1": "Buy Kamatera cloud setup services",
+      "intro": "Choose a Kamatera deployment based on CPU, memory, storage and network needs. Confirm the provider\u2019s account and network policies before launching workloads.",
+      "h2": "Kamatera server options; Network requirements and approved use; Configuration pricing",
+      "sections": {
+        "Kamatera server options": "Specify CPU, memory and storage needs for your cloud workload.",
+        "Network requirements and approved use": "Review permitted network usage and service requirements before deployment.",
+        "Configuration pricing": "Request a configuration quote based on your application and operating environment."
+      },
+      "variants": [
+        {
+          "label": "Trial catalog option",
+          "keyword": "Kamatera trial eligibility assistance pricing"
+        },
+        {
+          "label": "Network catalog option",
+          "keyword": "Kamatera network configuration consultation pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Kamatera"
+    },
+    {
+      "type": "Product",
+      "page": "Linode Cloud Setup Service",
+      "old": "/products/linode-accounts/",
+      "url": "/products/buy-linode-cloud-setup/",
+      "primary": "buy Linode cloud setup services",
+      "secondary": [
+        "order Linode server deployment",
+        "Linode VPS setup pricing",
+        "purchase Akamai cloud setup services",
+        "hire Linode cloud consultant",
+        "Linode server setup quote"
+      ],
+      "title": "Buy Linode Cloud Setup Services | CloudVaultly",
+      "description": "Compare Linode cloud deployment options for applications and infrastructure. Review server sizing, networking requirements and setup fees before requesting service.",
+      "h1": "Buy Linode cloud setup services",
+      "intro": "Plan an Akamai Cloud deployment around compute, storage and legitimate network requirements. Resource allocation and permitted usage must be confirmed with the provider.",
+      "h2": "Linode compute options; Network and IP planning; Setup fees and usage charges",
+      "sections": {
+        "Linode compute options": "Identify instance size, storage and application deployment needs.",
+        "Network and IP planning": "Review legitimate network requirements and provider-approved resource allocation.",
+        "Setup fees and usage charges": "Compare deployment fees separately from ongoing Akamai Cloud usage."
+      },
+      "variants": [
+        {
+          "label": "Trial catalog option",
+          "keyword": "Linode trial eligibility assistance pricing"
+        },
+        {
+          "label": "10 IP catalog option",
+          "keyword": "Linode network requirements review pricing"
+        },
+        {
+          "label": "50 IP catalog option",
+          "keyword": "Linode infrastructure network planning pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Linode"
+    },
+    {
+      "type": "Product",
+      "page": "Oracle Cloud Infrastructure Setup Service",
+      "old": "/products/oracle-cloud-accounts/",
+      "url": "/products/buy-oracle-cloud-setup/",
+      "primary": "buy Oracle Cloud setup services",
+      "secondary": [
+        "order OCI tenancy setup",
+        "Oracle Cloud billing setup pricing",
+        "purchase OCI deployment assistance",
+        "hire Oracle Cloud consultant",
+        "OCI setup quote"
+      ],
+      "title": "Buy Oracle Cloud Setup Services | CloudVaultly",
+      "description": "Compare Oracle Cloud setup options for your own organization. Review OCI billing, trial eligibility, resource requirements and deployment scope before purchase.",
+      "h1": "Buy Oracle Cloud setup services",
+      "intro": "Prepare your OCI tenancy with appropriate identity roles, compartments, billing controls and regional resources. Review trial eligibility separately from paid deployment options.",
+      "h2": "OCI setup options; Trial eligibility and paid billing; Deployment scope and fees",
+      "sections": {
+        "OCI setup options": "Plan OCI compartments, identity roles and the resources your project needs.",
+        "Trial eligibility and paid billing": "Verify trial eligibility or paid billing terms directly with Oracle.",
+        "Deployment scope and fees": "Confirm the tenancy setup deliverables and expected recurring costs before purchase."
+      },
+      "variants": [
+        {
+          "label": "Trial",
+          "keyword": "Oracle Cloud trial eligibility assistance pricing"
+        },
+        {
+          "label": "Pay as you go",
+          "keyword": "OCI paid billing setup service pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Oracle Cloud"
+    },
+    {
+      "type": "Product",
+      "page": "OVHcloud Compute Setup Service",
+      "old": "/products/ovhcloud-accounts/",
+      "url": "/products/buy-ovhcloud-compute-setup/",
+      "primary": "buy OVHcloud compute setup services",
+      "secondary": [
+        "order OVHcloud server deployment",
+        "OVHcloud compute setup pricing",
+        "purchase OVHcloud VPS configuration",
+        "hire OVHcloud infrastructure consultant",
+        "OVHcloud server setup quote"
+      ],
+      "title": "Buy OVHcloud Compute Setup Services | CloudVaultly",
+      "description": "Compare OVHcloud compute setup options and request workload sizing guidance. Review billing, resource availability and service scope before deployment.",
+      "h1": "Buy OVHcloud compute setup services",
+      "intro": "Evaluate OVHcloud compute requirements against your application and budget. Confirm region-specific capacity and applicable billing terms before selecting a deployment plan.",
+      "h2": "OVHcloud compute configurations; Resource availability and billing; Deployment pricing",
+      "sections": {
+        "OVHcloud compute configurations": "Compare compute needs with the application\u2019s CPU, memory and storage profile.",
+        "Resource availability and billing": "Check regional resource availability and provider billing requirements.",
+        "Deployment pricing": "Request an implementation quote based on the intended deployment rather than a guaranteed quota."
+      },
+      "variants": [
+        {
+          "label": "34 vCPU trial catalog option",
+          "keyword": "OVHcloud trial compute eligibility review pricing"
+        },
+        {
+          "label": "34 vCPU paid catalog option",
+          "keyword": "OVHcloud 34 vCPU capacity planning pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "OVHcloud"
+    },
+    {
+      "type": "Product",
+      "page": "Amazon SES Integration Service",
+      "old": "/products/amazon-ses-accounts/",
+      "url": "/products/buy-amazon-ses-integration/",
+      "primary": "buy Amazon SES integration services",
+      "secondary": [
+        "order Amazon SES email setup",
+        "Amazon SES integration pricing",
+        "purchase transactional email setup",
+        "hire Amazon SES consultant",
+        "AWS SES integration quote"
+      ],
+      "title": "Buy Amazon SES Integration Services | CloudVaultly",
+      "description": "Plan an Amazon SES integration for permission-based transactional email. Review domain authentication, sending requirements and service fees for your application.",
+      "h1": "Buy Amazon SES integration services",
+      "intro": "Prepare a legitimate transactional email integration with verified sender identities, consent where applicable, bounce handling and complaint monitoring. Production access and sending limits depend on AWS approval.",
+      "h2": "Transactional email integration; Sender authentication and compliance; SES integration scope and fees",
+      "sections": {
+        "Transactional email integration": "Plan transactional messages around verified sender identities and the application\u2019s requirements.",
+        "Sender authentication and compliance": "Use authentication, consent where applicable, bounce handling and complaint monitoring.",
+        "SES integration scope and fees": "Confirm integration scope and AWS usage costs; production access and sending limits remain provider decisions."
+      },
+      "variants": [
+        {
+          "label": "Configuration 01",
+          "keyword": "Amazon SES transactional email setup consultation pricing"
+        },
+        {
+          "label": "Configuration 02",
+          "keyword": "Amazon SES regional architecture review pricing"
+        },
+        {
+          "label": "Configuration 03",
+          "keyword": "Amazon SES application email integration planning pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Amazon SES"
+    },
+    {
+      "type": "Product",
+      "page": "UpCloud Server Setup Service",
+      "old": "/products/upcloud-accounts/",
+      "url": "/products/buy-upcloud-server-setup/",
+      "primary": "buy UpCloud server setup services",
+      "secondary": [
+        "order UpCloud server deployment",
+        "UpCloud VPS setup pricing",
+        "purchase UpCloud configuration services",
+        "hire UpCloud infrastructure consultant",
+        "UpCloud server setup quote"
+      ],
+      "title": "Buy UpCloud Server Setup Services | CloudVaultly",
+      "description": "Explore UpCloud server deployment and billing options. Request a scoped setup service covering compute sizing, storage requirements and project costs.",
+      "h1": "Buy UpCloud server setup services",
+      "intro": "Define your UpCloud server workload, storage and backup needs before choosing a deployment. Compare trial eligibility with paid billing and clarify what the setup fee includes.",
+      "h2": "UpCloud deployment options; Trial and paid billing requirements; Server setup pricing",
+      "sections": {
+        "UpCloud deployment options": "Define your server, storage and backup requirements before choosing an option.",
+        "Trial and paid billing requirements": "Check trial eligibility and the recurring billing model directly with UpCloud.",
+        "Server setup pricing": "Compare the setup fee with the ongoing cost of operating your environment."
+      },
+      "variants": [
+        {
+          "label": "Trial",
+          "keyword": "UpCloud trial eligibility assistance pricing"
+        },
+        {
+          "label": "Paid",
+          "keyword": "UpCloud paid cloud setup service pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "UpCloud"
+    },
+    {
+      "type": "Product",
+      "page": "IBM Cloud Setup Service",
+      "old": "/products/ibm-cloud-accounts/",
+      "url": "/products/buy-ibm-cloud-setup/",
+      "primary": "buy IBM Cloud setup services",
+      "secondary": [
+        "order IBM Cloud billing setup",
+        "IBM Cloud server deployment pricing",
+        "purchase IBM Cloud onboarding services",
+        "hire IBM Cloud setup consultant",
+        "IBM Cloud setup quote"
+      ],
+      "title": "Buy IBM Cloud Setup Services | CloudVaultly",
+      "description": "Explore IBM Cloud setup assistance for your own environment. Compare billing options, resource needs and deployment scope before requesting a service quote.",
+      "h1": "Buy IBM Cloud setup services",
+      "intro": "Plan IBM Cloud resources around application requirements, account ownership and billing controls. Confirm trial eligibility and approved network configurations directly with the provider.",
+      "h2": "IBM Cloud account configuration; Billing and network requirements; Setup service costs",
+      "sections": {
+        "IBM Cloud account configuration": "Choose IBM Cloud resources based on the application and account ownership requirements.",
+        "Billing and network requirements": "Review billing, eligible programs and approved network configuration.",
+        "Setup service costs": "Request a setup quote covering the resources and access roles agreed for your project."
+      },
+      "variants": [
+        {
+          "label": "Trial",
+          "keyword": "IBM Cloud trial eligibility assistance pricing"
+        },
+        {
+          "label": "Pay as you go",
+          "keyword": "IBM Cloud paid billing setup pricing"
+        },
+        {
+          "label": "Network catalog option",
+          "keyword": "IBM Cloud network configuration review pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "IBM Cloud"
+    },
+    {
+      "type": "Product",
+      "page": "Heroku Application Deployment Service",
+      "old": "/products/heroku-cloud-accounts/",
+      "url": "/products/buy-heroku-deployment/",
+      "primary": "buy Heroku deployment services",
+      "secondary": [
+        "order Heroku application deployment",
+        "Heroku app setup pricing",
+        "purchase Heroku deployment assistance",
+        "hire Heroku deployment consultant",
+        "Heroku application setup quote"
+      ],
+      "title": "Buy Heroku Application Deployment Services | CloudVaultly",
+      "description": "Plan a Heroku application deployment with runtime, configuration and billing requirements. Request a tailored scope based on your app and operating needs.",
+      "h1": "Buy Heroku deployment services",
+      "intro": "Review your application framework, runtime needs, environment configuration and hosting budget. Verify supported platform features and networking rules before deployment.",
+      "h2": "Heroku deployment requirements; Application runtime and billing; Deployment service pricing",
+      "sections": {
+        "Heroku deployment requirements": "Identify your application framework, runtime and required environment configuration.",
+        "Application runtime and billing": "Review supported platform features and recurring dyno or add-on charges.",
+        "Deployment service pricing": "Confirm deployment deliverables and the implementation fee before proceeding."
+      },
+      "variants": [
+        {
+          "label": "Configuration 01",
+          "keyword": "Heroku application setup consultation pricing"
+        },
+        {
+          "label": "Configuration 02",
+          "keyword": "Heroku application networking review pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Heroku"
+    },
+    {
+      "type": "Product",
+      "page": "Vultr Cloud Server Setup",
+      "old": "/products/vultr-cloud-accounts/",
+      "url": "/products/buy-vultr-server-setup/",
+      "primary": "buy Vultr server setup services",
+      "secondary": [
+        "order Vultr server deployment",
+        "Vultr VPS setup pricing",
+        "purchase Vultr cloud configuration",
+        "hire Vultr infrastructure consultant",
+        "Vultr server setup quote"
+      ],
+      "title": "Buy Vultr Server Setup Services | CloudVaultly",
+      "description": "Compare Vultr server setup options and credit eligibility guidance. Request a deployment scope based on compute needs, billing and expected resource usage.",
+      "h1": "Buy Vultr server setup services",
+      "intro": "Choose a Vultr deployment based on region, compute type and application requirements. Promotional credit eligibility and award decisions remain with the provider.",
+      "h2": "Vultr compute options; Promotional credit eligibility; Deployment and usage pricing",
+      "sections": {
+        "Vultr compute options": "Select a compute type and region that match your application and budget.",
+        "Promotional credit eligibility": "Check promotional program eligibility directly with Vultr and do not assume credit awards.",
+        "Deployment and usage pricing": "Compare setup scope separately from instance, storage and other usage charges."
+      },
+      "variants": [
+        {
+          "label": "200 credit catalog option",
+          "keyword": "Vultr $200 credit eligibility assistance pricing"
+        },
+        {
+          "label": "250 credit catalog option",
+          "keyword": "Vultr $250 credit eligibility assistance pricing"
+        },
+        {
+          "label": "95 credit catalog option",
+          "keyword": "Vultr $95 credit eligibility assistance pricing"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Vultr"
+    },
+    {
+      "type": "Product",
+      "page": "Buy Cloud Hosting Services for Your Project",
+      "old": "/products/cloud-hosting/",
+      "url": "/products/buy-cloud-hosting-plans/",
+      "primary": "buy cloud hosting plans",
+      "secondary": [
+        "order cloud hosting plans",
+        "website cloud hosting pricing",
+        "purchase managed cloud hosting services",
+        "cloud application hosting quote",
+        "compare cloud hosting prices"
+      ],
+      "title": "Buy Cloud Hosting Plans for Websites & Apps | CloudVaultly",
+      "description": "Compare cloud hosting for websites and web applications. Request a tailored quote based on your workload, infrastructure needs and deployment requirements.",
+      "h1": "Buy Cloud Hosting Plans for Your Project",
+      "intro": "Select a hosting scope that suits your website or application. Clarify traffic, storage, deployment and support requirements so the service quote reflects what your project actually needs.",
+      "h2": "Website and application hosting options; Hosting requirements and deployment scope; Request a cloud hosting quote",
+      "sections": {
+        "Website and application hosting options": "Choose website hosting for content-focused projects or application hosting for backend workloads.",
+        "Hosting requirements and deployment scope": "Define traffic, storage, deployment and support requirements to establish an appropriate scope.",
+        "Request a cloud hosting quote": "Request a quote based on the actual hosting requirements and distinguish service fees from cloud usage."
+      },
+      "variants": [
+        {
+          "label": "Website hosting",
+          "keyword": "website cloud hosting quote"
+        },
+        {
+          "label": "Application hosting",
+          "keyword": "cloud application hosting quote"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Cloud hosting; Business cloud solutions"
+    },
+    {
+      "type": "Product",
+      "page": "Cloud Credit Consulting Services",
+      "old": "/products/ibm-cloud-consulting/",
+      "url": "/products/buy-cloud-credit-consulting/",
+      "primary": "buy cloud credit consulting services",
+      "secondary": [
+        "cloud credit consulting pricing",
+        "order cloud credit program assistance",
+        "startup cloud credit consulting fees",
+        "enterprise cloud credit consulting quote",
+        "purchase cloud credit management services"
+      ],
+      "title": "Buy Cloud Credit Consulting Services | CloudVaultly",
+      "description": "Request cloud credit consulting for eligible projects. Review program criteria, application readiness and cloud spending plans without assuming credit approval.",
+      "h1": "Buy cloud credit consulting services",
+      "intro": "Evaluate credit programs against your organization\u2019s eligibility and anticipated workload. Consulting can help organize requirements and cost forecasts, but the cloud provider determines awards and terms.",
+      "h2": "Cloud program eligibility review; Cloud budget and cost planning; Consulting scope and quote",
+      "sections": {
+        "Cloud program eligibility review": "Compare provider credit programs by eligibility and business needs.",
+        "Cloud budget and cost planning": "Build a budget around anticipated cloud consumption rather than an unconfirmed credit award.",
+        "Consulting scope and quote": "Request a consulting quote for eligibility review and cost planning; no credit approval is guaranteed."
+      },
+      "variants": [
+        {
+          "label": "Program eligibility",
+          "keyword": "cloud credit program eligibility consultation pricing"
+        },
+        {
+          "label": "Cloud cost planning",
+          "keyword": "cloud infrastructure cost planning quote"
+        }
+      ],
+      "robots": "index,follow (subject to scope verification)",
+      "redirect": "301/308 after approval",
+      "cta": "Review pricing and prepare an inquiry",
+      "links": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "source_clusters": "Cloud credits consulting"
+    },
+    {
+      "type": "Provider",
+      "page": "Buy AWS cloud services",
+      "old": "/providers/aws/",
+      "url": "/providers/buy-aws-cloud-services/",
+      "primary": "buy AWS cloud services",
+      "secondary": [
+        "Amazon AWS cloud service packages",
+        "Amazon AWS platform service pricing",
+        "order Amazon AWS infrastructure services",
+        "Amazon AWS cloud service quotes",
+        "compare Amazon AWS service offers"
+      ],
+      "title": "Buy AWS cloud services | CloudVaultly",
+      "description": "Explore Amazon AWS service options for EC2 compute, Bedrock integration, hosting and transactional email. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy AWS cloud services",
+      "intro": "Explore AWS configurations for EC2 compute, credit-program consulting, Bedrock integration and hosting. Compare the service scope with your workload before preparing a quote request.",
+      "h2": "Amazon AWS service packages; Compare Amazon AWS service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "Amazon AWS service packages": "Explore the relevant listings: AWS EC2 setup services, AWS credit consulting services, AWS Bedrock API setup services, Cloud Hosting Plans for Your Project, Amazon SES integration services. Open each listing to check the exact configuration scope.",
+        "Compare Amazon AWS service pricing": "Compare the listed AWS cloud service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-aws-ec2-setup/",
+        "/products/buy-aws-credit-consulting/",
+        "/products/buy-aws-bedrock-api-setup/",
+        "/products/buy-cloud-hosting-plans/",
+        "/products/buy-amazon-ses-integration/"
+      ],
+      "source_clusters": "AWS provider"
+    },
+    {
+      "type": "Provider",
+      "page": "Buy Microsoft Azure cloud services",
+      "old": "/providers/azure/",
+      "url": "/providers/buy-microsoft-azure-cloud-services/",
+      "primary": "buy Microsoft Azure cloud services",
+      "secondary": [
+        "Microsoft Azure cloud service packages",
+        "Microsoft Azure platform service pricing",
+        "order Microsoft Azure infrastructure services",
+        "Microsoft Azure cloud service quotes",
+        "compare Microsoft Azure service offers"
+      ],
+      "title": "Buy Microsoft Azure cloud services | CloudVaultly",
+      "description": "Explore Microsoft Azure service options for subscription onboarding and Azure OpenAI integration. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy Microsoft Azure cloud services",
+      "intro": "Browse Microsoft Azure service listings for subscription onboarding and Azure OpenAI integration. Review subscription requirements and AI application scope when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "Microsoft Azure service packages; Compare Microsoft Azure service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "Microsoft Azure service packages": "Explore the relevant listings: Azure account setup services, Azure OpenAI integration services. Open each listing to check the exact configuration scope.",
+        "Compare Microsoft Azure service pricing": "Compare the listed Microsoft Azure cloud service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-azure-account-setup/",
+        "/products/buy-azure-openai-integration/"
+      ],
+      "source_clusters": "Azure provider"
+    },
+    {
+      "type": "Provider",
+      "page": "Buy Google Cloud services",
+      "old": "/providers/google-cloud/",
+      "url": "/providers/buy-google-cloud-services/",
+      "primary": "buy Google Cloud services",
+      "secondary": [
+        "Google Cloud cloud service packages",
+        "Google Cloud platform service pricing",
+        "order Google Cloud infrastructure services",
+        "Google Cloud cloud service quotes",
+        "compare Google Cloud service offers"
+      ],
+      "title": "Buy Google Cloud services | CloudVaultly",
+      "description": "Explore Google Cloud service options for project billing and Vertex AI integration. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy Google Cloud services",
+      "intro": "Browse Google Cloud service listings for project billing and Vertex AI integration. Review project ownership, billing and AI workload requirements when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "Google Cloud service packages; Compare Google Cloud service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "Google Cloud service packages": "Explore the relevant listings: Google Cloud account setup services, Vertex AI integration services. Open each listing to check the exact configuration scope.",
+        "Compare Google Cloud service pricing": "Compare the listed Google Cloud service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-google-cloud-account-setup/",
+        "/products/buy-vertex-ai-integration/"
+      ],
+      "source_clusters": "Google Cloud provider"
+    },
+    {
+      "type": "Provider",
+      "page": "Buy IBM Cloud infrastructure services",
+      "old": "/providers/ibm/",
+      "url": "/providers/buy-ibm-cloud-infrastructure-services/",
+      "primary": "buy IBM Cloud infrastructure services",
+      "secondary": [
+        "IBM Cloud cloud service packages",
+        "IBM Cloud platform service pricing",
+        "order IBM Cloud infrastructure services",
+        "IBM Cloud cloud service quotes",
+        "compare IBM Cloud service offers"
+      ],
+      "title": "Buy IBM Cloud infrastructure services | CloudVaultly",
+      "description": "Explore IBM Cloud service options for cloud onboarding and credit consulting. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy IBM Cloud infrastructure services",
+      "intro": "Browse IBM Cloud service listings for cloud onboarding and credit consulting. Review billing requirements and infrastructure scope when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "IBM Cloud service packages; Compare IBM Cloud service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "IBM Cloud service packages": "Explore the relevant listings: IBM Cloud setup services, cloud credit consulting services. Open each listing to check the exact configuration scope.",
+        "Compare IBM Cloud service pricing": "Compare the listed IBM Cloud infrastructure service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-ibm-cloud-setup/",
+        "/products/buy-cloud-credit-consulting/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Provider",
+      "page": "Buy DigitalOcean cloud services",
+      "old": "/providers/digital-ocean/",
+      "url": "/providers/buy-digitalocean-cloud-services/",
+      "primary": "buy DigitalOcean cloud services",
+      "secondary": [
+        "DigitalOcean cloud service packages",
+        "DigitalOcean platform service pricing",
+        "order DigitalOcean infrastructure services",
+        "DigitalOcean cloud service quotes",
+        "compare DigitalOcean service offers"
+      ],
+      "title": "Buy DigitalOcean cloud services | CloudVaultly",
+      "description": "Explore DigitalOcean service options for Droplet deployment and application hosting. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy DigitalOcean cloud services",
+      "intro": "Browse DigitalOcean service listings for Droplet deployment and application hosting. Review Droplet sizing and deployment requirements when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "DigitalOcean service packages; Compare DigitalOcean service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "DigitalOcean service packages": "Explore the relevant listings: DigitalOcean Droplet setup services. Open each listing to check the exact configuration scope.",
+        "Compare DigitalOcean service pricing": "Compare the listed DigitalOcean cloud service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-digitalocean-droplet-setup/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Provider",
+      "page": "Buy Hetzner cloud services",
+      "old": "/providers/hetzner/",
+      "url": "/providers/buy-hetzner-cloud-services/",
+      "primary": "buy Hetzner cloud services",
+      "secondary": [
+        "Hetzner cloud service packages",
+        "Hetzner platform service pricing",
+        "order Hetzner infrastructure services",
+        "Hetzner cloud service quotes",
+        "compare Hetzner service offers"
+      ],
+      "title": "Buy Hetzner cloud services | CloudVaultly",
+      "description": "Explore Hetzner service options for server configuration and sizing. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy Hetzner cloud services",
+      "intro": "Browse Hetzner service listings for server configuration and sizing. Review server resources and workload needs when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "Hetzner service packages; Compare Hetzner service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "Hetzner service packages": "Explore the relevant listings: Hetzner server setup services. Open each listing to check the exact configuration scope.",
+        "Compare Hetzner service pricing": "Compare the listed Hetzner cloud service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-hetzner-server-setup/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Provider",
+      "page": "Buy Kamatera cloud services",
+      "old": "/providers/kamatera/",
+      "url": "/providers/buy-kamatera-cloud-services/",
+      "primary": "buy Kamatera cloud services",
+      "secondary": [
+        "Kamatera cloud service packages",
+        "Kamatera platform service pricing",
+        "order Kamatera infrastructure services",
+        "Kamatera cloud service quotes",
+        "compare Kamatera service offers"
+      ],
+      "title": "Buy Kamatera cloud services | CloudVaultly",
+      "description": "Explore Kamatera service options for server deployment and configuration. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy Kamatera cloud services",
+      "intro": "Browse Kamatera service listings for server deployment and configuration. Review compute and operating environment requirements when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "Kamatera service packages; Compare Kamatera service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "Kamatera service packages": "Explore the relevant listings: Kamatera cloud setup services. Open each listing to check the exact configuration scope.",
+        "Compare Kamatera service pricing": "Compare the listed Kamatera cloud service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-kamatera-cloud-setup/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Provider",
+      "page": "Buy Linode cloud services",
+      "old": "/providers/linode/",
+      "url": "/providers/buy-linode-cloud-services/",
+      "primary": "buy Linode cloud services",
+      "secondary": [
+        "Linode cloud service packages",
+        "Linode platform service pricing",
+        "order Linode infrastructure services",
+        "Linode cloud service quotes",
+        "compare Linode service offers"
+      ],
+      "title": "Buy Linode cloud services | CloudVaultly",
+      "description": "Explore Linode service options for compute and infrastructure deployment. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy Linode cloud services",
+      "intro": "Browse Linode service listings for compute and infrastructure deployment. Review instance sizing and application requirements when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "Linode service packages; Compare Linode service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "Linode service packages": "Explore the relevant listings: Linode cloud setup services. Open each listing to check the exact configuration scope.",
+        "Compare Linode service pricing": "Compare the listed Linode cloud service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-linode-cloud-setup/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Provider",
+      "page": "Buy Oracle Cloud infrastructure services",
+      "old": "/providers/oracle-cloud/",
+      "url": "/providers/buy-oracle-cloud-infrastructure-services/",
+      "primary": "buy Oracle Cloud infrastructure services",
+      "secondary": [
+        "Oracle Cloud cloud service packages",
+        "Oracle Cloud platform service pricing",
+        "order Oracle Cloud infrastructure services",
+        "Oracle Cloud cloud service quotes",
+        "compare Oracle Cloud service offers"
+      ],
+      "title": "Buy Oracle Cloud infrastructure services | CloudVaultly",
+      "description": "Explore Oracle Cloud service options for OCI tenancy setup and billing. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy Oracle Cloud infrastructure services",
+      "intro": "Browse Oracle Cloud service listings for OCI tenancy setup and billing. Review tenancy ownership and billing requirements when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "Oracle Cloud service packages; Compare Oracle Cloud service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "Oracle Cloud service packages": "Explore the relevant listings: Oracle Cloud setup services. Open each listing to check the exact configuration scope.",
+        "Compare Oracle Cloud service pricing": "Compare the listed Oracle Cloud infrastructure service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-oracle-cloud-setup/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Provider",
+      "page": "Buy OVHcloud infrastructure services",
+      "old": "/providers/ovhcloud/",
+      "url": "/providers/buy-ovhcloud-infrastructure-services/",
+      "primary": "buy OVHcloud infrastructure services",
+      "secondary": [
+        "OVHcloud cloud service packages",
+        "OVHcloud platform service pricing",
+        "order OVHcloud infrastructure services",
+        "OVHcloud cloud service quotes",
+        "compare OVHcloud service offers"
+      ],
+      "title": "Buy OVHcloud infrastructure services | CloudVaultly",
+      "description": "Explore OVHcloud service options for compute sizing and server deployment. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy OVHcloud infrastructure services",
+      "intro": "Browse OVHcloud service listings for compute sizing and server deployment. Review workload requirements and resource sizing when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "OVHcloud service packages; Compare OVHcloud service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "OVHcloud service packages": "Explore the relevant listings: OVHcloud compute setup services. Open each listing to check the exact configuration scope.",
+        "Compare OVHcloud service pricing": "Compare the listed OVHcloud infrastructure service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-ovhcloud-compute-setup/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Provider",
+      "page": "Buy UpCloud cloud services",
+      "old": "/providers/upcloud/",
+      "url": "/providers/buy-upcloud-cloud-services/",
+      "primary": "buy UpCloud cloud services",
+      "secondary": [
+        "UpCloud cloud service packages",
+        "UpCloud platform service pricing",
+        "order UpCloud infrastructure services",
+        "UpCloud cloud service quotes",
+        "compare UpCloud service offers"
+      ],
+      "title": "Buy UpCloud cloud services | CloudVaultly",
+      "description": "Explore UpCloud service options for server configuration and hosting. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy UpCloud cloud services",
+      "intro": "Browse UpCloud service listings for server configuration and hosting. Review server sizing and storage needs when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "UpCloud service packages; Compare UpCloud service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "UpCloud service packages": "Explore the relevant listings: UpCloud server setup services. Open each listing to check the exact configuration scope.",
+        "Compare UpCloud service pricing": "Compare the listed UpCloud cloud service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-upcloud-server-setup/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Provider",
+      "page": "Buy Heroku platform services",
+      "old": "/providers/heroku/",
+      "url": "/providers/buy-heroku-platform-services/",
+      "primary": "buy Heroku platform services",
+      "secondary": [
+        "Heroku cloud service packages",
+        "Heroku platform service pricing",
+        "order Heroku infrastructure services",
+        "Heroku cloud service quotes",
+        "compare Heroku service offers"
+      ],
+      "title": "Buy Heroku platform services | CloudVaultly",
+      "description": "Explore Heroku service options for application deployment and runtime planning. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy Heroku platform services",
+      "intro": "Browse Heroku service listings for application deployment and runtime planning. Review application stack and runtime requirements when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "Heroku service packages; Compare Heroku service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "Heroku service packages": "Explore the relevant listings: Heroku deployment services. Open each listing to check the exact configuration scope.",
+        "Compare Heroku service pricing": "Compare the listed Heroku platform service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-heroku-deployment/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Provider",
+      "page": "Buy Vultr cloud services",
+      "old": "/providers/vultr/",
+      "url": "/providers/buy-vultr-cloud-services/",
+      "primary": "buy Vultr cloud services",
+      "secondary": [
+        "Vultr cloud service packages",
+        "Vultr platform service pricing",
+        "order Vultr infrastructure services",
+        "Vultr cloud service quotes",
+        "compare Vultr service offers"
+      ],
+      "title": "Buy Vultr cloud services | CloudVaultly",
+      "description": "Explore Vultr service options for server deployment and credit eligibility guidance. Compare configuration details and service fees before preparing a purchase inquiry.",
+      "h1": "Buy Vultr cloud services",
+      "intro": "Browse Vultr service listings for server deployment and credit eligibility guidance. Review instance requirements and eligibility conditions when comparing the relevant configurations. Confirm the service fee and provider charges separately.",
+      "h2": "Vultr service packages; Compare Vultr service pricing; Choose a configuration and prepare your inquiry",
+      "sections": {
+        "Vultr service packages": "Explore the relevant listings: Vultr server setup services. Open each listing to check the exact configuration scope.",
+        "Compare Vultr service pricing": "Compare the listed Vultr cloud service options using the configuration prices and your expected provider usage costs.",
+        "Choose a configuration and prepare your inquiry": "Select a product below, confirm the workload and ownership requirements, then prepare a purchase inquiry."
+      },
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "301/308 after approval",
+      "cta": "Review configurations",
+      "links": [
+        "/products/buy-vultr-server-setup/"
+      ],
+      "source_clusters": ""
+    },
+    {
+      "type": "Support",
+      "page": "FAQ",
+      "old": "/faq/",
+      "url": "/faq/",
+      "primary": "cloud service purchase questions",
+      "secondary": [
+        "cloud purchase pricing questions",
+        "cloud service delivery questions",
+        "cloud service order requirements",
+        "cloud service eligibility questions",
+        "cloud purchase terms"
+      ],
+      "title": "Cloud Service Purchase FAQ | CloudVaultly",
+      "description": "Review answers about cloud service prices, account ownership, eligibility, delivery and the purchase inquiry process before selecting a configuration.",
+      "h1": "Cloud Service Purchase FAQ",
+      "intro": "Review common questions before selecting a cloud service. Check pricing, ownership and delivery requirements.",
+      "h2": "Pricing and purchase inquiries; Account ownership and eligibility; Delivery and payment questions",
+      "sections": {},
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "Keep",
+      "cta": "Review existing information",
+      "links": [],
+      "source_clusters": ""
+    },
+    {
+      "type": "Support",
+      "page": "Contact",
+      "old": "/contact/",
+      "url": "/contact/",
+      "primary": "cloud service quote inquiry",
+      "secondary": [
+        "request cloud service pricing",
+        "cloud infrastructure quote request",
+        "cloud hosting service inquiry",
+        "cloud setup service quote",
+        "request cloud configuration pricing"
+      ],
+      "title": "Contact CloudVaultly for Cloud Service Quotes | CloudVaultly",
+      "description": "Prepare a cloud service inquiry with your platform, workload and configuration requirements. Confirm the scope and pricing before making a purchase.",
+      "h1": "Request a Cloud Service Quote",
+      "intro": "Describe your preferred platform, workload and configuration. Do not send credentials or identity documents.",
+      "h2": "Describe your project; Review configuration requirements; Prepare your inquiry",
+      "sections": {},
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "Keep",
+      "cta": "Review existing information",
+      "links": [],
+      "source_clusters": ""
+    },
+    {
+      "type": "Utility/legal",
+      "page": "Refund policy",
+      "old": "/policies/refunds/",
+      "url": "/policies/refunds/",
+      "primary": "",
+      "secondary": [],
+      "title": "Refund Policy | CloudVaultly",
+      "description": "Review CloudVaultly\u2019s published refund policy and the conditions applicable to a service request before making a purchase.",
+      "h1": "Refund Policy",
+      "intro": "Read the existing refund terms before agreeing to any service.",
+      "h2": "Existing refund terms; Existing eligibility conditions; Existing refund inquiry process",
+      "sections": {},
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "Keep",
+      "cta": "Review existing information",
+      "links": [],
+      "source_clusters": ""
+    },
+    {
+      "type": "Utility/legal",
+      "page": "Privacy",
+      "old": "/policies/privacy/",
+      "url": "/policies/privacy/",
+      "primary": "",
+      "secondary": [],
+      "title": "Privacy Policy | CloudVaultly",
+      "description": "Read CloudVaultly\u2019s privacy notice for details of how website and inquiry information is handled.",
+      "h1": "Privacy Policy",
+      "intro": "Review the published privacy notice to understand how information is handled.",
+      "h2": "Existing data handling terms; Existing privacy rights; Existing contact information",
+      "sections": {},
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "Keep",
+      "cta": "Review existing information",
+      "links": [],
+      "source_clusters": ""
+    },
+    {
+      "type": "Utility/legal",
+      "page": "Terms",
+      "old": "/policies/terms/",
+      "url": "/policies/terms/",
+      "primary": "",
+      "secondary": [],
+      "title": "Terms of Service | CloudVaultly",
+      "description": "Review CloudVaultly\u2019s published service terms, responsibilities and applicable conditions before requesting a cloud service.",
+      "h1": "Terms of Service",
+      "intro": "Review the existing service terms before confirming a purchase.",
+      "h2": "Existing service scope; Existing responsibilities; Existing purchase conditions",
+      "sections": {},
+      "variants": [],
+      "robots": "index,follow",
+      "redirect": "Keep",
+      "cta": "Review existing information",
+      "links": [],
+      "source_clusters": ""
+    },
+    {
+      "type": "Utility/legal",
+      "page": "Cart",
+      "old": "/cart/",
+      "url": "/cart/",
+      "primary": "",
+      "secondary": [],
+      "title": "Your Service Request | CloudVaultly",
+      "description": "Review selected cloud configurations and prepare a local request draft. No payment or confirmed order is submitted.",
+      "h1": "Your Service Request",
+      "intro": "Review your selected configurations and prepare a draft request.",
+      "h2": "Selected configurations; Request summary; Prepare your draft",
+      "sections": {},
+      "variants": [],
+      "robots": "noindex,follow",
+      "redirect": "Keep",
+      "cta": "Review existing information",
+      "links": [],
+      "source_clusters": ""
+    },
+    {
+      "type": "Utility/legal",
+      "page": "Order tracking",
+      "old": "/orders/",
+      "url": "/orders/",
+      "primary": "",
+      "secondary": [],
+      "title": "Order Tracking | CloudVaultly",
+      "description": "Review the order tracking page and available order-status information. Live order tracking is not currently connected.",
+      "h1": "Track Your Order",
+      "intro": "Check the available order-status information. Do not imply live tracking is connected.",
+      "h2": "Order reference; Tracking availability; Support options",
+      "sections": {},
+      "variants": [],
+      "robots": "noindex,follow",
+      "redirect": "Keep",
+      "cta": "Review existing information",
+      "links": [],
+      "source_clusters": ""
+    }
+  ]
+}

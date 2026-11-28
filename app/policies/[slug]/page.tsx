@@ -1,3 +1,4 @@
+import manual from "@/data/seo-primary-urls.json";
 import { notFound } from "next/navigation";
 import { Breadcrumb, PageHeading } from "@/components/commerce";
 const policies: Record<
@@ -79,8 +80,12 @@ export async function generateMetadata({
 }: {
   params: Promise<{ slug: string }>;
 }) {
+  const slug = (await params).slug;
+  const copy = manual.pages.find((p) => p.url === `/policies/${slug}/`);
   return {
-    title: policies[(await params).slug]?.title || "Policy",
+    title: { absolute: copy?.title || "Policy | CloudVaultly" },
+    description: copy?.description,
+    alternates: { canonical: `https://cloudvaultly.com/policies/${slug}/` },
     robots: { index: false, follow: true },
   };
 }

@@ -1,7 +1,12 @@
 "use client";
+import { providerPath } from "@/lib/routes.mjs";
+
+import { productPath } from "@/lib/routes.mjs";
+
 import { SITE_ORIGIN } from "@/lib/site-origin";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { SEOEditorial } from "./seo-editorial";
 import { seoFor } from "@/lib/seo-keywords";
 import { useState, type FormEvent } from "react";
 import {
@@ -94,7 +99,7 @@ export function ProductDetail({ product: p }: { product: Product }) {
       <div className="wrap">
         <Breadcrumb
           items={[
-            { label: "Marketplace", href: "/catalog/" },
+            { label: "Marketplace", href: "/cloud-service-pricing/" },
             { label: p.name },
           ]}
         />
@@ -139,7 +144,7 @@ export function ProductDetail({ product: p }: { product: Product }) {
           <div className="product-detail-copy">
             <Link
               prefetch={false}
-              href={`/providers/${p.provider}/`}
+              href={providerPath(p.provider)}
               className="detail-provider"
             >
               <ProviderIcon id={p.provider} />
@@ -246,7 +251,11 @@ export function ProductDetail({ product: p }: { product: Product }) {
               <p className="eyebrow blue">KEEP BUILDING</p>
               <h2>Related services</h2>
             </div>
-            <Link prefetch={false} href="/catalog/" className="text-link">
+            <Link
+              prefetch={false}
+              href="/cloud-service-pricing/"
+              className="text-link"
+            >
               View all services
             </Link>
           </div>
@@ -269,7 +278,7 @@ export function ProductDetail({ product: p }: { product: Product }) {
   );
 }
 export function Comparison() {
-  const seo = seoFor("/compare/");
+  const seo = seoFor("/compare-cloud-service-prices/");
   const { compare, toggleCompare } = useStore();
   const chosen = products.filter((p) => compare.includes(p.slug));
   return (
@@ -278,7 +287,9 @@ export function Comparison() {
       <PageHeading
         label="MAKE AN INFORMED CHOICE"
         title={seo.h1}
-        description={seo.openingParagraph}
+        description={[seo.openingParagraph, seo.editorialContext]
+          .filter(Boolean)
+          .join(" ")}
       />
       {chosen.length === 0 ? (
         <Empty
@@ -342,7 +353,7 @@ export function Comparison() {
                       <Link
                         prefetch={false}
                         className="btn primary"
-                        href={`/products/${p.slug}/`}
+                        href={productPath(p.slug)}
                       >
                         Configure service
                       </Link>
@@ -356,13 +367,14 @@ export function Comparison() {
             <Link
               prefetch={false}
               className="btn secondary mt-8"
-              href="/catalog/"
+              href="/cloud-service-pricing/"
             >
               Add another service <Plus size={16} />
             </Link>
           )}
         </>
       )}
+      <SEOEditorial url="/compare-cloud-service-prices/" />
     </div>
   );
 }
@@ -401,7 +413,11 @@ function Empty({
       )}
       <h2>{title}</h2>
       <p>{text}</p>
-      <Link prefetch={false} href="/catalog/" className="btn primary">
+      <Link
+        prefetch={false}
+        href="/cloud-service-pricing/"
+        className="btn primary"
+      >
         Browse services
       </Link>
     </div>
@@ -472,7 +488,7 @@ export function Cart() {
                   >
                     <ProviderIcon id={p.provider} />
                     <div className="cart-line-copy">
-                      <Link prefetch={false} href={`/products/${p.slug}/`}>
+                      <Link prefetch={false} href={productPath(p.slug)}>
                         <h2>{p.name}</h2>
                       </Link>
                       <p>
@@ -518,7 +534,11 @@ export function Cart() {
                 );
               })}
             </div>
-            <Link prefetch={false} href="/catalog/" className="text-link mt-8">
+            <Link
+              prefetch={false}
+              href="/cloud-service-pricing/"
+              className="text-link mt-8"
+            >
               Continue browsing services
             </Link>
           </div>
@@ -677,7 +697,9 @@ export function Contact() {
       <PageHeading
         label="LET’S TALK INFRASTRUCTURE"
         title={seo.h1}
-        description={seo.openingParagraph}
+        description={[seo.openingParagraph, seo.editorialContext]
+          .filter(Boolean)
+          .join(" ")}
       />
       <div className="contact-layout">
         <form
@@ -821,7 +843,9 @@ export function FAQPage() {
       <PageHeading
         label="BEFORE YOU COMMIT"
         title={seo.h1}
-        description={seo.openingParagraph}
+        description={[seo.openingParagraph, seo.editorialContext]
+          .filter(Boolean)
+          .join(" ")}
       />
       <div className="full-faq">
         {faqs.map(([q, a]) => (

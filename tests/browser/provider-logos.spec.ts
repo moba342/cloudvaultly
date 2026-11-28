@@ -4,7 +4,7 @@ import manifest from "../../public/assets/logos/manifest.json" with { type: "jso
 test("provider initials are replaced by sourced logos in cards and category navigation", async ({
   page,
 }) => {
-  await page.goto("/catalog/", { waitUntil: "networkidle" });
+  await page.goto("/cloud-service-pricing/", { waitUntil: "networkidle" });
   for (const id of [
     "digital-ocean",
     "hetzner",

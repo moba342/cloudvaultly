@@ -1,8 +1,10 @@
+import { canonicalPath } from "./routes.mjs";
 import type { Metadata } from "next";
 import { SITE_ORIGIN } from "./site-origin";
 import { seoFor } from "./seo-keywords";
 
 export function seoMetadata(url: string, image = "/share.png"): Metadata {
+  url = canonicalPath(url);
   const page = seoFor(url);
   return {
     title: { absolute: page.seoTitle },
@@ -14,7 +16,7 @@ export function seoMetadata(url: string, image = "/share.png"): Metadata {
       title: page.seoTitle,
       description: page.metaDescription,
       url: new URL(url, SITE_ORIGIN).href,
-      siteName: "Saphry",
+      siteName: "CloudVaultly",
       images: [
         {
           url: image,

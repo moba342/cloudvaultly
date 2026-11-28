@@ -7,7 +7,7 @@ for (const width of [1440, 390, 320]) {
     await page.setViewportSize({ width, height: 900 });
     const errors: string[] = [];
     page.on("pageerror", (e) => errors.push(e.message));
-    await page.goto("/catalog/", { waitUntil: "networkidle" });
+    await page.goto("/cloud-service-pricing/", { waitUntil: "networkidle" });
     const showcase = page.getByTestId("animated-collection");
     await expect(showcase.getByRole("link")).toHaveCount(2);
     await expect(page.locator(".product-card")).toHaveCount(20);
@@ -51,7 +51,7 @@ for (const width of [1440, 390, 320]) {
     await azure.focus();
     await expect(azure).toBeFocused();
     await azure.press("Enter");
-    await expect(page).toHaveURL(/\/products\/azure-gpt-ai-accounts\/$/);
+    await expect(page).toHaveURL(/\/products\/buy-azure-openai-integration\/$/);
     await expect(page.locator(".detail-price strong")).toHaveText("$999");
     expect(errors).toEqual([]);
   });
@@ -62,7 +62,7 @@ test("showcase reduced motion keeps all products readable and clickable", async 
 }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.setViewportSize({ width: 320, height: 844 });
-  await page.goto("/catalog/", { waitUntil: "networkidle" });
+  await page.goto("/cloud-service-pricing/", { waitUntil: "networkidle" });
   const showcase = page.getByTestId("animated-collection");
   await showcase
     .getByRole("button", { name: "Stack view", exact: true })
@@ -96,7 +96,7 @@ test("homepage Hero is text-led and preserves the product collection", async ({
   ).toHaveAttribute("href", "#marketplace");
   await expect(
     hero.getByRole("link", { name: "View Catalog", exact: true }),
-  ).toHaveAttribute("href", "/catalog/");
+  ).toHaveAttribute("href", "/cloud-service-pricing/");
   await expect(hero.locator("dl > div")).toHaveCount(3);
   await expect(page.locator(".product-card")).toHaveCount(20);
 });

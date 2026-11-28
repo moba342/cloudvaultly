@@ -1,3 +1,4 @@
+import { productPath } from "../lib/routes.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync, existsSync } from "node:fs";
@@ -74,7 +75,7 @@ test("pending records and internal master data are absent from the public build"
   const files = walk("out").filter((f) => /\.(html|js|json|txt)$/.test(f));
   const text = files.map((f) => readFileSync(f, "utf8")).join("\n");
   for (const r of pending) {
-    assert.equal(existsSync(`out/products/${r.id}/index.html`), false);
+    assert.equal(existsSync(`out${productPath(r.id)}index.html`), false);
     assert.ok(
       !text.includes(r.id),
       `Internal record leaked into public output: ${r.id}`,

@@ -1,3 +1,4 @@
+import { productPath } from "../../lib/routes.mjs";
 import { test, expect } from "@playwright/test";
 import { products } from "../../lib/catalog";
 import { formatUSD } from "../../lib/pricing";
@@ -5,7 +6,7 @@ import { formatUSD } from "../../lib/pricing";
 test("shared amber cards preserve catalog pricing and require product-page configuration", async ({
   page,
 }) => {
-  await page.goto("/catalog/", { waitUntil: "networkidle" });
+  await page.goto("/cloud-service-pricing/", { waitUntil: "networkidle" });
   const cards = page.locator(".premium-product-card");
   await expect(cards).toHaveCount(products.length);
   await expect(cards.getByRole("combobox")).toHaveCount(0);
@@ -15,7 +16,7 @@ test("shared amber cards preserve catalog pricing and require product-page confi
     });
     await expect(
       card.getByRole("link", { name: "View Details", exact: true }),
-    ).toHaveAttribute("href", `/products/${product.slug}/`);
+    ).toHaveAttribute("href", productPath(product.slug));
     await expect(card.locator("[data-availability]")).toHaveCount(0);
     await expect(card).not.toContainText("Availability unverified");
     const prices = product.variations.map((v) => v.priceCents);
@@ -33,7 +34,10 @@ test("shared amber cards preserve catalog pricing and require product-page confi
       "Choose a configuration on the product page before adding to cart.",
     );
   }
-  for (const route of ["/providers/aws/", "/products/aws-vcpu-accounts/"]) {
+  for (const route of [
+    "/providers/buy-aws-cloud-services/",
+    "/products/buy-aws-ec2-setup/",
+  ]) {
     await page.goto(route, { waitUntil: "networkidle" });
     await expect(page.locator(".premium-product-card").first()).toBeVisible();
     await expect(
@@ -55,7 +59,7 @@ test("amber card grid aligns actions and respects reduced motion at all breakpoi
     [320, 1],
   ]) {
     await page.setViewportSize({ width, height: 1000 });
-    await page.goto("/catalog/", { waitUntil: "networkidle" });
+    await page.goto("/cloud-service-pricing/", { waitUntil: "networkidle" });
     const grid = page.locator(".product-grid");
     expect(
       await grid.evaluate(

@@ -7,7 +7,7 @@ test("primary buttons show the supplied corner and drawer interaction without ch
   const primary = page.locator("#next-build .btn.primary");
   const secondary = page.locator("#next-build .btn.secondary");
   await expect(primary).toHaveAccessibleName("Browse products");
-  await expect(primary).toHaveAttribute("href", "/catalog/");
+  await expect(primary).toHaveAttribute("href", "/cloud-service-pricing/");
   await expect(primary).toHaveCSS("border-radius", "16px");
   expect(
     await primary.evaluate(
@@ -41,7 +41,7 @@ test("primary buttons show the supplied corner and drawer interaction without ch
     )
     .toBe("1");
   await primary.press("Enter");
-  await expect(page).toHaveURL(/\/catalog\/$/);
+  await expect(page).toHaveURL(/\/cloud-service-pricing\/$/);
 });
 
 test("primary button decoration supports reduced motion and narrow product actions", async ({

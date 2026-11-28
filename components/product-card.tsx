@@ -1,5 +1,7 @@
 "use client";
 
+import { productPath } from "@/lib/routes.mjs";
+
 import Link from "next/link";
 import { useId, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -63,7 +65,7 @@ export function ProductCard({ product: p }: { product: Product }) {
     p.slug === "amazon-ses-accounts"
       ? "Amazon SES"
       : providerFor(p.provider).name;
-  const detailUrl = `/products/${p.slug}/`;
+  const detailUrl = productPath(p.slug);
   return (
     <article
       className={`product-card premium-product-card ${styles.card}`}

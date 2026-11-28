@@ -1,3 +1,4 @@
+import { productPath } from "../lib/routes.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -29,6 +30,9 @@ test("master reports cover every keyword and preserve every exact product variat
   const database = JSON.parse(
     fs.readFileSync("data/seo-keywords.json", "utf8"),
   );
+  const supplied = JSON.parse(
+    fs.readFileSync("data/seo-primary-urls.json", "utf8"),
+  ).pages.flatMap((p) => p.secondary);
   const mapping = readCSV("KEYWORD-MAPPING.csv"),
     report = readCSV("PRODUCT-SEO-REPORT.csv");
   assert.equal(result.summary.masterKeywords, 410);
@@ -47,17 +51,18 @@ test("master reports cover every keyword and preserve every exact product variat
     );
     for (const keyword of page.secondaryKeywords)
       assert.ok(
-        source.keywords.some(
+        [...source.keywords, ...supplied].some(
           (word) => word.toLowerCase() === keyword.toLowerCase(),
         ),
         `${page.url}: ${keyword}`,
       );
-    assert.ok(
-      !/\b(buy|purchase|seller|for sale|GPU)\b|API key|buyawsaccountsai/i.test(
-        [page.primaryKeyword, ...page.secondaryKeywords].join(" "),
-      ),
-      page.url,
-    );
+    if (!page.manualEditorial)
+      assert.ok(
+        !/\b(buy|purchase|seller|for sale|GPU)\b|API key|buyawsaccountsai/i.test(
+          [page.primaryKeyword, ...page.secondaryKeywords].join(" "),
+        ),
+        page.url,
+      );
   }
   const { products } = await loadPublicCatalog();
   for (const product of products) {
@@ -65,9 +70,14 @@ test("master reports cover every keyword and preserve every exact product variat
       (row) => row.RecordType === "product" && row.ProductID === product.slug,
     );
     assert.equal(parent.KeywordStatus, "PASS");
-    assert.equal(parent.H1MatchesCatalogName, "true");
-    assert.equal(parent.H2ContainsPrimary, "true");
-    assert.equal(parent.H3ContainsPrimary, "true");
+    assert.equal(parent.H1MatchesStrategy, "true");
+    if (
+      !database.pages.find((page) => page.url === productPath(product.slug))
+        .manualEditorial
+    ) {
+      assert.equal(parent.H2ContainsPrimary, "true");
+      assert.equal(parent.H3ContainsPrimary, "true");
+    }
     assert.equal(parent.ImageAlt, `${product.name} configuration illustration`);
     for (const variation of product.variations) {
       const row = report.find(
@@ -85,7 +95,7 @@ test("master reports cover every keyword and preserve every exact product variat
       );
       assert.equal(
         row.CanonicalURL,
-        `https://cloudvaultly.com/products/${product.slug}/`,
+        `https://cloudvaultly.com${productPath(product.slug)}`,
       );
       assert.equal(row.ConfigurationLabelPresent, "true");
       assert.equal(row.Indexable, "false");

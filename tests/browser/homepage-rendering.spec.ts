@@ -13,7 +13,7 @@ for (const width of [1768, 820, 390, 320]) {
     await page.route("**/fonts/**", (route) => route.abort());
     await page.goto(`${baseURL}/`, { waitUntil: "load" });
     const heading = page.getByRole("heading", { level: 1 });
-    await expect(heading).toContainText("Premium Cloud Products Marketplace");
+    await expect(heading).toContainText("Buy Cloud Computing Services for Your Projects");
     await expect(heading).toBeInViewport();
     await expect(
       page

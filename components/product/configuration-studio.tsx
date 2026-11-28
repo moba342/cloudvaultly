@@ -1,3 +1,6 @@
+import { SEOEditorial } from "@/components/seo-editorial";
+import { providerPath } from "@/lib/routes.mjs";
+import { productPath } from "@/lib/routes.mjs";
 import { AvailabilityBadge } from "@/components/availability-badge";
 import { getAvailability } from "@/lib/availability";
 import Link from "next/link";
@@ -34,7 +37,7 @@ import styles from "./studio.module.css";
 
 export function ConfigurationStudio({ product }: { product: Product }) {
   const provider = providerFor(product.provider);
-  const seo = seoFor(`/products/${product.slug}/`);
+  const seo = seoFor(productPath(product.slug));
   const attributes = [
     ...new Set(
       product.variations.flatMap((v) =>
@@ -86,8 +89,8 @@ export function ConfigurationStudio({ product }: { product: Product }) {
       <div className="wrap">
         <Breadcrumb
           items={[
-            { label: "Marketplace", href: "/catalog/" },
-            { label: provider.name, href: `/providers/${product.provider}/` },
+            { label: "Marketplace", href: "/cloud-service-pricing/" },
+            { label: provider.name, href: providerPath(product.provider) },
             { label: product.name },
           ]}
         />
@@ -105,6 +108,7 @@ export function ConfigurationStudio({ product }: { product: Product }) {
                 <p className={styles.eyebrow}>THE PRODUCT, CLEARLY EXPLAINED</p>
                 <h2 id="overview-title">About {product.name}</h2>
                 <p className={styles.articleLead}>{product.description}</p>
+                <SEOEditorial url={productPath(product.slug)} />
                 <p className={styles.articleCopy}>
                   Compare {product.variations.length} listed {product.name}{" "}
                   configurations from {provider.name}. Review each
@@ -233,7 +237,7 @@ export function ConfigurationStudio({ product }: { product: Product }) {
               </ProductVisual>
               <div className={styles.identity}>
                 <Link
-                  href={`/providers/${product.provider}/`}
+                  href={providerPath(product.provider)}
                   prefetch={false}
                   className={styles.provider}
                 >
@@ -245,8 +249,12 @@ export function ConfigurationStudio({ product }: { product: Product }) {
                   CONFIGURATION STUDIO{" "}
                   <span>/ {productCategoryLabel(product)}</span>
                 </p>
-                <h1 id="studio-title">{product.name}</h1>
-                <p className={styles.description}>{seo.openingParagraph}</p>
+                <h1 id="studio-title">{seo.h1}</h1>
+                <p className={styles.description}>
+                  {[seo.openingParagraph, seo.editorialContext]
+                    .filter(Boolean)
+                    .join(" ")}
+                </p>
                 <div className={styles.bannerFacts}>
                   <span>
                     <Layers size={15} />
@@ -515,7 +523,7 @@ export function ConfigurationStudio({ product }: { product: Product }) {
                 <h2 id="related-title">A few more possibilities.</h2>
               </div>
               <Link
-                href="/catalog/"
+                href="/cloud-service-pricing/"
                 prefetch={false}
                 className={styles.catalogLink}
               >

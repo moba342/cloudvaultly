@@ -1,0 +1,248 @@
+[
+  {
+    "url": "/",
+    "source": "/",
+    "status": "IMPLEMENTED",
+    "reason": ""
+  },
+  {
+    "url": "/cloud-service-pricing/",
+    "source": "/catalog/",
+    "status": "IMPLEMENTED",
+    "reason": ""
+  },
+  {
+    "url": "/shop-cloud-services-by-category/",
+    "source": "/categories/",
+    "status": "IMPLEMENTED",
+    "reason": ""
+  },
+  {
+    "url": "/compare-cloud-provider-pricing/",
+    "source": "/providers/",
+    "status": "IMPLEMENTED",
+    "reason": ""
+  },
+  {
+    "url": "/cloud-service-buying-guide/",
+    "source": "/guides/",
+    "status": "IMPLEMENTED",
+    "reason": ""
+  },
+  {
+    "url": "/faq/",
+    "source": "/faq/",
+    "status": "IMPLEMENTED",
+    "reason": ""
+  },
+  {
+    "url": "/contact/",
+    "source": "/contact/",
+    "status": "IMPLEMENTED",
+    "reason": ""
+  },
+  {
+    "url": "/compare-cloud-service-prices/",
+    "source": "/compare/",
+    "status": "IMPLEMENTED",
+    "reason": ""
+  },
+  {
+    "url": "/products/buy-cloud-hosting-plans/",
+    "source": "/products/cloud-hosting/",
+    "status": "IMPLEMENTED",
+    "reason": ""
+  },
+  {
+    "url": "/products/buy-cloud-credit-consulting/",
+    "source": "/products/ibm-cloud-consulting/",
+    "status": "IMPLEMENTED",
+    "reason": ""
+  },
+  {
+    "url": "/products/buy-aws-ec2-setup/",
+    "source": "/products/aws-vcpu-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-aws-credit-consulting/",
+    "source": "/products/aws-credit-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-aws-bedrock-api-setup/",
+    "source": "/products/aws-bedrock-ai-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-azure-account-setup/",
+    "source": "/products/azure-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-azure-openai-integration/",
+    "source": "/products/azure-gpt-ai-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-digitalocean-droplet-setup/",
+    "source": "/products/digital-ocean-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-google-cloud-account-setup/",
+    "source": "/products/google-cloud-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-vertex-ai-integration/",
+    "source": "/products/gcp-gemini-ai-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-hetzner-server-setup/",
+    "source": "/products/hetzner-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-kamatera-cloud-setup/",
+    "source": "/products/kamatera-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-linode-cloud-setup/",
+    "source": "/products/linode-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-oracle-cloud-setup/",
+    "source": "/products/oracle-cloud-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-ovhcloud-compute-setup/",
+    "source": "/products/ovhcloud-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-amazon-ses-integration/",
+    "source": "/products/amazon-ses-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-upcloud-server-setup/",
+    "source": "/products/upcloud-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-ibm-cloud-setup/",
+    "source": "/products/ibm-cloud-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-heroku-deployment/",
+    "source": "/products/heroku-cloud-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/products/buy-vultr-server-setup/",
+    "source": "/products/vultr-cloud-accounts/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-aws-cloud-services/",
+    "source": "/providers/aws/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-microsoft-azure-cloud-services/",
+    "source": "/providers/azure/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-google-cloud-services/",
+    "source": "/providers/google-cloud/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-ibm-cloud-infrastructure-services/",
+    "source": "/providers/ibm/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-digitalocean-cloud-services/",
+    "source": "/providers/digital-ocean/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-hetzner-cloud-services/",
+    "source": "/providers/hetzner/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-kamatera-cloud-services/",
+    "source": "/providers/kamatera/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-linode-cloud-services/",
+    "source": "/providers/linode/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-oracle-cloud-infrastructure-services/",
+    "source": "/providers/oracle-cloud/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-ovhcloud-infrastructure-services/",
+    "source": "/providers/ovhcloud/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-upcloud-cloud-services/",
+    "source": "/providers/upcloud/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-heroku-platform-services/",
+    "source": "/providers/heroku/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  },
+  {
+    "url": "/providers/buy-vultr-cloud-services/",
+    "source": "/providers/vultr/",
+    "status": "HELD_SCOPE_CONFIRMATION",
+    "reason": "Draft describes setup/integration services; existing catalog account configurations must not be silently redefined."
+  }
+]

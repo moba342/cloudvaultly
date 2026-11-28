@@ -1,4 +1,6 @@
 "use client";
+import { providerPath } from "@/lib/routes.mjs";
+
 import Link from "next/link";
 import {
   ArrowRight,
@@ -18,6 +20,7 @@ import {
 import { products, providers, faqs } from "@/lib/catalog";
 import { ProviderIcon } from "./shell";
 import styles from "./home-marketplace.module.css";
+import { seoFor } from "@/lib/seo-keywords";
 import { approvedTestimonials } from "@/lib/testimonials";
 
 function Heading({
@@ -38,6 +41,7 @@ function Heading({
   );
 }
 export function HomeValue() {
+  const sections = Object.entries(seoFor("/").editorialSections);
   return (
     <section
       className={styles.section}
@@ -57,7 +61,11 @@ export function HomeValue() {
               Put the configuration, the cost, and the service scope in the same
               place. Choose what fits before you commit.
             </p>
-            <Link href="/compare/" prefetch={false} className="text-link">
+            <Link
+              href="/compare-cloud-service-prices/"
+              prefetch={false}
+              className="text-link"
+            >
               Compare your options <ArrowRight size={17} />
             </Link>
           </div>
@@ -85,8 +93,8 @@ export function HomeValue() {
                 </span>
                 <div>
                   <span className={styles.index}>0{i + 1}</span>
-                  <h3>{item.title}</h3>
-                  <p>{item.body}</p>
+                  <h3>{sections[i]?.[0] || item.title}</h3>
+                  <p>{sections[i]?.[1] || item.body}</p>
                 </div>
               </div>
             ))}
@@ -212,7 +220,11 @@ export function HomeReach() {
               From established hyperscalers to focused cloud platforms. Start
               with the ecosystem your work already relies on.
             </p>
-            <Link href="/providers/" prefetch={false} className="text-link">
+            <Link
+              href="/compare-cloud-provider-pricing/"
+              prefetch={false}
+              className="text-link"
+            >
               Explore cloud providers <ArrowUpRight size={17} />
             </Link>
             <div className={styles.independent}>
@@ -234,7 +246,7 @@ export function HomeReach() {
                 <Link
                   prefetch={false}
                   key={p.slug}
-                  href={`/providers/${p.slug}/`}
+                  href={providerPath(p.slug)}
                   className={styles.providerTile}
                 >
                   <ProviderIcon id={p.icon} />
@@ -260,21 +272,21 @@ export function HomeProof() {
       initials: "AI",
       title: "Compare AI configurations",
       body: "Explore model-access labels, request limits, and listed configurations before selecting a service.",
-      href: "/catalog/?category=aws",
+      href: "/cloud-service-pricing/?category=aws",
     },
     {
       profile: "SaaS Founder",
       initials: "SF",
       title: "Plan around the price",
       body: "Compare catalog prices across configurations. Keep service costs separate from cloud usage charges.",
-      href: "/catalog/",
+      href: "/cloud-service-pricing/",
     },
     {
       profile: "Cloud Engineer",
       initials: "CE",
       title: "Inspect the technical scope",
       body: "Review compute, platform, region, and service details in the Configuration Studio.",
-      href: "/catalog/",
+      href: "/cloud-service-pricing/",
     },
     {
       profile: "Agency Owner",
@@ -288,7 +300,7 @@ export function HomeProof() {
       initials: "SD",
       title: "Choose by your workload",
       body: "Move from product category to configuration, then compare up to three services side by side.",
-      href: "/compare/",
+      href: "/compare-cloud-service-prices/",
     },
     {
       profile: "IT Consultant",
@@ -443,7 +455,11 @@ export function HomeClose() {
             Build a cart around what your project needs.
           </p>
           <div className={styles.closeActions}>
-            <Link href="/catalog/" prefetch={false} className="btn primary">
+            <Link
+              href="/cloud-service-pricing/"
+              prefetch={false}
+              className="btn primary"
+            >
               Browse products
               <ArrowRight size={17} />
             </Link>

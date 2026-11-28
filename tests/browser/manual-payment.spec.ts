@@ -5,7 +5,7 @@ test("configured BEP-20 wallet is explicit and inactive without verified checkou
 }) => {
   for (const width of [1440, 820, 390, 320]) {
     await page.setViewportSize({ width, height: 1000 });
-    await page.goto("/products/aws-vcpu-accounts/", {
+    await page.goto("/products/buy-aws-ec2-setup/", {
       waitUntil: "networkidle",
     });
     const buys = page.getByRole("button", { name: "Buy Now", exact: true });

@@ -19,5 +19,417 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/catalog/",
+      "destination": "/cloud-service-pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/catalog",
+      "destination": "/cloud-service-pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/categories/",
+      "destination": "/shop-cloud-services-by-category/",
+      "permanent": true
+    },
+    {
+      "source": "/categories",
+      "destination": "/shop-cloud-services-by-category/",
+      "permanent": true
+    },
+    {
+      "source": "/compare/",
+      "destination": "/compare-cloud-service-prices/",
+      "permanent": true
+    },
+    {
+      "source": "/compare",
+      "destination": "/compare-cloud-service-prices/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/",
+      "destination": "/cloud-service-buying-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/guides",
+      "destination": "/cloud-service-buying-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/products/amazon-ses-accounts/",
+      "destination": "/products/buy-amazon-ses-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/products/amazon-ses-accounts",
+      "destination": "/products/buy-amazon-ses-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/products/aws-bedrock-ai-accounts/",
+      "destination": "/products/buy-aws-bedrock-api-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/aws-bedrock-ai-accounts",
+      "destination": "/products/buy-aws-bedrock-api-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/aws-credit-accounts/",
+      "destination": "/products/buy-aws-credit-consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/products/aws-credit-accounts",
+      "destination": "/products/buy-aws-credit-consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/products/aws-vcpu-accounts/",
+      "destination": "/products/buy-aws-ec2-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/aws-vcpu-accounts",
+      "destination": "/products/buy-aws-ec2-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/azure-accounts/",
+      "destination": "/products/buy-azure-account-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/azure-accounts",
+      "destination": "/products/buy-azure-account-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/azure-gpt-ai-accounts/",
+      "destination": "/products/buy-azure-openai-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/products/azure-gpt-ai-accounts",
+      "destination": "/products/buy-azure-openai-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/products/cloud-hosting/",
+      "destination": "/products/buy-cloud-hosting-plans/",
+      "permanent": true
+    },
+    {
+      "source": "/products/cloud-hosting",
+      "destination": "/products/buy-cloud-hosting-plans/",
+      "permanent": true
+    },
+    {
+      "source": "/products/digital-ocean-accounts/",
+      "destination": "/products/buy-digitalocean-droplet-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/digital-ocean-accounts",
+      "destination": "/products/buy-digitalocean-droplet-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/gcp-gemini-ai-accounts/",
+      "destination": "/products/buy-vertex-ai-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/products/gcp-gemini-ai-accounts",
+      "destination": "/products/buy-vertex-ai-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/products/google-cloud-accounts/",
+      "destination": "/products/buy-google-cloud-account-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/google-cloud-accounts",
+      "destination": "/products/buy-google-cloud-account-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/heroku-cloud-accounts/",
+      "destination": "/products/buy-heroku-deployment/",
+      "permanent": true
+    },
+    {
+      "source": "/products/heroku-cloud-accounts",
+      "destination": "/products/buy-heroku-deployment/",
+      "permanent": true
+    },
+    {
+      "source": "/products/hetzner-accounts/",
+      "destination": "/products/buy-hetzner-server-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/hetzner-accounts",
+      "destination": "/products/buy-hetzner-server-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/ibm-cloud-accounts/",
+      "destination": "/products/buy-ibm-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/ibm-cloud-accounts",
+      "destination": "/products/buy-ibm-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/ibm-cloud-consulting/",
+      "destination": "/products/buy-cloud-credit-consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/products/ibm-cloud-consulting",
+      "destination": "/products/buy-cloud-credit-consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/products/kamatera-accounts/",
+      "destination": "/products/buy-kamatera-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/kamatera-accounts",
+      "destination": "/products/buy-kamatera-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/linode-accounts/",
+      "destination": "/products/buy-linode-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/linode-accounts",
+      "destination": "/products/buy-linode-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/oracle-cloud-accounts/",
+      "destination": "/products/buy-oracle-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/oracle-cloud-accounts",
+      "destination": "/products/buy-oracle-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/ovhcloud-accounts/",
+      "destination": "/products/buy-ovhcloud-compute-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/ovhcloud-accounts",
+      "destination": "/products/buy-ovhcloud-compute-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/upcloud-accounts/",
+      "destination": "/products/buy-upcloud-server-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/upcloud-accounts",
+      "destination": "/products/buy-upcloud-server-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/vultr-cloud-accounts/",
+      "destination": "/products/buy-vultr-server-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/vultr-cloud-accounts",
+      "destination": "/products/buy-vultr-server-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/",
+      "destination": "/compare-cloud-provider-pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/providers",
+      "destination": "/compare-cloud-provider-pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/aws/",
+      "destination": "/providers/buy-aws-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/aws",
+      "destination": "/providers/buy-aws-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/azure/",
+      "destination": "/providers/buy-microsoft-azure-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/azure",
+      "destination": "/providers/buy-microsoft-azure-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/digital-ocean/",
+      "destination": "/providers/buy-digitalocean-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/digital-ocean",
+      "destination": "/providers/buy-digitalocean-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/google-cloud/",
+      "destination": "/providers/buy-google-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/google-cloud",
+      "destination": "/providers/buy-google-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/heroku/",
+      "destination": "/providers/buy-heroku-platform-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/heroku",
+      "destination": "/providers/buy-heroku-platform-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/hetzner/",
+      "destination": "/providers/buy-hetzner-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/hetzner",
+      "destination": "/providers/buy-hetzner-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/ibm/",
+      "destination": "/providers/buy-ibm-cloud-infrastructure-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/ibm",
+      "destination": "/providers/buy-ibm-cloud-infrastructure-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/kamatera/",
+      "destination": "/providers/buy-kamatera-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/kamatera",
+      "destination": "/providers/buy-kamatera-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/linode/",
+      "destination": "/providers/buy-linode-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/linode",
+      "destination": "/providers/buy-linode-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/oracle-cloud/",
+      "destination": "/providers/buy-oracle-cloud-infrastructure-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/oracle-cloud",
+      "destination": "/providers/buy-oracle-cloud-infrastructure-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/ovhcloud/",
+      "destination": "/providers/buy-ovhcloud-infrastructure-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/ovhcloud",
+      "destination": "/providers/buy-ovhcloud-infrastructure-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/upcloud/",
+      "destination": "/providers/buy-upcloud-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/upcloud",
+      "destination": "/providers/buy-upcloud-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/vultr/",
+      "destination": "/providers/buy-vultr-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/vultr",
+      "destination": "/providers/buy-vultr-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/products/aws-cloud-compute/",
+      "destination": "/products/buy-aws-ec2-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/aws-cloud-compute",
+      "destination": "/products/buy-aws-ec2-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/azure-ai-api/",
+      "destination": "/products/buy-azure-openai-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/products/azure-ai-api",
+      "destination": "/products/buy-azure-openai-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/products/authorized-cloud-setup/",
+      "destination": "/products/buy-azure-account-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/authorized-cloud-setup",
+      "destination": "/products/buy-azure-account-setup/",
+      "permanent": true
+    }
   ]
 }

@@ -38,6 +38,7 @@ test("service pages contain structured data without unapproved prices", () => {
     const f = path.join(root, "products", dir, "index.html");
     if (!fs.existsSync(f)) continue;
     const html = fs.readFileSync(f, "utf8");
+    if (/name="robots" content="noindex/.test(html)) continue;
     const m = html.match(
       /<script type="application\/ld\+json">(.*?)<\/script>/,
     );

@@ -1,0 +1,19 @@
+{
+  "scope": "Homepage local production export; lab results only",
+  "lighthouseVersion": "13.6.0",
+  "date": "2026-11-28",
+  "scores": {
+    "mobile": {
+      "performance": 93,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "desktop": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    }
+  }
+}

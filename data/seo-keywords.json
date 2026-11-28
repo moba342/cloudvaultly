@@ -1,360 +1,496 @@
 {
   "schemaVersion": 1,
-  "brand": "Saphry",
+  "brand": "CloudVaultly",
   "notes": [
     "Editorial keyword assignments, not search-volume research or ranking guarantees.",
     "Preserve catalog names, IDs, prices and technical facts.",
-    "Do not use buy-now or for-sale claims until authorization, inventory and payments are verified.",
+    "Purchase-oriented inquiry copy is permitted for existing service scopes. Actual buy-now, availability and checkout claims require authorization, inventory and connected payments.",
     "Category query states canonicalize to /catalog/ and are not additional indexable pages.",
-    "Master list is recorded privately in data/internal/seo-master-keywords.json. Unverified resale, irrelevant GPU/unsupported services and another brand/domain are not targeted. Stable existing URL slugs are preserved."
+    "Master list is recorded privately in data/internal/seo-master-keywords.json. Unverified resale, irrelevant GPU/unsupported services and another brand/domain are not targeted. Public URLs use data/seo-routes.json independently from stable catalog IDs."
   ],
   "pages": [
     {
       "url": "/",
-      "pageName": "Home",
-      "primaryKeyword": "Cloud Products Marketplace",
+      "pageName": "Buy Cloud Computing Services for Your Projects",
+      "primaryKeyword": "buy cloud computing services",
       "secondaryKeywords": [
-        "cloud infrastructure marketplace",
-        "cloud account comparison",
-        "cloud provider marketplace"
+        "order cloud infrastructure services",
+        "buy cloud services online",
+        "purchase cloud infrastructure",
+        "cloud services marketplace pricing",
+        "cloud computing services quote"
       ],
       "semanticKeywords": [
-        "configurations",
-        "pricing",
-        "technical specifications",
-        "providers",
-        "delivery",
-        "support"
+        "explore",
+        "services",
+        "cloud",
+        "environment",
+        "review",
+        "compute"
       ],
       "longTailKeywords": [
-        "Cloud Products Marketplace",
-        "cloud infrastructure marketplace"
+        "buy cloud computing services"
       ],
       "commercialKeywords": [
-        "Cloud Products Marketplace",
-        "cloud account comparison"
+        "buy cloud computing services"
       ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Cloud Products Marketplace & Infrastructure | Saphry",
-      "metaDescription": "Explore our cloud products marketplace. Compare AWS, Azure, Google Cloud and DigitalOcean configurations, listed prices and technical specifications.",
-      "h1": "Premium Cloud Products Marketplace & Infrastructure",
-      "openingParagraph": "Compare AWS, Microsoft Azure, Google Cloud and DigitalOcean in our cloud infrastructure marketplace. Use cloud account comparison to review listed pricing and technical specifications across our cloud provider marketplace.",
+      "seoTitle": "Buy Cloud Computing Services | CloudVaultly",
+      "metaDescription": "Explore cloud computing, hosting and AI integration services. Compare configurations across providers and prepare a purchase inquiry based on your workload.",
+      "h1": "Buy Cloud Computing Services for Your Projects",
+      "openingParagraph": "Explore services for your own cloud environment. Review compute, AI and hosting options, compare listed prices, and confirm the service scope before committing.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "Owner-approved service research / purchase inquiry; no checkout or inventory claims",
+      "manualEditorial": true,
+      "editorialSections": {
+        "Cloud infrastructure service options": "Select compute, application hosting or AI integration based on your project rather than a platform name alone.",
+        "Compare pricing and configurations": "Open the catalog for listed USD prices and distinguish one-time service fees from ongoing provider charges.",
+        "Prepare your purchase inquiry": "Shortlist the configuration, describe your workload and confirm the final scope before purchase."
+      },
+      "editorialContext": "To buy cloud computing services, compare cloud services marketplace pricing before you buy cloud services online. If you plan to purchase cloud infrastructure or order cloud infrastructure services, prepare a cloud computing services quote and confirm the scope first.",
+      "editorialLinks": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "primarySource": "Owner-supplied primary URL strategy"
     },
     {
-      "url": "/catalog/",
-      "pageName": "All Products",
-      "primaryKeyword": "Cloud Product Catalog",
+      "url": "/cloud-service-pricing/",
+      "pageName": "Cloud Service Pricing and Product Catalog",
+      "primaryKeyword": "cloud service pricing",
       "secondaryKeywords": [
-        "cloud account pricing",
-        "cloud account comparison",
-        "compare cloud accounts"
+        "compare cloud service packages",
+        "cloud service catalog prices",
+        "purchase cloud service configurations",
+        "order cloud service packages",
+        "cloud configuration quote"
       ],
       "semanticKeywords": [
-        "configurations",
-        "pricing",
-        "technical specifications",
-        "service request",
-        "product categories"
+        "service",
+        "category",
+        "project",
+        "configuration",
+        "details",
+        "review"
       ],
-      "longTailKeywords": ["Cloud Product Catalog", "cloud account pricing"],
+      "longTailKeywords": [
+        "cloud service pricing"
+      ],
       "commercialKeywords": [
-        "Cloud Product Catalog",
-        "cloud account comparison"
+        "cloud service pricing"
       ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Cloud Product Catalog | Compare Configurations | Saphry",
-      "metaDescription": "Browse the cloud product catalog for AWS, Azure, Google Cloud and more. Compare listed prices and configurations, then review details for your request.",
-      "h1": "Cloud Product Catalog",
-      "openingParagraph": "Start your cloud account comparison with the Cloud Product Catalog. Use product categories to compare cloud accounts, review cloud account pricing and technical specifications, and choose configurations for your service request.",
+      "seoTitle": "Cloud Service Pricing & Product Catalog | CloudVaultly",
+      "metaDescription": "Browse cloud service packages, compare listed configuration prices and review technical requirements before preparing a purchase inquiry with CloudVaultly.",
+      "h1": "Cloud Service Pricing and Product Catalog",
+      "openingParagraph": "Find the service category that fits your project, open its configuration details, and review listed service fees separately from provider usage charges.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "Owner-approved service research / purchase inquiry; no checkout or inventory claims",
+      "manualEditorial": true,
+      "editorialSections": {
+        "Browse service packages": "Filter the catalog by platform and open the product detail to see its configuration options.",
+        "Compare configuration pricing": "Compare listed configuration prices on the same basis; quote-only services need an individual scope.",
+        "Select a service for your project": "Save your chosen configurations in the request cart and review the technical requirements before contacting the seller."
+      },
+      "editorialContext": "Use this catalog to compare cloud service packages and cloud service catalog prices. Before you purchase cloud service configurations or order cloud service packages, prepare a cloud configuration quote and confirm the requirements.",
+      "editorialLinks": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "primarySource": "Owner-supplied primary URL strategy"
     },
     {
-      "url": "/categories/",
-      "pageName": "Product Categories",
-      "primaryKeyword": "Cloud Product Categories",
+      "url": "/shop-cloud-services-by-category/",
+      "pageName": "Shop Cloud Services by Category",
+      "primaryKeyword": "shop cloud services by category",
       "secondaryKeywords": [
-        "cloud account comparison",
-        "cloud provider marketplace",
-        "compare cloud providers"
+        "buy compute services",
+        "buy AI integration services",
+        "purchase infrastructure services",
+        "shop cloud service packages",
+        "cloud service category pricing"
       ],
       "semanticKeywords": [
+        "start",
+        "workload",
+        "provider",
+        "browse",
+        "categories",
+        "right"
+      ],
+      "longTailKeywords": [
+        "shop cloud services by category"
+      ],
+      "commercialKeywords": [
+        "shop cloud services by category"
+      ],
+      "transactionalKeywords": [],
+      "productBuyingKeywords": [],
+      "searchIntent": "commercial investigation",
+      "seoTitle": "Shop Cloud Services by Category | CloudVaultly",
+      "metaDescription": "Browse compute, hosting, AI and cloud consulting categories. Compare service options and open individual configurations to review pricing and scope.",
+      "h1": "Shop Cloud Services by Category",
+      "openingParagraph": "Start with your workload rather than a provider name. Browse categories for the right type of setup, integration or consulting service before comparing plans.",
+      "indexable": true,
+      "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
+      "masterKeywordRole": "Owner-approved service research / purchase inquiry; no checkout or inventory claims",
+      "manualEditorial": true,
+      "editorialSections": {
+        "Compute and hosting services": "Browse infrastructure by platform and identify the category that matches your application.",
+        "AI integration options": "For AI projects, compare model integration requirements with the compute and hosting needs of your application.",
+        "Cloud consulting packages": "Open the relevant product page for details, or compare selected configurations before preparing a request."
+      },
+      "editorialContext": "Compare cloud service category pricing as you shop cloud service packages. Whether you intend to buy compute services, buy AI integration services or purchase infrastructure services, review the listed configuration and confirm its scope before purchase.",
+      "editorialLinks": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "primarySource": "Owner-supplied primary URL strategy"
+    },
+    {
+      "url": "/compare-cloud-provider-pricing/",
+      "pageName": "Compare Cloud Provider Pricing",
+      "primaryKeyword": "compare cloud provider pricing",
+      "secondaryKeywords": [
+        "shop cloud services by provider",
+        "cloud platform service prices",
+        "cloud provider service quotes",
+        "compare cloud platform offers",
+        "purchase cloud platform services"
+      ],
+      "semanticKeywords": [
+        "choose",
         "platform",
-        "configurations",
-        "pricing",
-        "published products",
-        "technical specifications"
+        "already",
+        "compare",
+        "options",
+        "project"
       ],
       "longTailKeywords": [
-        "Cloud Product Categories",
-        "cloud account comparison"
+        "compare cloud provider pricing"
       ],
       "commercialKeywords": [
-        "Cloud Product Categories",
-        "cloud provider marketplace"
+        "compare cloud provider pricing"
       ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Cloud Product Categories | Browse Platforms | Saphry",
-      "metaDescription": "Explore cloud product categories across AWS, Azure, Google Cloud and more. Find published configurations, compare pricing and choose a platform for your workload.",
-      "h1": "Cloud Product Categories",
-      "openingParagraph": "Use Cloud Product Categories for cloud account comparison across our cloud provider marketplace. Compare cloud providers by platform, then review published products, configurations, pricing and technical specifications.",
+      "seoTitle": "Compare Cloud Provider Pricing & Services | CloudVaultly",
+      "metaDescription": "Explore cloud platforms and compare their listed service options, pricing and requirements. Select a provider to review configurations before purchase.",
+      "h1": "Compare Cloud Provider Pricing",
+      "openingParagraph": "Choose the platform your team already uses or compare options for a new project. Each provider listing links to relevant services and their configuration details.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "Owner-approved service research / purchase inquiry; no checkout or inventory claims",
+      "manualEditorial": true,
+      "editorialSections": {
+        "Browse supported cloud providers": "Start with the provider that supports your application stack or existing cloud environment.",
+        "Compare platform service pricing": "Review the platform-specific service fees and the provider\u2019s own usage charges separately.",
+        "Find a suitable service": "Follow the provider listing to the individual product page where configurations and scope are described."
+      },
+      "editorialContext": "Use the directory to shop cloud services by provider and compare cloud platform offers. Review cloud platform service prices and cloud provider service quotes before you purchase cloud platform services.",
+      "editorialLinks": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "primarySource": "Owner-supplied primary URL strategy"
     },
     {
-      "url": "/providers/",
-      "pageName": "Cloud Providers",
-      "primaryKeyword": "Cloud Provider Directory",
+      "url": "/cloud-service-buying-guide/",
+      "pageName": "Cloud Service Buying Guide",
+      "primaryKeyword": "cloud service buying guide",
       "secondaryKeywords": [
-        "compare cloud providers",
-        "cloud computing comparison",
-        "cloud platform marketplace"
+        "cloud purchase planning",
+        "cloud service purchase checklist",
+        "cloud service quote comparison guide",
+        "cloud hosting buying checklist",
+        "cloud setup purchase guide"
       ],
       "semanticKeywords": [
-        "platform",
-        "product configurations",
-        "pricing",
-        "service request",
-        "coverage"
+        "guides",
+        "prepare",
+        "realistic",
+        "cloud",
+        "purchasing",
+        "decision"
       ],
       "longTailKeywords": [
-        "Cloud Provider Directory",
-        "compare cloud providers"
+        "cloud service buying guide"
       ],
       "commercialKeywords": [
-        "Cloud Provider Directory",
-        "cloud computing comparison"
-      ],
-      "transactionalKeywords": [],
-      "productBuyingKeywords": [],
-      "searchIntent": "commercial investigation",
-      "seoTitle": "Cloud Provider Directory | Compare Platforms | Saphry",
-      "metaDescription": "Browse our cloud provider directory for AWS, Azure, Google Cloud, IBM Cloud and more. Explore published product configurations, pricing and platform coverage.",
-      "h1": "Cloud Provider Directory",
-      "openingParagraph": "Compare cloud providers in the Cloud Provider Directory. Use cloud computing comparison to review platform coverage, product configurations and pricing across our cloud platform marketplace before preparing a service request.",
-      "indexable": true,
-      "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
-    },
-    {
-      "url": "/guides/",
-      "pageName": "Buying Guide",
-      "primaryKeyword": "Cloud Product Buying Guide",
-      "secondaryKeywords": [
-        "cloud account pricing",
-        "cloud account comparison",
-        "cloud account security"
-      ],
-      "semanticKeywords": [
-        "availability",
-        "provider authorization",
-        "cart",
-        "checkout",
-        "quantities"
-      ],
-      "longTailKeywords": [
-        "Cloud Product Buying Guide",
-        "cloud account pricing"
-      ],
-      "commercialKeywords": [
-        "Cloud Product Buying Guide",
-        "cloud account comparison"
+        "cloud service buying guide"
       ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "informational and commercial investigation",
-      "seoTitle": "Cloud Product Buying Guide | Compare & Configure | Saphry",
-      "metaDescription": "Read the cloud product buying guide to compare configurations, understand listed USD prices and prepare a request. Check availability before planning a purchase.",
-      "h1": "Cloud Product Buying Guide",
-      "openingParagraph": "Use the Cloud Product Buying Guide for cloud account comparison, cloud account pricing and cloud account security. Review configurations, USD pricing, cloud usage charges and availability before preparing a service request.",
+      "seoTitle": "Cloud Service Buying Guide | CloudVaultly",
+      "metaDescription": "Plan your cloud service purchase with practical guidance on comparing quotes, ownership, usage charges and configuration requirements before committing.",
+      "h1": "Cloud Service Buying Guide",
+      "openingParagraph": "Use these guides to prepare a realistic cloud purchasing decision. Check ownership, provider eligibility, ongoing usage costs and the deliverables included in a service quote.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "Owner-approved service research / purchase inquiry; no checkout or inventory claims",
+      "manualEditorial": true,
+      "editorialSections": {
+        "Before purchasing a cloud service": "Define your workload, region, budget and ownership requirements before selecting a service.",
+        "Compare quotes and ownership terms": "Ask for a written scope that separates service fees, eligible credits, taxes and ongoing provider charges.",
+        "Understand recurring usage charges": "Keep credentials out of your request and confirm the delivery method before payment."
+      },
+      "editorialContext": "Use this cloud service buying guide for cloud purchase planning and a cloud service purchase checklist. A cloud service quote comparison guide, cloud hosting buying checklist and cloud setup purchase guide help you review scope before committing.",
+      "editorialLinks": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "primarySource": "Owner-supplied primary URL strategy"
     },
     {
       "url": "/faq/",
       "pageName": "FAQ",
-      "primaryKeyword": "Cloud Marketplace FAQ",
+      "primaryKeyword": "cloud service purchase questions",
       "secondaryKeywords": [
-        "cloud account pricing",
-        "cloud credits eligibility",
-        "cloud account security"
+        "cloud purchase pricing questions",
+        "cloud service delivery questions",
+        "cloud service order requirements",
+        "cloud service eligibility questions",
+        "cloud purchase terms"
       ],
       "semanticKeywords": [
-        "configurations",
-        "service requests",
-        "provider requirements",
-        "purchase",
-        "accounts"
+        "review",
+        "common",
+        "questions",
+        "selecting",
+        "cloud",
+        "service"
       ],
-      "longTailKeywords": ["Cloud Marketplace FAQ", "cloud account pricing"],
+      "longTailKeywords": [
+        "cloud service purchase questions"
+      ],
       "commercialKeywords": [
-        "Cloud Marketplace FAQ",
-        "cloud credits eligibility"
+        "cloud service purchase questions"
       ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "informational",
-      "seoTitle": "Cloud Marketplace FAQ | Pricing & Delivery | Saphry",
-      "metaDescription": "Read the cloud marketplace FAQ for answers about pricing, account ownership, credits, service scope and delivery. Understand requirements before requesting a product.",
-      "h1": "Cloud Marketplace FAQ",
-      "openingParagraph": "Read the Cloud Marketplace FAQ about cloud account pricing, cloud credits eligibility and cloud account security. Understand configurations, service requests, customer-owned accounts and provider requirements before purchase.",
+      "seoTitle": "Cloud Service Purchase FAQ | CloudVaultly",
+      "metaDescription": "Review answers about cloud service prices, account ownership, eligibility, delivery and the purchase inquiry process before selecting a configuration.",
+      "h1": "Cloud Service Purchase FAQ",
+      "openingParagraph": "Review common questions before selecting a cloud service. Check pricing, ownership and delivery requirements.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "Owner-approved service research / purchase inquiry; no checkout or inventory claims",
+      "manualEditorial": true,
+      "editorialSections": {},
+      "editorialContext": "These cloud service purchase questions cover cloud purchase pricing questions, cloud service delivery questions and cloud service order requirements. Review cloud service eligibility questions and cloud purchase terms before preparing an inquiry.",
+      "editorialLinks": [],
+      "primarySource": "Owner-supplied primary URL strategy"
     },
     {
       "url": "/contact/",
       "pageName": "Contact",
-      "primaryKeyword": "Cloud Marketplace Support",
+      "primaryKeyword": "cloud service quote inquiry",
       "secondaryKeywords": [
-        "cloud account setup",
-        "cloud server configuration",
-        "cloud account pricing"
+        "request cloud service pricing",
+        "cloud infrastructure quote request",
+        "cloud hosting service inquiry",
+        "cloud setup service quote",
+        "request cloud configuration pricing"
       ],
       "semanticKeywords": [
-        "cloud provider requirements",
-        "contact",
-        "local draft",
-        "support request",
-        "email"
+        "describe",
+        "preferred",
+        "platform",
+        "workload",
+        "configuration",
+        "credentials"
       ],
-      "longTailKeywords": ["Cloud Marketplace Support", "cloud account setup"],
+      "longTailKeywords": [
+        "cloud service quote inquiry"
+      ],
       "commercialKeywords": [
-        "Cloud Marketplace Support",
-        "cloud server configuration"
+        "cloud service quote inquiry"
       ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "support and pre-purchase investigation",
-      "seoTitle": "Cloud Marketplace Support | Product Inquiries | Saphry",
-      "metaDescription": "Prepare a cloud marketplace support inquiry about product configurations, pricing and delivery. Save your questions as a local draft; no message is submitted.",
-      "h1": "Cloud Marketplace Support",
-      "openingParagraph": "Prepare Cloud Marketplace Support questions about cloud account setup, cloud server configuration and cloud account pricing. This contact page saves a local draft about configurations, delivery and cloud provider requirements; it does not submit a support request.",
+      "seoTitle": "Contact CloudVaultly for Cloud Service Quotes | CloudVaultly",
+      "metaDescription": "Prepare a cloud service inquiry with your platform, workload and configuration requirements. Confirm the scope and pricing before making a purchase.",
+      "h1": "Request a Cloud Service Quote",
+      "openingParagraph": "Describe your preferred platform, workload and configuration. Do not send credentials or identity documents.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "Owner-approved service research / purchase inquiry; no checkout or inventory claims",
+      "manualEditorial": true,
+      "editorialSections": {},
+      "editorialContext": "For a cloud service quote inquiry, request cloud service pricing with clear project requirements. A cloud infrastructure quote request, cloud hosting service inquiry or cloud setup service quote should explain the intended workload; request cloud configuration pricing without sending credentials.",
+      "editorialLinks": [],
+      "primarySource": "Owner-supplied primary URL strategy"
     },
     {
-      "url": "/compare/",
-      "pageName": "Compare",
-      "primaryKeyword": "Cloud Product Comparison",
+      "url": "/compare-cloud-service-prices/",
+      "pageName": "Compare Cloud Service Prices",
+      "primaryKeyword": "compare cloud service prices",
       "secondaryKeywords": [
-        "compare cloud providers",
-        "compare cloud infrastructure",
-        "cloud computing comparison"
+        "compare cloud service quotes",
+        "compare cloud setup costs",
+        "cloud infrastructure price comparison",
+        "compare cloud configuration offers",
+        "compare cloud deployment pricing"
       ],
       "semanticKeywords": [
-        "cloud product comparison",
-        "products",
-        "service request",
         "compare",
-        "configuration"
+        "options",
+        "considering",
+        "basis",
+        "review",
+        "setup"
       ],
       "longTailKeywords": [
-        "Cloud Product Comparison",
-        "compare cloud providers"
+        "compare cloud service prices"
       ],
       "commercialKeywords": [
-        "Cloud Product Comparison",
-        "compare cloud infrastructure"
+        "compare cloud service prices"
       ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Cloud Product Comparison | Prices & Specifications | Saphry",
-      "metaDescription": "Use cloud product comparison to review up to three services. Compare listed prices, providers and configurations before preparing your cloud service request.",
-      "h1": "Cloud Product Comparison",
-      "openingParagraph": "Use Cloud Product Comparison to compare cloud providers, configurations, technical specifications and listed pricing. Compare cloud infrastructure through cloud computing comparison for up to three products before preparing a service request.",
+      "seoTitle": "Compare Cloud Service Prices & Specifications | CloudVaultly",
+      "metaDescription": "Compare selected cloud configurations side by side, including listed service fees and technical requirements, before making a purchase decision.",
+      "h1": "Compare Cloud Service Prices",
+      "openingParagraph": "Compare the options you are considering on the same basis. Review the setup scope, technical fit and quoted fee separately from recurring usage.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "Owner-approved service research / purchase inquiry; no checkout or inventory claims",
+      "manualEditorial": true,
+      "editorialSections": {
+        "Compare selected configurations": "Add up to three listed services to the comparison view.",
+        "Review service cost differences": "Review capacity, platform, requirements and listed service fees together; missing values are not confirmed capabilities.",
+        "Choose the right service scope": "Open the preferred product and check its configuration details before preparing the purchase request."
+      },
+      "editorialContext": "Use cloud infrastructure price comparison to compare cloud setup costs and compare cloud service quotes. Compare cloud configuration offers and compare cloud deployment pricing on an equivalent scope, separately from provider usage charges.",
+      "editorialLinks": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ],
+      "primarySource": "Owner-supplied primary URL strategy"
     },
     {
-      "url": "/products/cloud-hosting/",
-      "pageName": "Cloud hosting",
-      "primaryKeyword": "Cloud hosting",
+      "url": "/products/buy-cloud-hosting-plans/",
+      "pageName": "Buy Cloud Hosting Services for Your Project",
+      "primaryKeyword": "buy cloud hosting plans",
       "secondaryKeywords": [
-        "cloud hosting pricing",
-        "cloud hosting for businesses",
-        "cloud hosting for SaaS"
+        "order cloud hosting plans",
+        "website cloud hosting pricing",
+        "purchase managed cloud hosting services",
+        "cloud application hosting quote",
+        "compare cloud hosting prices"
       ],
       "semanticKeywords": [
-        "credits",
-        "quotas",
-        "regions",
-        "model access",
-        "eligibility",
-        "authorization",
-        "request"
+        "select",
+        "hosting",
+        "scope",
+        "suits",
+        "website",
+        "application"
       ],
       "longTailKeywords": [
-        "What does the Cloud hosting price cover?",
-        "Cloud hosting configurations"
+        "buy cloud hosting plans"
       ],
-      "commercialKeywords": ["Cloud hosting configurations"],
+      "commercialKeywords": [
+        "buy cloud hosting plans"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Cloud hosting configurations"],
+      "productBuyingKeywords": [
+        "buy cloud hosting plans"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Cloud hosting | Pricing & Configurations | Saphry",
-      "metaDescription": "Review Cloud hosting configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
-      "h1": "Cloud hosting",
-      "openingParagraph": "Review Cloud hosting requirements and cloud hosting pricing for websites or applications. Compare the scope of cloud hosting for businesses and cloud hosting for SaaS; this service is quote-only and requires scope confirmation.",
+      "seoTitle": "Buy Cloud Hosting Plans for Websites & Apps | CloudVaultly",
+      "metaDescription": "Compare cloud hosting for websites and web applications. Request a tailored quote based on your workload, infrastructure needs and deployment requirements.",
+      "h1": "Buy Cloud Hosting Plans for Your Project",
+      "openingParagraph": "Select a hosting scope that suits your website or application. Clarify traffic, storage, deployment and support requirements so the service quote reflects what your project actually needs.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review Cloud hosting requirements and cloud hosting pricing for websites or applications. Compare the scope of cloud hosting for businesses and cloud hosting for SaaS; this service is quote-only and requires scope confirmation.",
-      "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "masterKeywordRole": "Owner-approved service research / purchase inquiry; no checkout or inventory claims",
+      "primarySource": "Owner-supplied primary URL strategy",
+      "manualEditorial": true,
+      "editorialSections": {
+        "Website and application hosting options": "Choose website hosting for content-focused projects or application hosting for backend workloads.",
+        "Hosting requirements and deployment scope": "Define traffic, storage, deployment and support requirements to establish an appropriate scope.",
+        "Request a cloud hosting quote": "Request a quote based on the actual hosting requirements and distinguish service fees from cloud usage."
+      },
+      "editorialContext": "Before you order cloud hosting plans, compare cloud hosting prices and website cloud hosting pricing. To purchase managed cloud hosting services, request a cloud application hosting quote that separates the service scope from provider charges.",
+      "editorialLinks": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ]
     },
     {
-      "url": "/products/ibm-cloud-consulting/",
-      "pageName": "Cloud credit consulting",
-      "primaryKeyword": "Cloud credit consulting",
+      "url": "/products/buy-cloud-credit-consulting/",
+      "pageName": "Cloud Credit Consulting Services",
+      "primaryKeyword": "buy cloud credit consulting services",
       "secondaryKeywords": [
-        "IBM Cloud credit consulting",
-        "IBM Cloud credits",
-        "cloud credits eligibility"
+        "cloud credit consulting pricing",
+        "order cloud credit program assistance",
+        "startup cloud credit consulting fees",
+        "enterprise cloud credit consulting quote",
+        "purchase cloud credit management services"
       ],
       "semanticKeywords": [
-        "credits",
-        "quotas",
-        "regions",
-        "model access",
+        "evaluate",
+        "credit",
+        "programs",
+        "organization",
         "eligibility",
-        "authorization",
-        "request"
+        "anticipated"
       ],
       "longTailKeywords": [
-        "What does the Cloud credit consulting price cover?",
-        "Cloud credit consulting configurations"
+        "buy cloud credit consulting services"
       ],
-      "commercialKeywords": ["Cloud credit consulting configurations"],
+      "commercialKeywords": [
+        "buy cloud credit consulting services"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Cloud credit consulting configurations"],
+      "productBuyingKeywords": [
+        "buy cloud credit consulting services"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Cloud credit consulting | Pricing & Configurations | Saphry",
-      "metaDescription": "Review Cloud credit consulting configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
-      "h1": "Cloud credit consulting",
-      "openingParagraph": "Cloud credit consulting covers IBM Cloud credit consulting requirements, IBM Cloud credits and cloud credits eligibility. Review program criteria and cost-planning scope; consulting does not guarantee approval or a credit award.",
+      "seoTitle": "Buy Cloud Credit Consulting Services | CloudVaultly",
+      "metaDescription": "Request cloud credit consulting for eligible projects. Review program criteria, application readiness and cloud spending plans without assuming credit approval.",
+      "h1": "Buy cloud credit consulting services",
+      "openingParagraph": "Evaluate credit programs against your organization\u2019s eligibility and anticipated workload. Consulting can help organize requirements and cost forecasts, but the cloud provider determines awards and terms.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Cloud credit consulting covers IBM Cloud credit consulting requirements, IBM Cloud credits and cloud credits eligibility. Review program criteria and cost-planning scope; consulting does not guarantee approval or a credit award.",
-      "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "master"
+      "masterKeywordRole": "Owner-approved service research / purchase inquiry; no checkout or inventory claims",
+      "primarySource": "Owner-supplied primary URL strategy",
+      "manualEditorial": true,
+      "editorialSections": {
+        "Cloud program eligibility review": "Compare provider credit programs by eligibility and business needs.",
+        "Cloud budget and cost planning": "Build a budget around anticipated cloud consumption rather than an unconfirmed credit award.",
+        "Consulting scope and quote": "Request a consulting quote for eligibility review and cost planning; no credit approval is guaranteed."
+      },
+      "editorialContext": "Compare cloud credit consulting pricing and startup cloud credit consulting fees before you order cloud credit program assistance. For an enterprise cloud credit consulting quote or to purchase cloud credit management services, confirm eligibility and the consulting scope first.",
+      "editorialLinks": [
+        "/cloud-service-pricing/",
+        "/compare-cloud-service-prices/",
+        "/contact/"
+      ]
     },
     {
-      "url": "/products/aws-vcpu-accounts/",
+      "url": "/products/buy-aws-ec2-setup/",
       "pageName": "AWS vCPU Accounts",
       "primaryKeyword": "AWS vCPU Accounts",
       "secondaryKeywords": [
@@ -375,11 +511,15 @@
         "What does the AWS vCPU Accounts price cover?",
         "AWS vCPU Accounts configurations"
       ],
-      "commercialKeywords": ["AWS vCPU Accounts configurations"],
+      "commercialKeywords": [
+        "AWS vCPU Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["AWS vCPU Accounts configurations"],
+      "productBuyingKeywords": [
+        "AWS vCPU Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "AWS vCPU Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "AWS vCPU Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review AWS vCPU Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "AWS vCPU Accounts",
       "openingParagraph": "Review AWS vCPU pricing for the listed AWS vCPU Accounts configurations. Compare AWS account pricing and capacity labels for your AWS cloud infrastructure; provider quotas and delivery require verification.",
@@ -387,10 +527,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review AWS vCPU pricing for the listed AWS vCPU Accounts configurations. Compare AWS account pricing and capacity labels for your AWS cloud infrastructure; provider quotas and delivery require verification.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "master"
+      "primarySource": "master",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/aws-credit-accounts/",
+      "url": "/products/buy-aws-credit-consulting/",
       "pageName": "AWS Credits Accounts",
       "primaryKeyword": "AWS Credits Accounts",
       "secondaryKeywords": [
@@ -411,11 +555,15 @@
         "What does the AWS Credits Accounts price cover?",
         "AWS Credits Accounts configurations"
       ],
-      "commercialKeywords": ["AWS Credits Accounts configurations"],
+      "commercialKeywords": [
+        "AWS Credits Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["AWS Credits Accounts configurations"],
+      "productBuyingKeywords": [
+        "AWS Credits Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "AWS Credits Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "AWS Credits Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review AWS Credits Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "AWS Credits Accounts",
       "openingParagraph": "Review the listed AWS Credits Accounts configurations and AWS credits pricing labels. AWS cloud credits and AWS promotional credits follow provider eligibility and transfer terms; a listed balance is not a verified entitlement.",
@@ -423,10 +571,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review the listed AWS Credits Accounts configurations and AWS credits pricing labels. AWS cloud credits and AWS promotional credits follow provider eligibility and transfer terms; a listed balance is not a verified entitlement.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/aws-bedrock-ai-accounts/",
+      "url": "/products/buy-aws-bedrock-api-setup/",
       "pageName": "AWS Bedrock AI Accounts",
       "primaryKeyword": "AWS Bedrock AI Accounts",
       "secondaryKeywords": [
@@ -447,11 +599,15 @@
         "What does the AWS Bedrock AI Accounts price cover?",
         "AWS Bedrock AI Accounts configurations"
       ],
-      "commercialKeywords": ["AWS Bedrock AI Accounts configurations"],
+      "commercialKeywords": [
+        "AWS Bedrock AI Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["AWS Bedrock AI Accounts configurations"],
+      "productBuyingKeywords": [
+        "AWS Bedrock AI Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "AWS Bedrock AI Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "AWS Bedrock AI Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review AWS Bedrock AI Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "AWS Bedrock AI Accounts",
       "openingParagraph": "Review AWS Bedrock AI Accounts configuration labels and AWS Bedrock RPM limits. AWS Bedrock model access requires verification; Amazon Bedrock API pricing and usage charges are separate from the listed configuration price.",
@@ -459,10 +615,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review AWS Bedrock AI Accounts configuration labels and AWS Bedrock RPM limits. AWS Bedrock model access requires verification; Amazon Bedrock API pricing and usage charges are separate from the listed configuration price.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/azure-accounts/",
+      "url": "/products/buy-azure-account-setup/",
       "pageName": "Azure Accounts",
       "primaryKeyword": "Azure Accounts",
       "secondaryKeywords": [
@@ -483,11 +643,15 @@
         "What does the Azure Accounts price cover?",
         "Azure Accounts configurations"
       ],
-      "commercialKeywords": ["Azure Accounts configurations"],
+      "commercialKeywords": [
+        "Azure Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Azure Accounts configurations"],
+      "productBuyingKeywords": [
+        "Azure Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Azure Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "Azure Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Azure Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Azure Accounts",
       "openingParagraph": "Compare Azure account pricing across the listed Azure Accounts configurations. Review Azure pay as you go and trial labels; Azure free trial eligibility, credits and delivery require provider verification.",
@@ -495,10 +659,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Compare Azure account pricing across the listed Azure Accounts configurations. Review Azure pay as you go and trial labels; Azure free trial eligibility, credits and delivery require provider verification.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/azure-gpt-ai-accounts/",
+      "url": "/products/buy-azure-openai-integration/",
       "pageName": "Azure GPT AI Accounts",
       "primaryKeyword": "Azure GPT AI Accounts",
       "secondaryKeywords": [
@@ -519,11 +687,15 @@
         "What does the Azure GPT AI Accounts price cover?",
         "Azure GPT AI Accounts configurations"
       ],
-      "commercialKeywords": ["Azure GPT AI Accounts configurations"],
+      "commercialKeywords": [
+        "Azure GPT AI Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Azure GPT AI Accounts configurations"],
+      "productBuyingKeywords": [
+        "Azure GPT AI Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Azure GPT AI Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "Azure GPT AI Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Azure GPT AI Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Azure GPT AI Accounts",
       "openingParagraph": "Compare supplied Azure GPT AI Accounts configurations for Azure AI infrastructure. Azure OpenAI API pricing is separate from configuration prices; Azure OpenAI quota management and model access are subject to provider verification.",
@@ -531,10 +703,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Compare supplied Azure GPT AI Accounts configurations for Azure AI infrastructure. Azure OpenAI API pricing is separate from configuration prices; Azure OpenAI quota management and model access are subject to provider verification.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/digital-ocean-accounts/",
+      "url": "/products/buy-digitalocean-droplet-setup/",
       "pageName": "Digital Ocean Accounts",
       "primaryKeyword": "Digital Ocean Accounts",
       "secondaryKeywords": [
@@ -555,11 +731,15 @@
         "What does the Digital Ocean Accounts price cover?",
         "Digital Ocean Accounts configurations"
       ],
-      "commercialKeywords": ["Digital Ocean Accounts configurations"],
+      "commercialKeywords": [
+        "Digital Ocean Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Digital Ocean Accounts configurations"],
+      "productBuyingKeywords": [
+        "Digital Ocean Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Digital Ocean Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "Digital Ocean Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Digital Ocean Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Digital Ocean Accounts",
       "openingParagraph": "Review DigitalOcean account pricing for the listed Digital Ocean Accounts configurations. DigitalOcean Droplet pricing and underlying DigitalOcean cloud services are charged separately; capacity and access require confirmation.",
@@ -567,10 +747,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review DigitalOcean account pricing for the listed Digital Ocean Accounts configurations. DigitalOcean Droplet pricing and underlying DigitalOcean cloud services are charged separately; capacity and access require confirmation.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/google-cloud-accounts/",
+      "url": "/products/buy-google-cloud-account-setup/",
       "pageName": "Google Cloud Accounts",
       "primaryKeyword": "Google Cloud Accounts",
       "secondaryKeywords": [
@@ -591,11 +775,15 @@
         "What does the Google Cloud Accounts price cover?",
         "Google Cloud Accounts configurations"
       ],
-      "commercialKeywords": ["Google Cloud Accounts configurations"],
+      "commercialKeywords": [
+        "Google Cloud Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Google Cloud Accounts configurations"],
+      "productBuyingKeywords": [
+        "Google Cloud Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Google Cloud Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "Google Cloud Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Google Cloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Google Cloud Accounts",
       "openingParagraph": "Compare Google Cloud Accounts configurations and Google Cloud account pricing. Google Cloud credits and Google Cloud free trial eligibility are subject to provider rules; listed balances and access require confirmation.",
@@ -603,10 +791,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Compare Google Cloud Accounts configurations and Google Cloud account pricing. Google Cloud credits and Google Cloud free trial eligibility are subject to provider rules; listed balances and access require confirmation.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "master"
+      "primarySource": "master",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/gcp-gemini-ai-accounts/",
+      "url": "/products/buy-vertex-ai-integration/",
       "pageName": "GCP VT Gemini AI Accounts",
       "primaryKeyword": "GCP VT Gemini AI Accounts",
       "secondaryKeywords": [
@@ -627,11 +819,15 @@
         "What does the GCP VT Gemini AI Accounts price cover?",
         "GCP VT Gemini AI Accounts configurations"
       ],
-      "commercialKeywords": ["GCP VT Gemini AI Accounts configurations"],
+      "commercialKeywords": [
+        "GCP VT Gemini AI Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["GCP VT Gemini AI Accounts configurations"],
+      "productBuyingKeywords": [
+        "GCP VT Gemini AI Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "GCP VT Gemini AI Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "GCP VT Gemini AI Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review GCP VT Gemini AI Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "GCP VT Gemini AI Accounts",
       "openingParagraph": "Review supplied GCP VT Gemini AI Accounts labels for Gemini AI infrastructure. Vertex AI pricing and Google Gemini API pricing are provider usage charges, separate from configuration prices; access and quotas require verification.",
@@ -639,10 +835,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review supplied GCP VT Gemini AI Accounts labels for Gemini AI infrastructure. Vertex AI pricing and Google Gemini API pricing are provider usage charges, separate from configuration prices; access and quotas require verification.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/hetzner-accounts/",
+      "url": "/products/buy-hetzner-server-setup/",
       "pageName": "Hetzner Accounts",
       "primaryKeyword": "Hetzner Accounts",
       "secondaryKeywords": [
@@ -663,11 +863,15 @@
         "What does the Hetzner Accounts price cover?",
         "Hetzner Accounts configurations"
       ],
-      "commercialKeywords": ["Hetzner Accounts configurations"],
+      "commercialKeywords": [
+        "Hetzner Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Hetzner Accounts configurations"],
+      "productBuyingKeywords": [
+        "Hetzner Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Hetzner Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "Hetzner Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Hetzner Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Hetzner Accounts",
       "openingParagraph": "Compare Hetzner account pricing across listed Hetzner Accounts configurations. Review capacity labels for Hetzner cloud infrastructure; underlying Hetzner Cloud services, limits and delivery require confirmation.",
@@ -675,10 +879,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Compare Hetzner account pricing across listed Hetzner Accounts configurations. Review capacity labels for Hetzner cloud infrastructure; underlying Hetzner Cloud services, limits and delivery require confirmation.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/kamatera-accounts/",
+      "url": "/products/buy-kamatera-cloud-setup/",
       "pageName": "Kamatera Accounts",
       "primaryKeyword": "Kamatera Accounts",
       "secondaryKeywords": [
@@ -699,11 +907,15 @@
         "What does the Kamatera Accounts price cover?",
         "Kamatera Accounts configurations"
       ],
-      "commercialKeywords": ["Kamatera Accounts configurations"],
+      "commercialKeywords": [
+        "Kamatera Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Kamatera Accounts configurations"],
+      "productBuyingKeywords": [
+        "Kamatera Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Kamatera Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "Kamatera Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Kamatera Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Kamatera Accounts",
       "openingParagraph": "Review Kamatera account pricing and the listed Kamatera Accounts configurations for Kamatera cloud infrastructure. Kamatera free trial eligibility, network settings and delivery require confirmation.",
@@ -711,10 +923,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review Kamatera account pricing and the listed Kamatera Accounts configurations for Kamatera cloud infrastructure. Kamatera free trial eligibility, network settings and delivery require confirmation.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/linode-accounts/",
+      "url": "/products/buy-linode-cloud-setup/",
       "pageName": "Linode Accounts",
       "primaryKeyword": "Linode Accounts",
       "secondaryKeywords": [
@@ -735,11 +951,15 @@
         "What does the Linode Accounts price cover?",
         "Linode Accounts configurations"
       ],
-      "commercialKeywords": ["Linode Accounts configurations"],
+      "commercialKeywords": [
+        "Linode Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Linode Accounts configurations"],
+      "productBuyingKeywords": [
+        "Linode Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Linode Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "Linode Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Linode Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Linode Accounts",
       "openingParagraph": "Compare Linode account pricing for the listed Linode Accounts options. Review Linode network configuration labels in the context of Akamai cloud computing; IP limits and provider eligibility require verification.",
@@ -747,10 +967,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Compare Linode account pricing for the listed Linode Accounts options. Review Linode network configuration labels in the context of Akamai cloud computing; IP limits and provider eligibility require verification.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "master"
+      "primarySource": "master",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/oracle-cloud-accounts/",
+      "url": "/products/buy-oracle-cloud-setup/",
       "pageName": "Oracle Cloud Accounts",
       "primaryKeyword": "Oracle Cloud Accounts",
       "secondaryKeywords": [
@@ -771,11 +995,15 @@
         "What does the Oracle Cloud Accounts price cover?",
         "Oracle Cloud Accounts configurations"
       ],
-      "commercialKeywords": ["Oracle Cloud Accounts configurations"],
+      "commercialKeywords": [
+        "Oracle Cloud Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Oracle Cloud Accounts configurations"],
+      "productBuyingKeywords": [
+        "Oracle Cloud Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Oracle Cloud Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "Oracle Cloud Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Oracle Cloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Oracle Cloud Accounts",
       "openingParagraph": "Review Oracle Cloud account pricing across listed Oracle Cloud Accounts options. Compare Oracle Cloud pay as you go labels and Oracle Cloud free trial eligibility; billing status and access require confirmation.",
@@ -783,10 +1011,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review Oracle Cloud account pricing across listed Oracle Cloud Accounts options. Compare Oracle Cloud pay as you go labels and Oracle Cloud free trial eligibility; billing status and access require confirmation.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "master"
+      "primarySource": "master",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/ovhcloud-accounts/",
+      "url": "/products/buy-ovhcloud-compute-setup/",
       "pageName": "OVHcloud Account",
       "primaryKeyword": "OVHcloud Account",
       "secondaryKeywords": [
@@ -807,11 +1039,15 @@
         "What does the OVHcloud Account price cover?",
         "OVHcloud Account configurations"
       ],
-      "commercialKeywords": ["OVHcloud Account configurations"],
+      "commercialKeywords": [
+        "OVHcloud Account configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["OVHcloud Account configurations"],
+      "productBuyingKeywords": [
+        "OVHcloud Account configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "OVHcloud Account | Pricing & Configurations | Saphry",
+      "seoTitle": "OVHcloud Account | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review OVHcloud Account configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "OVHcloud Account",
       "openingParagraph": "Review OVHcloud account pricing for the listed OVHcloud Account options. Labels describe OVHcloud 34 vCPU infrastructure; actual capacity, OVHcloud infrastructure services and delivery require provider confirmation.",
@@ -819,10 +1055,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review OVHcloud account pricing for the listed OVHcloud Account options. Labels describe OVHcloud 34 vCPU infrastructure; actual capacity, OVHcloud infrastructure services and delivery require provider confirmation.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/amazon-ses-accounts/",
+      "url": "/products/buy-amazon-ses-integration/",
       "pageName": "Amazon SES Account",
       "primaryKeyword": "Amazon SES Account",
       "secondaryKeywords": [
@@ -843,11 +1083,15 @@
         "What does the Amazon SES Account price cover?",
         "Amazon SES Account configurations"
       ],
-      "commercialKeywords": ["Amazon SES Account configurations"],
+      "commercialKeywords": [
+        "Amazon SES Account configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Amazon SES Account configurations"],
+      "productBuyingKeywords": [
+        "Amazon SES Account configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Amazon SES Account | Pricing & Configurations | Saphry",
+      "seoTitle": "Amazon SES Account | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Amazon SES Account configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Amazon SES Account",
       "openingParagraph": "Review Amazon SES Account labels for Amazon SES email infrastructure and Amazon SES regional configuration. Amazon SES pricing for provider usage is separate from listed configuration prices; sending limits require verification.",
@@ -855,10 +1099,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review Amazon SES Account labels for Amazon SES email infrastructure and Amazon SES regional configuration. Amazon SES pricing for provider usage is separate from listed configuration prices; sending limits require verification.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/upcloud-accounts/",
+      "url": "/products/buy-upcloud-server-setup/",
       "pageName": "Upcloud Accounts",
       "primaryKeyword": "Upcloud Accounts",
       "secondaryKeywords": [
@@ -879,11 +1127,15 @@
         "What does the Upcloud Accounts price cover?",
         "Upcloud Accounts configurations"
       ],
-      "commercialKeywords": ["Upcloud Accounts configurations"],
+      "commercialKeywords": [
+        "Upcloud Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Upcloud Accounts configurations"],
+      "productBuyingKeywords": [
+        "Upcloud Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Upcloud Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "Upcloud Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Upcloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Upcloud Accounts",
       "openingParagraph": "Compare UpCloud account pricing across listed Upcloud Accounts configurations for UpCloud cloud infrastructure. UpCloud trial eligibility, billing status and delivery require provider confirmation.",
@@ -891,10 +1143,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Compare UpCloud account pricing across listed Upcloud Accounts configurations for UpCloud cloud infrastructure. UpCloud trial eligibility, billing status and delivery require provider confirmation.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "master"
+      "primarySource": "master",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/ibm-cloud-accounts/",
+      "url": "/products/buy-ibm-cloud-setup/",
       "pageName": "IBM Cloud Accounts",
       "primaryKeyword": "IBM Cloud Accounts",
       "secondaryKeywords": [
@@ -915,11 +1171,15 @@
         "What does the IBM Cloud Accounts price cover?",
         "IBM Cloud Accounts configurations"
       ],
-      "commercialKeywords": ["IBM Cloud Accounts configurations"],
+      "commercialKeywords": [
+        "IBM Cloud Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["IBM Cloud Accounts configurations"],
+      "productBuyingKeywords": [
+        "IBM Cloud Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "IBM Cloud Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "IBM Cloud Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review IBM Cloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "IBM Cloud Accounts",
       "openingParagraph": "Review IBM Cloud account pricing across listed IBM Cloud Accounts options. Compare IBM Cloud pay as you go and IBM Cloud free trial labels; billing status, network access and delivery require verification.",
@@ -927,10 +1187,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review IBM Cloud account pricing across listed IBM Cloud Accounts options. Compare IBM Cloud pay as you go and IBM Cloud free trial labels; billing status, network access and delivery require verification.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "master"
+      "primarySource": "master",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/heroku-cloud-accounts/",
+      "url": "/products/buy-heroku-deployment/",
       "pageName": "Heroku Cloud Accounts",
       "primaryKeyword": "Heroku Cloud Accounts",
       "secondaryKeywords": [
@@ -951,11 +1215,15 @@
         "What does the Heroku Cloud Accounts price cover?",
         "Heroku Cloud Accounts configurations"
       ],
-      "commercialKeywords": ["Heroku Cloud Accounts configurations"],
+      "commercialKeywords": [
+        "Heroku Cloud Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Heroku Cloud Accounts configurations"],
+      "productBuyingKeywords": [
+        "Heroku Cloud Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Heroku Cloud Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "Heroku Cloud Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Heroku Cloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Heroku Cloud Accounts",
       "openingParagraph": "Review Heroku account pricing for listed Heroku Cloud Accounts labels when planning Heroku application hosting. Heroku cloud infrastructure usage is separate; access, network capabilities and delivery require confirmation.",
@@ -963,10 +1231,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Review Heroku account pricing for listed Heroku Cloud Accounts labels when planning Heroku application hosting. Heroku cloud infrastructure usage is separate; access, network capabilities and delivery require confirmation.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/products/vultr-cloud-accounts/",
+      "url": "/products/buy-vultr-server-setup/",
       "pageName": "Vultr Cloud Accounts",
       "primaryKeyword": "Vultr Cloud Accounts",
       "secondaryKeywords": [
@@ -987,11 +1259,15 @@
         "What does the Vultr Cloud Accounts price cover?",
         "Vultr Cloud Accounts configurations"
       ],
-      "commercialKeywords": ["Vultr Cloud Accounts configurations"],
+      "commercialKeywords": [
+        "Vultr Cloud Accounts configurations"
+      ],
       "transactionalKeywords": [],
-      "productBuyingKeywords": ["Vultr Cloud Accounts configurations"],
+      "productBuyingKeywords": [
+        "Vultr Cloud Accounts configurations"
+      ],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Vultr Cloud Accounts | Pricing & Configurations | Saphry",
+      "seoTitle": "Vultr Cloud Accounts | Pricing & Configurations | CloudVaultly",
       "metaDescription": "Review Vultr Cloud Accounts configurations and listed pricing. Check provider eligibility, usage charges and technical details before preparing a request.",
       "h1": "Vultr Cloud Accounts",
       "openingParagraph": "Compare Vultr account pricing across listed Vultr Cloud Accounts options for Vultr cloud infrastructure. Vultr cloud credits, eligibility and delivery remain subject to provider rules and verification.",
@@ -999,10 +1275,14 @@
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
       "shortDescription": "Compare Vultr account pricing across listed Vultr Cloud Accounts options for Vultr cloud infrastructure. Vultr cloud credits, eligibility and delivery remain subject to provider rules and verification.",
       "masterKeywordRole": "configuration/pricing research only; no account, credit or API-access resale approval",
-      "primarySource": "catalog-derived identity"
+      "primarySource": "catalog-derived identity",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/aws/",
+      "url": "/providers/buy-aws-cloud-services/",
       "pageName": "Amazon AWS",
       "primaryKeyword": "Amazon AWS Product Listings",
       "secondaryKeywords": [
@@ -1021,20 +1301,27 @@
         "Amazon AWS Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Amazon AWS Product Listings | Prices & Options | Saphry",
+      "seoTitle": "Amazon AWS Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore Amazon AWS product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "Amazon AWS Product Listings",
       "openingParagraph": "Explore Amazon AWS Product Listings and compare published configurations. Review AWS account comparison labels and AWS account pricing for AWS cloud infrastructure; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/azure/",
+      "url": "/providers/buy-microsoft-azure-cloud-services/",
       "pageName": "Microsoft Azure",
       "primaryKeyword": "Microsoft Azure Product Listings",
       "secondaryKeywords": [
@@ -1053,20 +1340,27 @@
         "Microsoft Azure Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Microsoft Azure Product Listings | Prices & Options | Saphry",
+      "seoTitle": "Microsoft Azure Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore Microsoft Azure product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "Microsoft Azure Product Listings",
       "openingParagraph": "Explore Microsoft Azure Product Listings and compare published configurations. Review Azure account comparison labels and Azure account pricing for Azure cloud infrastructure; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/google-cloud/",
+      "url": "/providers/buy-google-cloud-services/",
       "pageName": "Google Cloud",
       "primaryKeyword": "Google Cloud Product Listings",
       "secondaryKeywords": [
@@ -1085,20 +1379,27 @@
         "Google Cloud Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Google Cloud Product Listings | Prices & Options | Saphry",
+      "seoTitle": "Google Cloud Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore Google Cloud product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "Google Cloud Product Listings",
       "openingParagraph": "Explore Google Cloud Product Listings and compare published configurations. Review Google Cloud account pricing labels and Google Cloud infrastructure for GCP cloud services; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/ibm/",
+      "url": "/providers/buy-ibm-cloud-infrastructure-services/",
       "pageName": "IBM Cloud",
       "primaryKeyword": "IBM Cloud Product Listings",
       "secondaryKeywords": [
@@ -1117,20 +1418,27 @@
         "IBM Cloud Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "IBM Cloud Product Listings | Prices & Options | Saphry",
+      "seoTitle": "IBM Cloud Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore IBM Cloud product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "IBM Cloud Product Listings",
       "openingParagraph": "Explore IBM Cloud Product Listings and compare published configurations. Review IBM Cloud accounts labels and IBM Cloud account pricing for IBM Cloud services; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/digital-ocean/",
+      "url": "/providers/buy-digitalocean-cloud-services/",
       "pageName": "DigitalOcean",
       "primaryKeyword": "DigitalOcean Product Listings",
       "secondaryKeywords": [
@@ -1149,20 +1457,27 @@
         "DigitalOcean Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "DigitalOcean Product Listings | Prices & Options | Saphry",
+      "seoTitle": "DigitalOcean Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore DigitalOcean product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "DigitalOcean Product Listings",
       "openingParagraph": "Explore DigitalOcean Product Listings and compare published configurations. Review DigitalOcean accounts labels and DigitalOcean account pricing for DigitalOcean cloud services; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/hetzner/",
+      "url": "/providers/buy-hetzner-cloud-services/",
       "pageName": "Hetzner",
       "primaryKeyword": "Hetzner Product Listings",
       "secondaryKeywords": [
@@ -1181,20 +1496,27 @@
         "Hetzner Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Hetzner Product Listings | Prices & Options | Saphry",
+      "seoTitle": "Hetzner Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore Hetzner product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "Hetzner Product Listings",
       "openingParagraph": "Explore Hetzner Product Listings and compare published configurations. Review Hetzner Cloud accounts labels and Hetzner account pricing for Hetzner Cloud services; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/kamatera/",
+      "url": "/providers/buy-kamatera-cloud-services/",
       "pageName": "Kamatera",
       "primaryKeyword": "Kamatera Product Listings",
       "secondaryKeywords": [
@@ -1213,20 +1535,27 @@
         "Kamatera Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Kamatera Product Listings | Prices & Options | Saphry",
+      "seoTitle": "Kamatera Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore Kamatera product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "Kamatera Product Listings",
       "openingParagraph": "Explore Kamatera Product Listings and compare published configurations. Review Kamatera cloud accounts labels and Kamatera account pricing for Kamatera cloud services; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/linode/",
+      "url": "/providers/buy-linode-cloud-services/",
       "pageName": "Linode",
       "primaryKeyword": "Linode Product Listings",
       "secondaryKeywords": [
@@ -1245,20 +1574,27 @@
         "Linode Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Linode Product Listings | Prices & Options | Saphry",
+      "seoTitle": "Linode Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore Linode product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "Linode Product Listings",
       "openingParagraph": "Explore Linode Product Listings and compare published configurations. Review Linode accounts labels and Linode account pricing for Linode cloud services; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/oracle-cloud/",
+      "url": "/providers/buy-oracle-cloud-infrastructure-services/",
       "pageName": "Oracle Cloud",
       "primaryKeyword": "Oracle Cloud Product Listings",
       "secondaryKeywords": [
@@ -1277,20 +1613,27 @@
         "Oracle Cloud Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Oracle Cloud Product Listings | Prices & Options | Saphry",
+      "seoTitle": "Oracle Cloud Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore Oracle Cloud product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "Oracle Cloud Product Listings",
       "openingParagraph": "Explore Oracle Cloud Product Listings and compare published configurations. Review Oracle Cloud accounts labels and Oracle Cloud account pricing for Oracle Cloud infrastructure; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/ovhcloud/",
+      "url": "/providers/buy-ovhcloud-infrastructure-services/",
       "pageName": "OVHcloud",
       "primaryKeyword": "OVHcloud Product Listings",
       "secondaryKeywords": [
@@ -1309,20 +1652,27 @@
         "OVHcloud Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "OVHcloud Product Listings | Prices & Options | Saphry",
+      "seoTitle": "OVHcloud Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore OVHcloud product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "OVHcloud Product Listings",
       "openingParagraph": "Explore OVHcloud Product Listings and compare published configurations. Review OVHcloud accounts labels and OVHcloud account pricing for OVH cloud services; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/upcloud/",
+      "url": "/providers/buy-upcloud-cloud-services/",
       "pageName": "UpCloud",
       "primaryKeyword": "UpCloud Product Listings",
       "secondaryKeywords": [
@@ -1341,20 +1691,27 @@
         "UpCloud Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "UpCloud Product Listings | Prices & Options | Saphry",
+      "seoTitle": "UpCloud Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore UpCloud product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "UpCloud Product Listings",
       "openingParagraph": "Explore UpCloud Product Listings and compare published configurations. Review UpCloud accounts labels and UpCloud account pricing for UpCloud cloud services; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/heroku/",
+      "url": "/providers/buy-heroku-platform-services/",
       "pageName": "Heroku",
       "primaryKeyword": "Heroku Product Listings",
       "secondaryKeywords": [
@@ -1373,20 +1730,27 @@
         "Heroku Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Heroku Product Listings | Prices & Options | Saphry",
+      "seoTitle": "Heroku Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore Heroku product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "Heroku Product Listings",
       "openingParagraph": "Explore Heroku Product Listings and compare published configurations. Review Heroku accounts labels and Heroku account pricing for Heroku cloud services; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     },
     {
-      "url": "/providers/vultr/",
+      "url": "/providers/buy-vultr-cloud-services/",
       "pageName": "Vultr",
       "primaryKeyword": "Vultr Product Listings",
       "secondaryKeywords": [
@@ -1405,130 +1769,137 @@
         "Vultr Product Listings",
         "published configurations"
       ],
-      "commercialKeywords": ["published configurations", "service scope"],
+      "commercialKeywords": [
+        "published configurations",
+        "service scope"
+      ],
       "transactionalKeywords": [],
       "productBuyingKeywords": [],
       "searchIntent": "commercial investigation",
-      "seoTitle": "Vultr Product Listings | Prices & Options | Saphry",
+      "seoTitle": "Vultr Product Listings | Prices & Options | CloudVaultly",
       "metaDescription": "Explore Vultr product listings, compare configurations and review catalog pricing. Check technical specifications and service scope before preparing a request.",
       "h1": "Vultr Product Listings",
       "openingParagraph": "Explore Vultr Product Listings and compare published configurations. Review Vultr accounts labels and Vultr account pricing for Vultr cloud services; technical specifications, service scope and availability require confirmation before preparing a request.",
       "indexable": true,
       "transactionalStatus": "Purchasing requires verified authorization, inventory and a connected payment gateway.",
-      "masterKeywordRole": "marketplace navigation, comparison or informational planning"
+      "masterKeywordRole": "marketplace navigation, comparison or informational planning",
+      "manualEditorial": false,
+      "editorialSections": {},
+      "editorialContext": "",
+      "editorialLinks": []
     }
   ],
   "categoryFilters": [
     {
-      "url": "/catalog/?category=aws",
+      "url": "/cloud-service-pricing/?category=aws",
       "pageName": "AWS",
       "primaryKeyword": "AWS configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=azure",
+      "url": "/cloud-service-pricing/?category=azure",
       "pageName": "Microsoft Azure",
       "primaryKeyword": "Microsoft Azure configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=google-cloud",
+      "url": "/cloud-service-pricing/?category=google-cloud",
       "pageName": "Google Cloud",
       "primaryKeyword": "Google Cloud configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=digital-ocean",
+      "url": "/cloud-service-pricing/?category=digital-ocean",
       "pageName": "DigitalOcean",
       "primaryKeyword": "DigitalOcean configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=hetzner",
+      "url": "/cloud-service-pricing/?category=hetzner",
       "pageName": "Hetzner",
       "primaryKeyword": "Hetzner configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=kamatera",
+      "url": "/cloud-service-pricing/?category=kamatera",
       "pageName": "Kamatera",
       "primaryKeyword": "Kamatera configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=linode",
+      "url": "/cloud-service-pricing/?category=linode",
       "pageName": "Linode",
       "primaryKeyword": "Linode configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=oracle-cloud",
+      "url": "/cloud-service-pricing/?category=oracle-cloud",
       "pageName": "Oracle Cloud",
       "primaryKeyword": "Oracle Cloud configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=ovhcloud",
+      "url": "/cloud-service-pricing/?category=ovhcloud",
       "pageName": "OVHcloud",
       "primaryKeyword": "OVHcloud configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=amazon-ses",
+      "url": "/cloud-service-pricing/?category=amazon-ses",
       "pageName": "Amazon SES",
       "primaryKeyword": "Amazon SES configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=upcloud",
+      "url": "/cloud-service-pricing/?category=upcloud",
       "pageName": "UpCloud",
       "primaryKeyword": "UpCloud configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=ibm",
+      "url": "/cloud-service-pricing/?category=ibm",
       "pageName": "IBM Cloud",
       "primaryKeyword": "IBM Cloud configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=heroku",
+      "url": "/cloud-service-pricing/?category=heroku",
       "pageName": "Heroku",
       "primaryKeyword": "Heroku configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=vultr",
+      "url": "/cloud-service-pricing/?category=vultr",
       "pageName": "Vultr",
       "primaryKeyword": "Vultr configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=alibaba",
+      "url": "/cloud-service-pricing/?category=alibaba",
       "pageName": "Alibaba Cloud",
       "primaryKeyword": "Alibaba Cloud configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     },
     {
-      "url": "/catalog/?category=atlantic",
+      "url": "/cloud-service-pricing/?category=atlantic",
       "pageName": "Atlantic Cloud",
       "primaryKeyword": "Atlantic Cloud configurations",
-      "canonical": "/catalog/",
+      "canonical": "/cloud-service-pricing/",
       "indexable": false
     }
   ]

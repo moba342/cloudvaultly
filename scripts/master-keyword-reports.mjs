@@ -1,3 +1,4 @@
+import { productPath } from "../lib/routes.mjs";
 import fs from "node:fs";
 import { readSEO, normalize, textOf, decode } from "../lib/seo-audit.mjs";
 import { loadPublicCatalog } from "./load-public-catalog.mjs";
@@ -87,7 +88,7 @@ export async function generateMasterKeywordReports() {
       CanonicalURL: canonical(category.canonical),
     });
   for (const product of products) {
-    const url = `/products/${product.slug}/`,
+    const url = productPath(product.slug),
       page = database.pages.find((entry) => entry.url === url),
       { html, parsed } = observed.get(url);
     const missing = [page.primaryKeyword, ...page.secondaryKeywords].filter(
@@ -119,6 +120,7 @@ export async function generateMasterKeywordReports() {
       MissingKeywords: missing.join(" | "),
       AuthorizationStatus: "UNVERIFIED — NO RESALE OR ENTITLEMENT CLAIM",
       CanonicalURL: canonical(url),
+      H1MatchesStrategy: parsed.h1[0] === page.h1,
       H1MatchesCatalogName: parsed.h1[0] === product.name,
       H2ContainsPrimary: normalize(headings(2)).includes(
         normalize(page.primaryKeyword),
@@ -129,7 +131,7 @@ export async function generateMasterKeywordReports() {
       StructuredData: parsed.structuredData
         .map((item) => item["@type"])
         .join(" | "),
-      SlugStatus: "EXISTING_SLUG_PRESERVED",
+      SlugStatus: "PRIMARY_URL_MIGRATED_CATALOG_ID_PRESERVED",
       ImageAlt: actualAlt,
     };
     productRows.push({
@@ -382,6 +384,7 @@ export async function generateMasterKeywordReports() {
       "Indexable",
       "CanonicalURL",
       "H1MatchesCatalogName",
+      "H1MatchesStrategy",
       "H2ContainsPrimary",
       "H3ContainsPrimary",
       "StructuredData",

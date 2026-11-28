@@ -217,8 +217,8 @@ export function Catalog({
             className="text-link"
             href={
               category === "all"
-                ? "/catalog/"
-                : `/catalog/?category=${category}`
+                ? "/cloud-service-pricing/"
+                : `/cloud-service-pricing/?category=${category}`
             }
           >
             View the complete marketplace{" "}
@@ -230,7 +230,11 @@ export function Catalog({
         <div className="compare-bar">
           <GitCompareArrows size={18} />
           <span>{compare.length} of 3 services selected</span>
-          <Link prefetch={false} href="/compare/" className="btn primary">
+          <Link
+            prefetch={false}
+            href="/compare-cloud-service-prices/"
+            className="btn primary"
+          >
             Compare services{" "}
           </Link>
         </div>

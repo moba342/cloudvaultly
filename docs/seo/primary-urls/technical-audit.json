@@ -1,0 +1,381 @@
+{
+  "summary": {
+    "canonicalPages": 41,
+    "products": 20,
+    "permanentRedirects": 41,
+    "unpublishedRedirectsNotActivated": 19,
+    "manualCopyImplemented": 10,
+    "manualCopyHeld": 31,
+    "scope": "Technical URL migration validated separately from service-scope publication clearance.",
+    "errors": 0
+  },
+  "errors": [],
+  "pages": [
+    {
+      "url": "/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "IMPLEMENTED",
+      "assignedPrimary": "buy cloud computing services",
+      "proposedPrimary": "buy cloud computing services"
+    },
+    {
+      "url": "/cloud-service-pricing/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "IMPLEMENTED",
+      "assignedPrimary": "cloud service pricing",
+      "proposedPrimary": "cloud service pricing"
+    },
+    {
+      "url": "/shop-cloud-services-by-category/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "IMPLEMENTED",
+      "assignedPrimary": "shop cloud services by category",
+      "proposedPrimary": "shop cloud services by category"
+    },
+    {
+      "url": "/compare-cloud-provider-pricing/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "IMPLEMENTED",
+      "assignedPrimary": "compare cloud provider pricing",
+      "proposedPrimary": "compare cloud provider pricing"
+    },
+    {
+      "url": "/cloud-service-buying-guide/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "IMPLEMENTED",
+      "assignedPrimary": "cloud service buying guide",
+      "proposedPrimary": "cloud service buying guide"
+    },
+    {
+      "url": "/faq/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "IMPLEMENTED",
+      "assignedPrimary": "cloud service purchase questions",
+      "proposedPrimary": "cloud service purchase questions"
+    },
+    {
+      "url": "/contact/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "IMPLEMENTED",
+      "assignedPrimary": "cloud service quote inquiry",
+      "proposedPrimary": "cloud service quote inquiry"
+    },
+    {
+      "url": "/compare-cloud-service-prices/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "IMPLEMENTED",
+      "assignedPrimary": "compare cloud service prices",
+      "proposedPrimary": "compare cloud service prices"
+    },
+    {
+      "url": "/products/buy-cloud-hosting-plans/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "IMPLEMENTED",
+      "assignedPrimary": "buy cloud hosting plans",
+      "proposedPrimary": "buy cloud hosting plans"
+    },
+    {
+      "url": "/products/buy-cloud-credit-consulting/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "IMPLEMENTED",
+      "assignedPrimary": "buy cloud credit consulting services",
+      "proposedPrimary": "buy cloud credit consulting services"
+    },
+    {
+      "url": "/products/buy-aws-ec2-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "AWS vCPU Accounts",
+      "proposedPrimary": "buy AWS EC2 setup services"
+    },
+    {
+      "url": "/products/buy-aws-credit-consulting/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "AWS Credits Accounts",
+      "proposedPrimary": "buy AWS credit consulting services"
+    },
+    {
+      "url": "/products/buy-aws-bedrock-api-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "AWS Bedrock AI Accounts",
+      "proposedPrimary": "buy AWS Bedrock API setup services"
+    },
+    {
+      "url": "/products/buy-azure-account-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Azure Accounts",
+      "proposedPrimary": "buy Azure account setup services"
+    },
+    {
+      "url": "/products/buy-azure-openai-integration/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Azure GPT AI Accounts",
+      "proposedPrimary": "buy Azure OpenAI integration services"
+    },
+    {
+      "url": "/products/buy-digitalocean-droplet-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Digital Ocean Accounts",
+      "proposedPrimary": "buy DigitalOcean Droplet setup services"
+    },
+    {
+      "url": "/products/buy-google-cloud-account-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Google Cloud Accounts",
+      "proposedPrimary": "buy Google Cloud account setup services"
+    },
+    {
+      "url": "/products/buy-vertex-ai-integration/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "GCP VT Gemini AI Accounts",
+      "proposedPrimary": "buy Vertex AI integration services"
+    },
+    {
+      "url": "/products/buy-hetzner-server-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Hetzner Accounts",
+      "proposedPrimary": "buy Hetzner server setup services"
+    },
+    {
+      "url": "/products/buy-kamatera-cloud-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Kamatera Accounts",
+      "proposedPrimary": "buy Kamatera cloud setup services"
+    },
+    {
+      "url": "/products/buy-linode-cloud-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Linode Accounts",
+      "proposedPrimary": "buy Linode cloud setup services"
+    },
+    {
+      "url": "/products/buy-oracle-cloud-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Oracle Cloud Accounts",
+      "proposedPrimary": "buy Oracle Cloud setup services"
+    },
+    {
+      "url": "/products/buy-ovhcloud-compute-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "OVHcloud Account",
+      "proposedPrimary": "buy OVHcloud compute setup services"
+    },
+    {
+      "url": "/products/buy-amazon-ses-integration/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Amazon SES Account",
+      "proposedPrimary": "buy Amazon SES integration services"
+    },
+    {
+      "url": "/products/buy-upcloud-server-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Upcloud Accounts",
+      "proposedPrimary": "buy UpCloud server setup services"
+    },
+    {
+      "url": "/products/buy-ibm-cloud-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "IBM Cloud Accounts",
+      "proposedPrimary": "buy IBM Cloud setup services"
+    },
+    {
+      "url": "/products/buy-heroku-deployment/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Heroku Cloud Accounts",
+      "proposedPrimary": "buy Heroku deployment services"
+    },
+    {
+      "url": "/products/buy-vultr-server-setup/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Vultr Cloud Accounts",
+      "proposedPrimary": "buy Vultr server setup services"
+    },
+    {
+      "url": "/providers/buy-aws-cloud-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Amazon AWS Product Listings",
+      "proposedPrimary": "buy AWS cloud services"
+    },
+    {
+      "url": "/providers/buy-microsoft-azure-cloud-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Microsoft Azure Product Listings",
+      "proposedPrimary": "buy Microsoft Azure cloud services"
+    },
+    {
+      "url": "/providers/buy-google-cloud-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Google Cloud Product Listings",
+      "proposedPrimary": "buy Google Cloud services"
+    },
+    {
+      "url": "/providers/buy-ibm-cloud-infrastructure-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "IBM Cloud Product Listings",
+      "proposedPrimary": "buy IBM Cloud infrastructure services"
+    },
+    {
+      "url": "/providers/buy-digitalocean-cloud-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "DigitalOcean Product Listings",
+      "proposedPrimary": "buy DigitalOcean cloud services"
+    },
+    {
+      "url": "/providers/buy-hetzner-cloud-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Hetzner Product Listings",
+      "proposedPrimary": "buy Hetzner cloud services"
+    },
+    {
+      "url": "/providers/buy-kamatera-cloud-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Kamatera Product Listings",
+      "proposedPrimary": "buy Kamatera cloud services"
+    },
+    {
+      "url": "/providers/buy-linode-cloud-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Linode Product Listings",
+      "proposedPrimary": "buy Linode cloud services"
+    },
+    {
+      "url": "/providers/buy-oracle-cloud-infrastructure-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Oracle Cloud Product Listings",
+      "proposedPrimary": "buy Oracle Cloud infrastructure services"
+    },
+    {
+      "url": "/providers/buy-ovhcloud-infrastructure-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "OVHcloud Product Listings",
+      "proposedPrimary": "buy OVHcloud infrastructure services"
+    },
+    {
+      "url": "/providers/buy-upcloud-cloud-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "UpCloud Product Listings",
+      "proposedPrimary": "buy UpCloud cloud services"
+    },
+    {
+      "url": "/providers/buy-heroku-platform-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Heroku Product Listings",
+      "proposedPrimary": "buy Heroku platform services"
+    },
+    {
+      "url": "/providers/buy-vultr-cloud-services/",
+      "route": "PASS",
+      "metadata": "PASS",
+      "manualCopy": "HELD_SCOPE_CONFIRMATION",
+      "assignedPrimary": "Vultr Product Listings",
+      "proposedPrimary": "buy Vultr cloud services"
+    }
+  ],
+  "utilities": [
+    {
+      "url": "/policies/refunds/",
+      "status": "PASS",
+      "robots": "noindex",
+      "note": "Preserved utility/legal indexation policy; metadata imported. Existing checkout also remains noindex."
+    },
+    {
+      "url": "/policies/privacy/",
+      "status": "PASS",
+      "robots": "noindex",
+      "note": "Preserved utility/legal indexation policy; metadata imported. Existing checkout also remains noindex."
+    },
+    {
+      "url": "/policies/terms/",
+      "status": "PASS",
+      "robots": "noindex",
+      "note": "Preserved utility/legal indexation policy; metadata imported. Existing checkout also remains noindex."
+    },
+    {
+      "url": "/cart/",
+      "status": "PASS",
+      "robots": "noindex",
+      "note": "Preserved utility/legal indexation policy; metadata imported. Existing checkout also remains noindex."
+    },
+    {
+      "url": "/orders/",
+      "status": "PASS",
+      "robots": "noindex",
+      "note": "Preserved utility/legal indexation policy; metadata imported. Existing checkout also remains noindex."
+    },
+    {
+      "url": "/checkout/",
+      "status": "PASS",
+      "robots": "noindex",
+      "note": "Existing repository route omitted from supplied files; preserved."
+    }
+  ]
+}

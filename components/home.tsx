@@ -40,7 +40,7 @@ export function Home() {
                 </h2>
                 <p>Choose a platform. Explore the details. Find your fit.</p>
               </div>
-              <Link prefetch={false} href="/catalog/" className="text-link">
+              <Link prefetch={false} href="/cloud-service-pricing/" className="text-link">
                 Explore all products <ArrowUpRight size={17} />
               </Link>
             </div>
@@ -168,7 +168,7 @@ function Process() {
                       ))}
                       <Link
                         prefetch={false}
-                        href="/catalog/"
+                        href="/cloud-service-pricing/"
                         className="text-link"
                       >
                         Find your services{" "}

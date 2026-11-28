@@ -1,6 +1,10 @@
+import manual from "@/data/seo-primary-urls.json";
 import { Cart } from "@/components/commerce";
+const copy = manual.pages.find((p) => p.url === "/cart/")!;
 export const metadata = {
-  title: "Your service request",
+  title: { absolute: copy.title },
+  description: copy.description,
+  alternates: { canonical: "https://cloudvaultly.com/cart/" },
   robots: { index: false, follow: false },
 };
 export default function Page() {

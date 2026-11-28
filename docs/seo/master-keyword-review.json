@@ -7,12 +7,12 @@
     "productGroups": 20,
     "variations": 72,
     "internalPendingRecords": 22,
-    "mappingRows": 593,
+    "mappingRows": 581,
     "productReportRows": 114,
     "dispositions": {
-      "DEFERRED_AUTHORIZATION": 55,
-      "NOT_TARGETED_SCOPE_UNVERIFIED": 198,
-      "MAPPED": 106,
+      "DEFERRED_AUTHORIZATION": 52,
+      "NOT_TARGETED_SCOPE_UNVERIFIED": 217,
+      "MAPPED": 90,
       "DEFERRED_SERVICE_OR_PROGRAM_EVIDENCE": 38,
       "EXCLUDED_UNSUPPORTED_OFFERING": 10,
       "EXCLUDED_OTHER_BRAND": 3
@@ -25,85 +25,105 @@
     {
       "url": "/",
       "previouslyUnassignedMasterTerms": [
-        "cloud infrastructure marketplace",
-        "cloud account comparison",
-        "cloud provider marketplace"
+        "order cloud infrastructure services",
+        "buy cloud services online",
+        "purchase cloud infrastructure",
+        "cloud services marketplace pricing",
+        "cloud computing services quote"
       ]
     },
     {
-      "url": "/catalog/",
+      "url": "/cloud-service-pricing/",
       "previouslyUnassignedMasterTerms": [
-        "cloud account pricing",
-        "cloud account comparison",
-        "compare cloud accounts"
+        "compare cloud service packages",
+        "cloud service catalog prices",
+        "purchase cloud service configurations",
+        "order cloud service packages",
+        "cloud configuration quote"
       ]
     },
     {
-      "url": "/categories/",
+      "url": "/shop-cloud-services-by-category/",
       "previouslyUnassignedMasterTerms": [
-        "cloud account comparison",
-        "cloud provider marketplace",
-        "compare cloud providers"
+        "buy compute services",
+        "buy AI integration services",
+        "purchase infrastructure services",
+        "shop cloud service packages",
+        "cloud service category pricing"
       ]
     },
     {
-      "url": "/providers/",
+      "url": "/compare-cloud-provider-pricing/",
       "previouslyUnassignedMasterTerms": [
-        "compare cloud providers",
-        "cloud computing comparison",
-        "cloud platform marketplace"
+        "shop cloud services by provider",
+        "cloud platform service prices",
+        "cloud provider service quotes",
+        "compare cloud platform offers",
+        "purchase cloud platform services"
       ]
     },
     {
-      "url": "/guides/",
+      "url": "/cloud-service-buying-guide/",
       "previouslyUnassignedMasterTerms": [
-        "cloud account pricing",
-        "cloud account comparison",
-        "cloud account security"
+        "cloud purchase planning",
+        "cloud service purchase checklist",
+        "cloud service quote comparison guide",
+        "cloud hosting buying checklist",
+        "cloud setup purchase guide"
       ]
     },
     {
       "url": "/faq/",
       "previouslyUnassignedMasterTerms": [
-        "cloud account pricing",
-        "cloud credits eligibility",
-        "cloud account security"
+        "cloud purchase pricing questions",
+        "cloud service delivery questions",
+        "cloud service order requirements",
+        "cloud service eligibility questions",
+        "cloud purchase terms"
       ]
     },
     {
       "url": "/contact/",
       "previouslyUnassignedMasterTerms": [
-        "cloud account setup",
-        "cloud server configuration",
-        "cloud account pricing"
+        "request cloud service pricing",
+        "cloud infrastructure quote request",
+        "cloud hosting service inquiry",
+        "cloud setup service quote",
+        "request cloud configuration pricing"
       ]
     },
     {
-      "url": "/compare/",
+      "url": "/compare-cloud-service-prices/",
       "previouslyUnassignedMasterTerms": [
-        "compare cloud providers",
-        "compare cloud infrastructure",
-        "cloud computing comparison"
+        "compare cloud service quotes",
+        "compare cloud setup costs",
+        "cloud infrastructure price comparison",
+        "compare cloud configuration offers",
+        "compare cloud deployment pricing"
       ]
     },
     {
-      "url": "/products/cloud-hosting/",
+      "url": "/products/buy-cloud-hosting-plans/",
       "previouslyUnassignedMasterTerms": [
-        "cloud hosting pricing",
-        "cloud hosting for businesses",
-        "cloud hosting for SaaS"
+        "order cloud hosting plans",
+        "website cloud hosting pricing",
+        "purchase managed cloud hosting services",
+        "cloud application hosting quote",
+        "compare cloud hosting prices"
       ]
     },
     {
-      "url": "/products/ibm-cloud-consulting/",
+      "url": "/products/buy-cloud-credit-consulting/",
       "previouslyUnassignedMasterTerms": [
-        "IBM Cloud credit consulting",
-        "IBM Cloud credits",
-        "cloud credits eligibility"
+        "cloud credit consulting pricing",
+        "order cloud credit program assistance",
+        "startup cloud credit consulting fees",
+        "enterprise cloud credit consulting quote",
+        "purchase cloud credit management services"
       ]
     },
     {
-      "url": "/products/aws-vcpu-accounts/",
+      "url": "/products/buy-aws-ec2-setup/",
       "previouslyUnassignedMasterTerms": [
         "AWS vCPU pricing",
         "AWS account pricing",
@@ -111,7 +131,7 @@
       ]
     },
     {
-      "url": "/products/aws-credit-accounts/",
+      "url": "/products/buy-aws-credit-consulting/",
       "previouslyUnassignedMasterTerms": [
         "AWS cloud credits",
         "AWS credits pricing",
@@ -119,7 +139,7 @@
       ]
     },
     {
-      "url": "/products/aws-bedrock-ai-accounts/",
+      "url": "/products/buy-aws-bedrock-api-setup/",
       "previouslyUnassignedMasterTerms": [
         "Amazon Bedrock API pricing",
         "AWS Bedrock model access",
@@ -127,7 +147,7 @@
       ]
     },
     {
-      "url": "/products/azure-accounts/",
+      "url": "/products/buy-azure-account-setup/",
       "previouslyUnassignedMasterTerms": [
         "Azure account pricing",
         "Azure pay as you go",
@@ -135,7 +155,7 @@
       ]
     },
     {
-      "url": "/products/azure-gpt-ai-accounts/",
+      "url": "/products/buy-azure-openai-integration/",
       "previouslyUnassignedMasterTerms": [
         "Azure OpenAI API pricing",
         "Azure OpenAI quota management",
@@ -143,7 +163,7 @@
       ]
     },
     {
-      "url": "/products/digital-ocean-accounts/",
+      "url": "/products/buy-digitalocean-droplet-setup/",
       "previouslyUnassignedMasterTerms": [
         "DigitalOcean account pricing",
         "DigitalOcean Droplet pricing",
@@ -151,7 +171,7 @@
       ]
     },
     {
-      "url": "/products/google-cloud-accounts/",
+      "url": "/products/buy-google-cloud-account-setup/",
       "previouslyUnassignedMasterTerms": [
         "Google Cloud account pricing",
         "Google Cloud credits",
@@ -159,7 +179,7 @@
       ]
     },
     {
-      "url": "/products/gcp-gemini-ai-accounts/",
+      "url": "/products/buy-vertex-ai-integration/",
       "previouslyUnassignedMasterTerms": [
         "Vertex AI pricing",
         "Google Gemini API pricing",
@@ -167,7 +187,7 @@
       ]
     },
     {
-      "url": "/products/hetzner-accounts/",
+      "url": "/products/buy-hetzner-server-setup/",
       "previouslyUnassignedMasterTerms": [
         "Hetzner account pricing",
         "Hetzner Cloud services",
@@ -175,7 +195,7 @@
       ]
     },
     {
-      "url": "/products/kamatera-accounts/",
+      "url": "/products/buy-kamatera-cloud-setup/",
       "previouslyUnassignedMasterTerms": [
         "Kamatera account pricing",
         "Kamatera cloud infrastructure",
@@ -183,7 +203,7 @@
       ]
     },
     {
-      "url": "/products/linode-accounts/",
+      "url": "/products/buy-linode-cloud-setup/",
       "previouslyUnassignedMasterTerms": [
         "Linode account pricing",
         "Linode network configuration",
@@ -191,7 +211,7 @@
       ]
     },
     {
-      "url": "/products/oracle-cloud-accounts/",
+      "url": "/products/buy-oracle-cloud-setup/",
       "previouslyUnassignedMasterTerms": [
         "Oracle Cloud account pricing",
         "Oracle Cloud free trial eligibility",
@@ -199,7 +219,7 @@
       ]
     },
     {
-      "url": "/products/ovhcloud-accounts/",
+      "url": "/products/buy-ovhcloud-compute-setup/",
       "previouslyUnassignedMasterTerms": [
         "OVHcloud account pricing",
         "OVHcloud 34 vCPU infrastructure",
@@ -207,7 +227,7 @@
       ]
     },
     {
-      "url": "/products/amazon-ses-accounts/",
+      "url": "/products/buy-amazon-ses-integration/",
       "previouslyUnassignedMasterTerms": [
         "Amazon SES pricing",
         "Amazon SES email infrastructure",
@@ -215,7 +235,7 @@
       ]
     },
     {
-      "url": "/products/upcloud-accounts/",
+      "url": "/products/buy-upcloud-server-setup/",
       "previouslyUnassignedMasterTerms": [
         "UpCloud account pricing",
         "UpCloud cloud infrastructure",
@@ -223,7 +243,7 @@
       ]
     },
     {
-      "url": "/products/ibm-cloud-accounts/",
+      "url": "/products/buy-ibm-cloud-setup/",
       "previouslyUnassignedMasterTerms": [
         "IBM Cloud account pricing",
         "IBM Cloud pay as you go",
@@ -231,7 +251,7 @@
       ]
     },
     {
-      "url": "/products/heroku-cloud-accounts/",
+      "url": "/products/buy-heroku-deployment/",
       "previouslyUnassignedMasterTerms": [
         "Heroku account pricing",
         "Heroku application hosting",
@@ -239,7 +259,7 @@
       ]
     },
     {
-      "url": "/products/vultr-cloud-accounts/",
+      "url": "/products/buy-vultr-server-setup/",
       "previouslyUnassignedMasterTerms": [
         "Vultr account pricing",
         "Vultr cloud credits",
@@ -247,7 +267,7 @@
       ]
     },
     {
-      "url": "/providers/aws/",
+      "url": "/providers/buy-aws-cloud-services/",
       "previouslyUnassignedMasterTerms": [
         "AWS account comparison",
         "AWS account pricing",
@@ -255,7 +275,7 @@
       ]
     },
     {
-      "url": "/providers/azure/",
+      "url": "/providers/buy-microsoft-azure-cloud-services/",
       "previouslyUnassignedMasterTerms": [
         "Azure account comparison",
         "Azure account pricing",
@@ -263,7 +283,7 @@
       ]
     },
     {
-      "url": "/providers/google-cloud/",
+      "url": "/providers/buy-google-cloud-services/",
       "previouslyUnassignedMasterTerms": [
         "Google Cloud account pricing",
         "Google Cloud infrastructure",
@@ -271,7 +291,7 @@
       ]
     },
     {
-      "url": "/providers/ibm/",
+      "url": "/providers/buy-ibm-cloud-infrastructure-services/",
       "previouslyUnassignedMasterTerms": [
         "IBM Cloud accounts",
         "IBM Cloud account pricing",
@@ -279,7 +299,7 @@
       ]
     },
     {
-      "url": "/providers/digital-ocean/",
+      "url": "/providers/buy-digitalocean-cloud-services/",
       "previouslyUnassignedMasterTerms": [
         "DigitalOcean accounts",
         "DigitalOcean account pricing",
@@ -287,7 +307,7 @@
       ]
     },
     {
-      "url": "/providers/hetzner/",
+      "url": "/providers/buy-hetzner-cloud-services/",
       "previouslyUnassignedMasterTerms": [
         "Hetzner Cloud accounts",
         "Hetzner account pricing",
@@ -295,7 +315,7 @@
       ]
     },
     {
-      "url": "/providers/kamatera/",
+      "url": "/providers/buy-kamatera-cloud-services/",
       "previouslyUnassignedMasterTerms": [
         "Kamatera cloud accounts",
         "Kamatera account pricing",
@@ -303,7 +323,7 @@
       ]
     },
     {
-      "url": "/providers/linode/",
+      "url": "/providers/buy-linode-cloud-services/",
       "previouslyUnassignedMasterTerms": [
         "Linode accounts",
         "Linode account pricing",
@@ -311,7 +331,7 @@
       ]
     },
     {
-      "url": "/providers/oracle-cloud/",
+      "url": "/providers/buy-oracle-cloud-infrastructure-services/",
       "previouslyUnassignedMasterTerms": [
         "Oracle Cloud accounts",
         "Oracle Cloud account pricing",
@@ -319,7 +339,7 @@
       ]
     },
     {
-      "url": "/providers/ovhcloud/",
+      "url": "/providers/buy-ovhcloud-infrastructure-services/",
       "previouslyUnassignedMasterTerms": [
         "OVHcloud accounts",
         "OVHcloud account pricing",
@@ -327,7 +347,7 @@
       ]
     },
     {
-      "url": "/providers/upcloud/",
+      "url": "/providers/buy-upcloud-cloud-services/",
       "previouslyUnassignedMasterTerms": [
         "UpCloud accounts",
         "UpCloud account pricing",
@@ -335,7 +355,7 @@
       ]
     },
     {
-      "url": "/providers/heroku/",
+      "url": "/providers/buy-heroku-platform-services/",
       "previouslyUnassignedMasterTerms": [
         "Heroku accounts",
         "Heroku account pricing",
@@ -343,7 +363,7 @@
       ]
     },
     {
-      "url": "/providers/vultr/",
+      "url": "/providers/buy-vultr-cloud-services/",
       "previouslyUnassignedMasterTerms": [
         "Vultr accounts",
         "Vultr account pricing",
@@ -406,13 +426,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/",
+          "url": "/products/buy-aws-ec2-setup/",
           "role": "secondary",
           "name": "AWS vCPU Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/aws/",
+          "url": "/providers/buy-aws-cloud-services/",
           "role": "secondary",
           "name": "Amazon AWS",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -443,7 +463,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/aws/",
+          "url": "/providers/buy-aws-cloud-services/",
           "role": "secondary",
           "name": "Amazon AWS",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -468,13 +488,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/",
+          "url": "/products/buy-aws-ec2-setup/",
           "role": "secondary",
           "name": "AWS vCPU Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/aws/",
+          "url": "/providers/buy-aws-cloud-services/",
           "role": "secondary",
           "name": "Amazon AWS",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -541,7 +561,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/",
+          "url": "/products/buy-aws-ec2-setup/",
           "role": "primary",
           "name": "AWS vCPU Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -554,7 +574,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/",
+          "url": "/products/buy-aws-ec2-setup/",
           "role": "secondary",
           "name": "AWS vCPU Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -579,7 +599,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/#configuration-option-02",
+          "url": "/products/buy-aws-ec2-setup/#configuration-option-02",
           "role": "configuration-label",
           "name": "AWS 8vCPUs accounts",
           "status": "CONFIGURATION_LABEL_MATCH"
@@ -592,7 +612,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/#configuration-option-03",
+          "url": "/products/buy-aws-ec2-setup/#configuration-option-03",
           "role": "configuration-label",
           "name": "AWS 32vCPUs accounts",
           "status": "CONFIGURATION_LABEL_MATCH"
@@ -605,7 +625,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/#configuration-option-04",
+          "url": "/products/buy-aws-ec2-setup/#configuration-option-04",
           "role": "configuration-label",
           "name": "AWS 64vCPUs accounts",
           "status": "CONFIGURATION_LABEL_MATCH"
@@ -618,7 +638,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/#configuration-option-05",
+          "url": "/products/buy-aws-ec2-setup/#configuration-option-05",
           "role": "configuration-label",
           "name": "AWS 128vCPUs accounts",
           "status": "CONFIGURATION_LABEL_MATCH"
@@ -631,7 +651,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/#configuration-option-06",
+          "url": "/products/buy-aws-ec2-setup/#configuration-option-06",
           "role": "configuration-label",
           "name": "AWS 256vCPUs accounts",
           "status": "CONFIGURATION_LABEL_MATCH"
@@ -644,7 +664,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/#configuration-option-07",
+          "url": "/products/buy-aws-ec2-setup/#configuration-option-07",
           "role": "configuration-label",
           "name": "AWS 512vCPUs accounts",
           "status": "CONFIGURATION_LABEL_MATCH"
@@ -657,7 +677,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/#configuration-option-08",
+          "url": "/products/buy-aws-ec2-setup/#configuration-option-08",
           "role": "configuration-label",
           "name": "AWS 640vCPUs accounts",
           "status": "CONFIGURATION_LABEL_MATCH"
@@ -670,7 +690,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-vcpu-accounts/#configuration-option-09",
+          "url": "/products/buy-aws-ec2-setup/#configuration-option-09",
           "role": "configuration-label",
           "name": "AWS 1920vCPUs accounts",
           "status": "CONFIGURATION_LABEL_MATCH"
@@ -749,7 +769,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-credit-accounts/",
+          "url": "/products/buy-aws-credit-consulting/",
           "role": "secondary",
           "name": "AWS Credits Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -762,7 +782,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-credit-accounts/",
+          "url": "/products/buy-aws-credit-consulting/",
           "role": "secondary",
           "name": "AWS Credits Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -775,7 +795,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-credit-accounts/",
+          "url": "/products/buy-aws-credit-consulting/",
           "role": "secondary",
           "name": "AWS Credits Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -890,7 +910,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-bedrock-ai-accounts/",
+          "url": "/products/buy-aws-bedrock-api-setup/",
           "role": "secondary",
           "name": "AWS Bedrock AI Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -939,7 +959,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-bedrock-ai-accounts/",
+          "url": "/products/buy-aws-bedrock-api-setup/",
           "role": "secondary",
           "name": "AWS Bedrock AI Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -958,7 +978,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/aws-bedrock-ai-accounts/",
+          "url": "/products/buy-aws-bedrock-api-setup/",
           "role": "secondary",
           "name": "AWS Bedrock AI Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -1201,34 +1221,9 @@
     },
     {
       "keyword": "cloud account pricing",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/catalog/",
-          "role": "secondary",
-          "name": "All Products",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/guides/",
-          "role": "secondary",
-          "name": "Buying Guide",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/faq/",
-          "role": "secondary",
-          "name": "FAQ",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/contact/",
-          "role": "secondary",
-          "name": "Contact",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "cloud account store",
@@ -1244,16 +1239,9 @@
     },
     {
       "keyword": "cloud account setup",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/contact/",
-          "role": "secondary",
-          "name": "Contact",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "cloud account setup service",
@@ -1263,66 +1251,21 @@
     },
     {
       "keyword": "cloud account comparison",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/",
-          "role": "secondary",
-          "name": "Home",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/catalog/",
-          "role": "secondary",
-          "name": "All Products",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/categories/",
-          "role": "secondary",
-          "name": "Product Categories",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/guides/",
-          "role": "secondary",
-          "name": "Buying Guide",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "cloud provider marketplace",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/",
-          "role": "secondary",
-          "name": "Home",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/categories/",
-          "role": "secondary",
-          "name": "Product Categories",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "cloud platform marketplace",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/providers/",
-          "role": "secondary",
-          "name": "Cloud Providers",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "cloud services marketplace",
@@ -1338,16 +1281,9 @@
     },
     {
       "keyword": "cloud infrastructure marketplace",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/",
-          "role": "secondary",
-          "name": "Home",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "cloud provider comparison",
@@ -1357,60 +1293,21 @@
     },
     {
       "keyword": "cloud computing comparison",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/providers/",
-          "role": "secondary",
-          "name": "Cloud Providers",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/compare/",
-          "role": "secondary",
-          "name": "Compare",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "compare cloud accounts",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/catalog/",
-          "role": "secondary",
-          "name": "All Products",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "compare cloud providers",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/categories/",
-          "role": "secondary",
-          "name": "Product Categories",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/providers/",
-          "role": "secondary",
-          "name": "Cloud Providers",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/compare/",
-          "role": "secondary",
-          "name": "Compare",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "compare cloud hosting plans",
@@ -1426,22 +1323,22 @@
     },
     {
       "keyword": "compare cloud infrastructure",
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
+    },
+    {
+      "keyword": "buy cloud computing services",
       "status": "MAPPED",
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/compare/",
-          "role": "secondary",
-          "name": "Compare",
+          "url": "/",
+          "role": "primary",
+          "name": "Buy Cloud Computing Services for Your Projects",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         }
       ]
-    },
-    {
-      "keyword": "buy cloud computing services",
-      "status": "DEFERRED_AUTHORIZATION",
-      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
-      "destinations": []
     },
     {
       "keyword": "buy cloud infrastructure",
@@ -1451,9 +1348,16 @@
     },
     {
       "keyword": "buy cloud hosting plans",
-      "status": "DEFERRED_AUTHORIZATION",
-      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
-      "destinations": []
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/products/buy-cloud-hosting-plans/",
+          "role": "primary",
+          "name": "Buy Cloud Hosting Services for Your Project",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
     },
     {
       "keyword": "buy cloud API services",
@@ -1487,9 +1391,16 @@
     },
     {
       "keyword": "purchase cloud infrastructure",
-      "status": "DEFERRED_AUTHORIZATION",
-      "reason": "No evidence authorizing account/credit/access resale or verified purchasable supply.",
-      "destinations": []
+      "status": "MAPPED",
+      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
+      "destinations": [
+        {
+          "url": "/",
+          "role": "secondary",
+          "name": "Buy Cloud Computing Services for Your Projects",
+          "status": "IMPLEMENTED_RESEARCH_TERM"
+        }
+      ]
     },
     {
       "keyword": "affordable cloud computing",
@@ -1523,16 +1434,9 @@
     },
     {
       "keyword": "cloud hosting pricing",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/products/cloud-hosting/",
-          "role": "secondary",
-          "name": "Cloud hosting",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "cloud server pricing",
@@ -1608,35 +1512,15 @@
     },
     {
       "keyword": "cloud credit consulting",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/products/ibm-cloud-consulting/",
-          "role": "primary",
-          "name": "Cloud credit consulting",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "cloud credits eligibility",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/faq/",
-          "role": "secondary",
-          "name": "FAQ",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/products/ibm-cloud-consulting/",
-          "role": "secondary",
-          "name": "Cloud credit consulting",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "startup cloud credits",
@@ -1680,13 +1564,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/azure-accounts/",
+          "url": "/products/buy-azure-account-setup/",
           "role": "secondary",
           "name": "Azure Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/azure/",
+          "url": "/providers/buy-microsoft-azure-cloud-services/",
           "role": "secondary",
           "name": "Microsoft Azure",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -1711,7 +1595,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/azure/",
+          "url": "/providers/buy-microsoft-azure-cloud-services/",
           "role": "secondary",
           "name": "Microsoft Azure",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -1754,7 +1638,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/azure/",
+          "url": "/providers/buy-microsoft-azure-cloud-services/",
           "role": "secondary",
           "name": "Microsoft Azure",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -1767,7 +1651,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/azure-accounts/",
+          "url": "/products/buy-azure-account-setup/",
           "role": "secondary",
           "name": "Azure Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -1792,7 +1676,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/azure-accounts/",
+          "url": "/products/buy-azure-account-setup/",
           "role": "secondary",
           "name": "Azure Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -1889,7 +1773,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/azure-gpt-ai-accounts/",
+          "url": "/products/buy-azure-openai-integration/",
           "role": "secondary",
           "name": "Azure GPT AI Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -1938,7 +1822,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/azure-gpt-ai-accounts/",
+          "url": "/products/buy-azure-openai-integration/",
           "role": "secondary",
           "name": "Azure GPT AI Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -1951,7 +1835,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/azure-gpt-ai-accounts/",
+          "url": "/products/buy-azure-openai-integration/",
           "role": "secondary",
           "name": "Azure GPT AI Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -1970,7 +1854,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/google-cloud-accounts/",
+          "url": "/products/buy-google-cloud-account-setup/",
           "role": "primary",
           "name": "Google Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -1983,13 +1867,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/google-cloud-accounts/",
+          "url": "/products/buy-google-cloud-account-setup/",
           "role": "secondary",
           "name": "Google Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/google-cloud/",
+          "url": "/providers/buy-google-cloud-services/",
           "role": "secondary",
           "name": "Google Cloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2032,7 +1916,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/google-cloud/",
+          "url": "/providers/buy-google-cloud-services/",
           "role": "secondary",
           "name": "Google Cloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2063,7 +1947,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/google-cloud/",
+          "url": "/providers/buy-google-cloud-services/",
           "role": "secondary",
           "name": "Google Cloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2082,7 +1966,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/google-cloud-accounts/",
+          "url": "/products/buy-google-cloud-account-setup/",
           "role": "secondary",
           "name": "Google Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2107,7 +1991,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/google-cloud-accounts/",
+          "url": "/products/buy-google-cloud-account-setup/",
           "role": "secondary",
           "name": "Google Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2192,7 +2076,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/gcp-gemini-ai-accounts/",
+          "url": "/products/buy-vertex-ai-integration/",
           "role": "secondary",
           "name": "GCP VT Gemini AI Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2247,7 +2131,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/gcp-gemini-ai-accounts/",
+          "url": "/products/buy-vertex-ai-integration/",
           "role": "secondary",
           "name": "GCP VT Gemini AI Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2272,7 +2156,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/gcp-gemini-ai-accounts/",
+          "url": "/products/buy-vertex-ai-integration/",
           "role": "secondary",
           "name": "GCP VT Gemini AI Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2297,7 +2181,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/digital-ocean/",
+          "url": "/providers/buy-digitalocean-cloud-services/",
           "role": "secondary",
           "name": "DigitalOcean",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2310,13 +2194,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/digital-ocean-accounts/",
+          "url": "/products/buy-digitalocean-droplet-setup/",
           "role": "secondary",
           "name": "Digital Ocean Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/digital-ocean/",
+          "url": "/providers/buy-digitalocean-cloud-services/",
           "role": "secondary",
           "name": "DigitalOcean",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2335,13 +2219,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/digital-ocean-accounts/",
+          "url": "/products/buy-digitalocean-droplet-setup/",
           "role": "secondary",
           "name": "Digital Ocean Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/digital-ocean/",
+          "url": "/providers/buy-digitalocean-cloud-services/",
           "role": "secondary",
           "name": "DigitalOcean",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2366,7 +2250,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/digital-ocean-accounts/",
+          "url": "/products/buy-digitalocean-droplet-setup/",
           "role": "secondary",
           "name": "Digital Ocean Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2427,7 +2311,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/hetzner/",
+          "url": "/providers/buy-hetzner-cloud-services/",
           "role": "secondary",
           "name": "Hetzner",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2440,13 +2324,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/hetzner-accounts/",
+          "url": "/products/buy-hetzner-server-setup/",
           "role": "secondary",
           "name": "Hetzner Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/hetzner/",
+          "url": "/providers/buy-hetzner-cloud-services/",
           "role": "secondary",
           "name": "Hetzner",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2465,13 +2349,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/hetzner-accounts/",
+          "url": "/products/buy-hetzner-server-setup/",
           "role": "secondary",
           "name": "Hetzner Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/hetzner/",
+          "url": "/providers/buy-hetzner-cloud-services/",
           "role": "secondary",
           "name": "Hetzner",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2508,7 +2392,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/hetzner-accounts/",
+          "url": "/products/buy-hetzner-server-setup/",
           "role": "secondary",
           "name": "Hetzner Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2533,7 +2417,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/kamatera/",
+          "url": "/providers/buy-kamatera-cloud-services/",
           "role": "secondary",
           "name": "Kamatera",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2546,13 +2430,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/kamatera-accounts/",
+          "url": "/products/buy-kamatera-cloud-setup/",
           "role": "secondary",
           "name": "Kamatera Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/kamatera/",
+          "url": "/providers/buy-kamatera-cloud-services/",
           "role": "secondary",
           "name": "Kamatera",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2571,7 +2455,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/kamatera/",
+          "url": "/providers/buy-kamatera-cloud-services/",
           "role": "secondary",
           "name": "Kamatera",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2602,7 +2486,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/kamatera-accounts/",
+          "url": "/products/buy-kamatera-cloud-setup/",
           "role": "secondary",
           "name": "Kamatera Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2615,7 +2499,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/kamatera-accounts/",
+          "url": "/products/buy-kamatera-cloud-setup/",
           "role": "secondary",
           "name": "Kamatera Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2634,13 +2518,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/linode-accounts/",
+          "url": "/products/buy-linode-cloud-setup/",
           "role": "primary",
           "name": "Linode Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/linode/",
+          "url": "/providers/buy-linode-cloud-services/",
           "role": "secondary",
           "name": "Linode",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2653,13 +2537,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/linode-accounts/",
+          "url": "/products/buy-linode-cloud-setup/",
           "role": "secondary",
           "name": "Linode Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/linode/",
+          "url": "/providers/buy-linode-cloud-services/",
           "role": "secondary",
           "name": "Linode",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2678,7 +2562,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/linode/",
+          "url": "/providers/buy-linode-cloud-services/",
           "role": "secondary",
           "name": "Linode",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2721,7 +2605,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/linode-accounts/",
+          "url": "/products/buy-linode-cloud-setup/",
           "role": "secondary",
           "name": "Linode Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2746,7 +2630,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/linode-accounts/",
+          "url": "/products/buy-linode-cloud-setup/",
           "role": "secondary",
           "name": "Linode Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2759,13 +2643,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/oracle-cloud-accounts/",
+          "url": "/products/buy-oracle-cloud-setup/",
           "role": "primary",
           "name": "Oracle Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/oracle-cloud/",
+          "url": "/providers/buy-oracle-cloud-infrastructure-services/",
           "role": "secondary",
           "name": "Oracle Cloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2778,13 +2662,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/oracle-cloud-accounts/",
+          "url": "/products/buy-oracle-cloud-setup/",
           "role": "secondary",
           "name": "Oracle Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/oracle-cloud/",
+          "url": "/providers/buy-oracle-cloud-infrastructure-services/",
           "role": "secondary",
           "name": "Oracle Cloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2803,7 +2687,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/oracle-cloud/",
+          "url": "/providers/buy-oracle-cloud-infrastructure-services/",
           "role": "secondary",
           "name": "Oracle Cloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2834,7 +2718,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/oracle-cloud-accounts/",
+          "url": "/products/buy-oracle-cloud-setup/",
           "role": "secondary",
           "name": "Oracle Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2847,7 +2731,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/oracle-cloud-accounts/",
+          "url": "/products/buy-oracle-cloud-setup/",
           "role": "secondary",
           "name": "Oracle Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2890,7 +2774,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/ovhcloud/",
+          "url": "/providers/buy-ovhcloud-infrastructure-services/",
           "role": "secondary",
           "name": "OVHcloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2903,13 +2787,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/ovhcloud-accounts/",
+          "url": "/products/buy-ovhcloud-compute-setup/",
           "role": "secondary",
           "name": "OVHcloud Account",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/ovhcloud/",
+          "url": "/providers/buy-ovhcloud-infrastructure-services/",
           "role": "secondary",
           "name": "OVHcloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2928,7 +2812,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/ovhcloud/",
+          "url": "/providers/buy-ovhcloud-infrastructure-services/",
           "role": "secondary",
           "name": "OVHcloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2959,7 +2843,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/ovhcloud-accounts/",
+          "url": "/products/buy-ovhcloud-compute-setup/",
           "role": "secondary",
           "name": "OVHcloud Account",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -2978,7 +2862,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/ovhcloud-accounts/",
+          "url": "/products/buy-ovhcloud-compute-setup/",
           "role": "secondary",
           "name": "OVHcloud Account",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3015,7 +2899,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/amazon-ses-accounts/",
+          "url": "/products/buy-amazon-ses-integration/",
           "role": "secondary",
           "name": "Amazon SES Account",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3052,7 +2936,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/amazon-ses-accounts/",
+          "url": "/products/buy-amazon-ses-integration/",
           "role": "secondary",
           "name": "Amazon SES Account",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3083,7 +2967,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/amazon-ses-accounts/",
+          "url": "/products/buy-amazon-ses-integration/",
           "role": "secondary",
           "name": "Amazon SES Account",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3096,13 +2980,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/upcloud-accounts/",
+          "url": "/products/buy-upcloud-server-setup/",
           "role": "primary",
           "name": "Upcloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/upcloud/",
+          "url": "/providers/buy-upcloud-cloud-services/",
           "role": "secondary",
           "name": "UpCloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3115,13 +2999,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/upcloud-accounts/",
+          "url": "/products/buy-upcloud-server-setup/",
           "role": "secondary",
           "name": "Upcloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/upcloud/",
+          "url": "/providers/buy-upcloud-cloud-services/",
           "role": "secondary",
           "name": "UpCloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3140,7 +3024,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/upcloud/",
+          "url": "/providers/buy-upcloud-cloud-services/",
           "role": "secondary",
           "name": "UpCloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3171,7 +3055,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/upcloud-accounts/",
+          "url": "/products/buy-upcloud-server-setup/",
           "role": "secondary",
           "name": "Upcloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3184,7 +3068,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/upcloud-accounts/",
+          "url": "/products/buy-upcloud-server-setup/",
           "role": "secondary",
           "name": "Upcloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3197,13 +3081,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/ibm-cloud-accounts/",
+          "url": "/products/buy-ibm-cloud-setup/",
           "role": "primary",
           "name": "IBM Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/ibm/",
+          "url": "/providers/buy-ibm-cloud-infrastructure-services/",
           "role": "secondary",
           "name": "IBM Cloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3216,13 +3100,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/ibm-cloud-accounts/",
+          "url": "/products/buy-ibm-cloud-setup/",
           "role": "secondary",
           "name": "IBM Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/ibm/",
+          "url": "/providers/buy-ibm-cloud-infrastructure-services/",
           "role": "secondary",
           "name": "IBM Cloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3241,7 +3125,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/ibm/",
+          "url": "/providers/buy-ibm-cloud-infrastructure-services/",
           "role": "secondary",
           "name": "IBM Cloud",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3254,7 +3138,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/ibm-cloud-accounts/",
+          "url": "/products/buy-ibm-cloud-setup/",
           "role": "secondary",
           "name": "IBM Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3269,29 +3153,15 @@
     },
     {
       "keyword": "IBM Cloud credits",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/products/ibm-cloud-consulting/",
-          "role": "secondary",
-          "name": "Cloud credit consulting",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "IBM Cloud credit consulting",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/products/ibm-cloud-consulting/",
-          "role": "secondary",
-          "name": "Cloud credit consulting",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "IBM Cloud pay as you go",
@@ -3299,7 +3169,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/ibm-cloud-accounts/",
+          "url": "/products/buy-ibm-cloud-setup/",
           "role": "secondary",
           "name": "IBM Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3342,7 +3212,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/heroku/",
+          "url": "/providers/buy-heroku-platform-services/",
           "role": "secondary",
           "name": "Heroku",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3355,13 +3225,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/heroku-cloud-accounts/",
+          "url": "/products/buy-heroku-deployment/",
           "role": "secondary",
           "name": "Heroku Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/heroku/",
+          "url": "/providers/buy-heroku-platform-services/",
           "role": "secondary",
           "name": "Heroku",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3380,7 +3250,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/heroku/",
+          "url": "/providers/buy-heroku-platform-services/",
           "role": "secondary",
           "name": "Heroku",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3399,7 +3269,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/heroku-cloud-accounts/",
+          "url": "/products/buy-heroku-deployment/",
           "role": "secondary",
           "name": "Heroku Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3424,7 +3294,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/heroku-cloud-accounts/",
+          "url": "/products/buy-heroku-deployment/",
           "role": "secondary",
           "name": "Heroku Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3455,7 +3325,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/vultr/",
+          "url": "/providers/buy-vultr-cloud-services/",
           "role": "secondary",
           "name": "Vultr",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3468,13 +3338,13 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/vultr-cloud-accounts/",
+          "url": "/products/buy-vultr-server-setup/",
           "role": "secondary",
           "name": "Vultr Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
         },
         {
-          "url": "/providers/vultr/",
+          "url": "/providers/buy-vultr-cloud-services/",
           "role": "secondary",
           "name": "Vultr",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3493,7 +3363,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/providers/vultr/",
+          "url": "/providers/buy-vultr-cloud-services/",
           "role": "secondary",
           "name": "Vultr",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3524,7 +3394,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/vultr-cloud-accounts/",
+          "url": "/products/buy-vultr-server-setup/",
           "role": "secondary",
           "name": "Vultr Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3567,7 +3437,7 @@
       "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
       "destinations": [
         {
-          "url": "/products/vultr-cloud-accounts/",
+          "url": "/products/buy-vultr-server-setup/",
           "role": "secondary",
           "name": "Vultr Cloud Accounts",
           "status": "IMPLEMENTED_RESEARCH_TERM"
@@ -3594,16 +3464,9 @@
     },
     {
       "keyword": "cloud hosting for businesses",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/products/cloud-hosting/",
-          "role": "secondary",
-          "name": "Cloud hosting",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "cloud infrastructure for agencies",
@@ -3613,16 +3476,9 @@
     },
     {
       "keyword": "cloud hosting for SaaS",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/products/cloud-hosting/",
-          "role": "secondary",
-          "name": "Cloud hosting",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "AI infrastructure for startups",
@@ -3686,16 +3542,9 @@
     },
     {
       "keyword": "cloud server configuration",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/contact/",
-          "role": "secondary",
-          "name": "Contact",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "cloud resource management",
@@ -3705,22 +3554,9 @@
     },
     {
       "keyword": "cloud account security",
-      "status": "MAPPED",
-      "reason": "Implemented as a relevant research term or represented by an exact catalog configuration label. No supply authorization implied.",
-      "destinations": [
-        {
-          "url": "/guides/",
-          "role": "secondary",
-          "name": "Buying Guide",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        },
-        {
-          "url": "/faq/",
-          "role": "secondary",
-          "name": "FAQ",
-          "status": "IMPLEMENTED_RESEARCH_TERM"
-        }
-      ]
+      "status": "NOT_TARGETED_SCOPE_UNVERIFIED",
+      "reason": "Relevant topic may need dedicated verified content or service scope; not forced into existing pages.",
+      "destinations": []
     },
     {
       "keyword": "cloud service setup assistance",

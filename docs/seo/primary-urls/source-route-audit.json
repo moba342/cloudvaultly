@@ -1,0 +1,572 @@
+[
+  {
+    "old_url": "https://cloudvaultly.com/catalog/",
+    "final_url": "https://cloudvaultly.com/cloud-service-pricing/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/catalog/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/categories/",
+    "final_url": "https://cloudvaultly.com/shop-cloud-services-by-category/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/categories/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/compare/",
+    "final_url": "https://cloudvaultly.com/compare-cloud-service-prices/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/compare/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/guides/",
+    "final_url": "https://cloudvaultly.com/cloud-service-buying-guide/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/guides/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/amazon-ses-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-amazon-ses-integration/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/amazon-ses-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/amazon-ses-integration/",
+    "final_url": "https://cloudvaultly.com/products/buy-amazon-ses-integration/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/amazon-ses-integration/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/aws-bedrock-ai-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-aws-bedrock-api-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/aws-bedrock-ai-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/aws-bedrock-api-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-aws-bedrock-api-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/aws-bedrock-api-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/aws-credit-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-aws-credit-consulting/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/aws-credit-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/aws-credit-consulting/",
+    "final_url": "https://cloudvaultly.com/products/buy-aws-credit-consulting/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/aws-credit-consulting/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/aws-ec2-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-aws-ec2-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/aws-ec2-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/aws-vcpu-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-aws-ec2-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/aws-vcpu-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/azure-account-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-azure-account-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/azure-account-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/azure-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-azure-account-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/azure-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/azure-gpt-ai-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-azure-openai-integration/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/azure-gpt-ai-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/azure-openai-integration/",
+    "final_url": "https://cloudvaultly.com/products/buy-azure-openai-integration/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/azure-openai-integration/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/cloud-credit-consulting/",
+    "final_url": "https://cloudvaultly.com/products/buy-cloud-credit-consulting/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/cloud-credit-consulting/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/cloud-hosting/",
+    "final_url": "https://cloudvaultly.com/products/buy-cloud-hosting-plans/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/cloud-hosting/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/digital-ocean-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-digitalocean-droplet-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/digital-ocean-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/digitalocean-droplet-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-digitalocean-droplet-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/digitalocean-droplet-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/gcp-gemini-ai-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-vertex-ai-integration/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/gcp-gemini-ai-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/google-cloud-account-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-google-cloud-account-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/google-cloud-account-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/google-cloud-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-google-cloud-account-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/google-cloud-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/heroku-app-deployment/",
+    "final_url": "https://cloudvaultly.com/products/buy-heroku-deployment/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/heroku-app-deployment/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/heroku-cloud-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-heroku-deployment/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/heroku-cloud-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/hetzner-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-hetzner-server-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/hetzner-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/hetzner-server-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-hetzner-server-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/hetzner-server-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/ibm-cloud-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-ibm-cloud-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/ibm-cloud-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/ibm-cloud-consulting/",
+    "final_url": "https://cloudvaultly.com/products/buy-cloud-credit-consulting/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/ibm-cloud-consulting/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/ibm-cloud-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-ibm-cloud-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/ibm-cloud-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/kamatera-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-kamatera-cloud-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/kamatera-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/kamatera-cloud-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-kamatera-cloud-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/kamatera-cloud-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/linode-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-linode-cloud-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/linode-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/linode-cloud-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-linode-cloud-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/linode-cloud-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/oracle-cloud-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-oracle-cloud-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/oracle-cloud-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/oracle-cloud-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-oracle-cloud-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/oracle-cloud-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/ovhcloud-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-ovhcloud-compute-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/ovhcloud-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/ovhcloud-compute-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-ovhcloud-compute-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/ovhcloud-compute-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/upcloud-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-upcloud-server-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/upcloud-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/upcloud-server-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-upcloud-server-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/upcloud-server-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/vertex-ai-gemini-api-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-vertex-ai-integration/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/vertex-ai-gemini-api-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/vultr-cloud-accounts/",
+    "final_url": "https://cloudvaultly.com/products/buy-vultr-server-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/vultr-cloud-accounts/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/products/vultr-server-setup/",
+    "final_url": "https://cloudvaultly.com/products/buy-vultr-server-setup/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/products/vultr-server-setup/",
+    "localExportExists": false,
+    "liveStatus": 404,
+    "activate": false
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/",
+    "final_url": "https://cloudvaultly.com/compare-cloud-provider-pricing/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/aws/",
+    "final_url": "https://cloudvaultly.com/providers/buy-aws-cloud-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/aws/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/azure/",
+    "final_url": "https://cloudvaultly.com/providers/buy-microsoft-azure-cloud-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/azure/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/digital-ocean/",
+    "final_url": "https://cloudvaultly.com/providers/buy-digitalocean-cloud-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/digital-ocean/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/google-cloud/",
+    "final_url": "https://cloudvaultly.com/providers/buy-google-cloud-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/google-cloud/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/heroku/",
+    "final_url": "https://cloudvaultly.com/providers/buy-heroku-platform-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/heroku/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/hetzner/",
+    "final_url": "https://cloudvaultly.com/providers/buy-hetzner-cloud-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/hetzner/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/ibm/",
+    "final_url": "https://cloudvaultly.com/providers/buy-ibm-cloud-infrastructure-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/ibm/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/kamatera/",
+    "final_url": "https://cloudvaultly.com/providers/buy-kamatera-cloud-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/kamatera/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/linode/",
+    "final_url": "https://cloudvaultly.com/providers/buy-linode-cloud-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/linode/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/oracle-cloud/",
+    "final_url": "https://cloudvaultly.com/providers/buy-oracle-cloud-infrastructure-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/oracle-cloud/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/ovhcloud/",
+    "final_url": "https://cloudvaultly.com/providers/buy-ovhcloud-infrastructure-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/ovhcloud/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/upcloud/",
+    "final_url": "https://cloudvaultly.com/providers/buy-upcloud-cloud-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/upcloud/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  },
+  {
+    "old_url": "https://cloudvaultly.com/providers/vultr/",
+    "final_url": "https://cloudvaultly.com/providers/buy-vultr-cloud-services/",
+    "status": "301 or 308",
+    "condition": "Verify source route exists or was published; confirm service scope before deployment",
+    "sourcePath": "/providers/vultr/",
+    "localExportExists": true,
+    "liveStatus": 200,
+    "activate": true
+  }
+]

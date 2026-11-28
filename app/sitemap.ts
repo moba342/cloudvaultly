@@ -1,20 +1,9 @@
+import database from "@/data/seo-keywords.json";
 import { SITE_ORIGIN } from "@/lib/site-origin";
 import type { MetadataRoute } from "next";
-import { products, providers } from "@/lib/catalog";
 export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = SITE_ORIGIN;
-  if (!base) return [];
-  return [
-    "",
-    "catalog/",
-    "categories/",
-    "guides/",
-    "providers/",
-    "faq/",
-    "contact/",
-    "compare/",
-    ...products.map((p) => `products/${p.slug}/`),
-    ...providers.map((p) => `providers/${p.slug}/`),
-  ].map((path) => ({ url: `${base}/${path}` }));
+  return database.pages
+    .filter((p) => p.indexable)
+    .map((p) => ({ url: new URL(p.url, SITE_ORIGIN).href }));
 }

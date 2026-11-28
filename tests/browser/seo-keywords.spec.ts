@@ -99,5 +99,5 @@ test("Hero supports narrow screens, reduced motion and both browse actions", asy
   await expect(page.locator("#marketplace-title")).toBeInViewport();
   await page.evaluate(() => scrollTo(0, 0));
   await hero.getByRole("link", { name: "View Catalog", exact: true }).click();
-  await expect(page).toHaveURL(/\/catalog\/$/);
+  await expect(page).toHaveURL(/\/cloud-service-pricing\/$/);
 });
