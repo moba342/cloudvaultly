@@ -430,6 +430,236 @@
       "source": "/products/authorized-cloud-setup",
       "destination": "/products/buy-azure-account-setup/",
       "permanent": true
+    },
+    {
+      "source": "/cart",
+      "destination": "/cart/",
+      "permanent": true
+    },
+    {
+      "source": "/checkout",
+      "destination": "/checkout/",
+      "permanent": true
+    },
+    {
+      "source": "/cloud-service-buying-guide",
+      "destination": "/cloud-service-buying-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/cloud-service-pricing",
+      "destination": "/cloud-service-pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/compare-cloud-provider-pricing",
+      "destination": "/compare-cloud-provider-pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/compare-cloud-service-prices",
+      "destination": "/compare-cloud-service-prices/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq/",
+      "permanent": true
+    },
+    {
+      "source": "/orders",
+      "destination": "/orders/",
+      "permanent": true
+    },
+    {
+      "source": "/policies/privacy",
+      "destination": "/policies/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/policies/refunds",
+      "destination": "/policies/refunds/",
+      "permanent": true
+    },
+    {
+      "source": "/policies/terms",
+      "destination": "/policies/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-amazon-ses-integration",
+      "destination": "/products/buy-amazon-ses-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-aws-bedrock-api-setup",
+      "destination": "/products/buy-aws-bedrock-api-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-aws-credit-consulting",
+      "destination": "/products/buy-aws-credit-consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-aws-ec2-setup",
+      "destination": "/products/buy-aws-ec2-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-azure-account-setup",
+      "destination": "/products/buy-azure-account-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-azure-openai-integration",
+      "destination": "/products/buy-azure-openai-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-cloud-credit-consulting",
+      "destination": "/products/buy-cloud-credit-consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-cloud-hosting-plans",
+      "destination": "/products/buy-cloud-hosting-plans/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-digitalocean-droplet-setup",
+      "destination": "/products/buy-digitalocean-droplet-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-google-cloud-account-setup",
+      "destination": "/products/buy-google-cloud-account-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-heroku-deployment",
+      "destination": "/products/buy-heroku-deployment/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-hetzner-server-setup",
+      "destination": "/products/buy-hetzner-server-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-ibm-cloud-setup",
+      "destination": "/products/buy-ibm-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-kamatera-cloud-setup",
+      "destination": "/products/buy-kamatera-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-linode-cloud-setup",
+      "destination": "/products/buy-linode-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-oracle-cloud-setup",
+      "destination": "/products/buy-oracle-cloud-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-ovhcloud-compute-setup",
+      "destination": "/products/buy-ovhcloud-compute-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-upcloud-server-setup",
+      "destination": "/products/buy-upcloud-server-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-vertex-ai-integration",
+      "destination": "/products/buy-vertex-ai-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/products/buy-vultr-server-setup",
+      "destination": "/products/buy-vultr-server-setup/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-aws-cloud-services",
+      "destination": "/providers/buy-aws-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-digitalocean-cloud-services",
+      "destination": "/providers/buy-digitalocean-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-google-cloud-services",
+      "destination": "/providers/buy-google-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-heroku-platform-services",
+      "destination": "/providers/buy-heroku-platform-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-hetzner-cloud-services",
+      "destination": "/providers/buy-hetzner-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-ibm-cloud-infrastructure-services",
+      "destination": "/providers/buy-ibm-cloud-infrastructure-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-kamatera-cloud-services",
+      "destination": "/providers/buy-kamatera-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-linode-cloud-services",
+      "destination": "/providers/buy-linode-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-microsoft-azure-cloud-services",
+      "destination": "/providers/buy-microsoft-azure-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-oracle-cloud-infrastructure-services",
+      "destination": "/providers/buy-oracle-cloud-infrastructure-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-ovhcloud-infrastructure-services",
+      "destination": "/providers/buy-ovhcloud-infrastructure-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-upcloud-cloud-services",
+      "destination": "/providers/buy-upcloud-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/buy-vultr-cloud-services",
+      "destination": "/providers/buy-vultr-cloud-services/",
+      "permanent": true
+    },
+    {
+      "source": "/shop-cloud-services-by-category",
+      "destination": "/shop-cloud-services-by-category/",
+      "permanent": true
     }
   ]
 }

@@ -1,3 +1,4 @@
+import canonicalSlashes from "../data/canonical-slash-redirects.json" with { type: "json" };
 import fs from "node:fs";
 import path from "node:path";
 import migration from "../data/seo-primary-urls.json" with { type: "json" };
@@ -12,6 +13,18 @@ export async function auditPrimaryURLs() {
     sourceAudit = JSON.parse(
       fs.readFileSync("docs/seo/primary-urls/source-route-audit.json"),
     );
+  const nextRoutes = JSON.parse(fs.readFileSync(".next/routes-manifest.json"));
+  if (nextRoutes.redirects.some((r) => r.internal && r.priority))
+    errors.push("Framework normalization must not precede migration redirects");
+  const deployment = JSON.parse(fs.readFileSync("vercel.json"));
+  for (const [source, destination] of Object.entries(canonicalSlashes))
+    if (
+      !deployment.redirects.some(
+        (r) =>
+          r.source === source && r.destination === destination && r.permanent,
+      )
+    )
+      errors.push(`${source}: missing explicit canonical slash redirect`);
   const { products } = await loadPublicCatalog();
   const files = new Map();
   const origin = "https://cloudvaultly.com";
@@ -109,6 +122,7 @@ export async function auditPrimaryURLs() {
       canonicalPages: pages.length,
       products: products.length,
       permanentRedirects: Object.keys(redirects).length,
+      canonicalSlashRedirects: Object.keys(canonicalSlashes).length,
       unpublishedRedirectsNotActivated: sourceAudit.filter((r) => !r.activate)
         .length,
       manualCopyImplemented: pages.filter((p) => p.manualCopy === "IMPLEMENTED")

@@ -11,7 +11,7 @@
     "skipped": 0
   },
   "browserTests": {
-    "passed": 61,
+    "passed": 62,
     "failed": 0,
     "skipped": 0
   },
@@ -22,5 +22,6 @@
     "heldForScopeConfirmation": 31
   },
   "searchConsole": "NOT TESTED: no authorized account connection; no sitemap submission or indexing request made",
-  "liveVerification": "Performed separately after production deployment; final user report records actual result"
+  "liveVerification": "Performed separately after production deployment; final user report records actual result",
+  "hostingNormalization": "PASS: framework priority slash redirect disabled; 46 explicit canonical/utility normalization rules follow legacy mappings"
 }

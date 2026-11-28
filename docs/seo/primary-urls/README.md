@@ -27,4 +27,8 @@ The local production wrapper uses the existing `serve` package's handler. It int
 
 ## Measured homepage Lighthouse results
 
-Local production export, Lighthouse 13.6.0, isolated runs on 2026-11-28: mobile performance 93, desktop performance 100; accessibility, best practices and SEO 100 on both. Raw reports are `lighthouse-mobile.json` and `lighthouse-desktop.json`. These are homepage lab measurements, not all-page field performance or ranking evidence.
+Local production export, Lighthouse 13.6.0, isolated runs on 2026-11-28: mobile performance 92, desktop performance 100; accessibility, best practices and SEO 100 on both. Raw reports are `lighthouse-mobile.json` and `lighthouse-desktop.json`. These are homepage lab measurements, not all-page field performance or ranking evidence.
+
+## Hosting normalization correction
+
+Initial live testing identified a Next.js priority slash rule that ran before Vercel migration rules, producing a two-hop redirect for legacy URLs without a slash. Disable that framework rule with `skipTrailingSlashRedirect`, retain trailing-slash exports, and explicitly normalize the 46 canonical/utility non-slash paths after the 41 legacy route mappings. The local server mirrors that ordering and preserves queries. Audit the built routes manifest and real production responses rather than assuming local static serving reproduces framework hosting behavior.

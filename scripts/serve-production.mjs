@@ -1,3 +1,4 @@
+import canonicalSlashes from "../data/canonical-slash-redirects.json" with { type: "json" };
 import http from "node:http";
 import fs from "node:fs";
 import { createRequire } from "node:module";
@@ -19,7 +20,7 @@ const address = listen.startsWith("tcp:")
 const server = http.createServer((request, response) => {
   const url = new URL(request.url || "/", "http://localhost");
   const source = url.pathname.endsWith("/") ? url.pathname : url.pathname + "/";
-  const destination = redirects[source];
+  const destination = redirects[source] || canonicalSlashes[url.pathname];
   if (destination) {
     response.writeHead(308, { Location: destination + url.search });
     response.end();

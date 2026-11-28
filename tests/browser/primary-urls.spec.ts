@@ -1,3 +1,4 @@
+import canonicalSlashes from "../../data/canonical-slash-redirects.json" with { type: "json" };
 import { test, expect } from "@playwright/test";
 import redirects from "../../data/route-redirects.json" with { type: "json" };
 import database from "../../data/seo-keywords.json" with { type: "json" };
@@ -56,5 +57,20 @@ test("every canonical page is accessible without JavaScript and has its canonica
     }
   } finally {
     await context.close();
+  }
+});
+
+test("canonical slash normalization preserves filters without preceding legacy redirects", async ({
+  request,
+}) => {
+  for (const [source, target] of Object.entries(canonicalSlashes)) {
+    const response = await request.get(source + "?category=azure", {
+      maxRedirects: 0,
+    });
+    expect(response.status()).toBe(308);
+    const location = new URL(response.headers().location, "http://localhost");
+    expect(location.pathname).toBe(target);
+    expect(location.searchParams.get("category")).toBe("azure");
+    expect((await request.get(target, { maxRedirects: 0 })).status()).toBe(200);
   }
 });

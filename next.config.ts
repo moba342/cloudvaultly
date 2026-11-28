@@ -6,6 +6,8 @@ const config: NextConfig = {
     NEXT_PUBLIC_SITE_URL: SITE_ORIGIN,
   },
   trailingSlash: true,
+  // Hosting owns one-hop legacy and canonical normalization, before filesystem routing.
+  skipTrailingSlashRedirect: true,
   images: { unoptimized: true },
   devIndicators: false,
 };
