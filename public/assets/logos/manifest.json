@@ -1,5 +1,5 @@
 {
-  "note": "Existing authentic artwork is retained, not a claim of permission, partnership or endorsement. Unresolved providers use plain text, never fabricated logos.",
+  "note": "Genuine retained and sourced provider marks. First-party compact brand assets are preferred; historical Linode and collection assets retain source references and checksums. Unavailable marks remain neutral text. This manifest does not certify trademark permission or provider authorization.",
   "providers": [
     {
       "id": "aws",
@@ -36,50 +36,63 @@
     {
       "id": "digital-ocean",
       "name": "DigitalOcean",
-      "asset": null,
-      "status": "text-reference-only-pending-cleared-asset",
-      "source": null,
-      "endorsement": false
+      "asset": "/assets/logos/digital-ocean.svg",
+      "status": "authentic-provider-asset-downloaded",
+      "source": "https://www.digitalocean.com/_do-www-marketing/a2470431/_next/static/media/favicon.91372345.svg",
+      "endorsement": false,
+      "sha256": "3c70e37aff2456ab3976163ac49b2ec0db36b95ea0f919413b5bab51ee69ac9e",
+      "usage": "Platform identification only; no partnership, endorsement or sales authorization asserted."
     },
     {
       "id": "hetzner",
       "name": "Hetzner",
-      "asset": null,
-      "status": "text-reference-only-pending-cleared-asset",
-      "source": null,
-      "endorsement": false
+      "asset": "/assets/logos/hetzner.png",
+      "status": "authentic-provider-asset-downloaded",
+      "source": "https://www.hetzner.com/_resources/themes/hetzner/images/favicons/apple-icon-144x144.png",
+      "endorsement": false,
+      "sha256": "3fb3d60baa234a20f771d5d691b7427c141ddf5a64211c21431036b2923483f4",
+      "usage": "Platform identification only; no partnership, endorsement or sales authorization asserted."
     },
     {
       "id": "kamatera",
       "name": "Kamatera",
-      "asset": null,
-      "status": "text-reference-only-pending-cleared-asset",
-      "source": null,
-      "endorsement": false
+      "asset": "/assets/logos/kamatera.png",
+      "status": "authentic-provider-asset-downloaded",
+      "source": "https://www.kamatera.com/wp-content/uploads/cropped-cropped-06169472-7db8-4ba3-91f6-3b4e34b5e168-1-192x192.png",
+      "endorsement": false,
+      "sha256": "4c6b1e1cb47799c0c6eb7a3971e88f5fded428c272ce931e130f4b45c9f940fa",
+      "usage": "Platform identification only; no partnership, endorsement or sales authorization asserted."
     },
     {
       "id": "linode",
       "name": "Linode",
-      "asset": null,
-      "status": "text-reference-only-pending-cleared-asset",
-      "source": null,
-      "endorsement": false
+      "asset": "/assets/logos/linode.svg",
+      "status": "authentic-provider-asset-downloaded",
+      "source": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/linode.svg",
+      "endorsement": false,
+      "sha256": "7d8a573f13426c7b4fde57fc1e25142df06458c7b3f256e9bdedad1ee2a0abf5",
+      "identityNote": "Historical Linode identity retained to match the unchanged Linode catalog naming.",
+      "usage": "Platform identification only; no partnership, endorsement or sales authorization asserted."
     },
     {
       "id": "oracle-cloud",
       "name": "Oracle Cloud",
-      "asset": null,
-      "status": "text-reference-only-pending-cleared-asset",
-      "source": null,
-      "endorsement": false
+      "asset": "/assets/logos/oracle-cloud.png",
+      "status": "authentic-provider-asset-downloaded",
+      "source": "https://www.oracle.com/asset/web/favicons/favicon-192.png",
+      "endorsement": false,
+      "sha256": "b3ad291d75a80c3514e5b056da003553d9cfee21d136fa310f72a0d69ad029e6",
+      "usage": "Platform identification only; no partnership, endorsement or sales authorization asserted."
     },
     {
       "id": "ovhcloud",
       "name": "OVHcloud",
-      "asset": null,
-      "status": "text-reference-only-pending-cleared-asset",
-      "source": null,
-      "endorsement": false
+      "asset": "/assets/logos/ovhcloud.svg",
+      "status": "authentic-provider-asset-downloaded",
+      "source": "https://www.ovhcloud.com/icon.svg",
+      "endorsement": false,
+      "sha256": "902908101d7548a4444ba267a457239e730aedc6edd0251a01aaeddfb25329df",
+      "usage": "Platform identification only; no partnership, endorsement or sales authorization asserted."
     },
     {
       "id": "amazon-ses",
@@ -92,26 +105,32 @@
     {
       "id": "upcloud",
       "name": "UpCloud",
-      "asset": null,
-      "status": "text-reference-only-pending-cleared-asset",
-      "source": null,
-      "endorsement": false
+      "asset": "/assets/logos/upcloud.svg",
+      "status": "authentic-provider-asset-downloaded",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/upcloud.svg",
+      "endorsement": false,
+      "sha256": "2b19f0da1f1f6d57b2dc3e73da0a39950a8471033cbbb00004997f90e00ce4e9",
+      "usage": "Platform identification only; no partnership, endorsement or sales authorization asserted."
     },
     {
       "id": "heroku",
       "name": "Heroku",
-      "asset": null,
-      "status": "text-reference-only-pending-cleared-asset",
-      "source": null,
-      "endorsement": false
+      "asset": "/assets/logos/heroku.png",
+      "status": "authentic-provider-asset-downloaded",
+      "source": "https://www.heroku.com/wp-content/uploads/2025/01/apple-touch-icon-180x180-1.png?w=180",
+      "endorsement": false,
+      "sha256": "989967972193154c41b4e47b79ecd2ec07264b9a93ad6513daa3929ad898eb8f",
+      "usage": "Platform identification only; no partnership, endorsement or sales authorization asserted."
     },
     {
       "id": "vultr",
       "name": "Vultr",
-      "asset": null,
-      "status": "text-reference-only-pending-cleared-asset",
-      "source": null,
-      "endorsement": false
+      "asset": "/assets/logos/vultr.svg",
+      "status": "authentic-provider-asset-downloaded",
+      "source": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/vultr-icon.svg",
+      "endorsement": false,
+      "sha256": "0816b7d2551dcc4e2aae41a948b46cec03f74ec07fcc9f16faaec96a22643024",
+      "usage": "Platform identification only; no partnership, endorsement or sales authorization asserted."
     },
     {
       "id": "alibaba-cloud",

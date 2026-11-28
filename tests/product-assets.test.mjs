@@ -27,8 +27,20 @@ test("unresolved provider identities do not masquerade as official logos", () =>
   assert.equal(logos.providers.length, 16);
   for (const provider of logos.providers) {
     assert.equal(provider.endorsement, false);
-    if (provider.asset) assert.ok(fs.existsSync("public" + provider.asset));
-    else
+    if (provider.asset) {
+      const file = "public" + provider.asset;
+      assert.ok(fs.existsSync(file));
+      if ("sha256" in provider)
+        assert.equal(
+          crypto
+            .createHash("sha256")
+            .update(fs.readFileSync(file))
+            .digest("hex"),
+          provider.sha256,
+        );
+      if (provider.status === "authentic-provider-asset-downloaded")
+        assert.ok(provider.source.startsWith("https://"));
+    } else
       assert.equal(
         provider.status,
         "text-reference-only-pending-cleared-asset",

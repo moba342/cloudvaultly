@@ -1,0 +1,14 @@
+/* Keep genuine compact marks readable in the existing icon slots. */
+.downloaded {
+  background: #f7f7f8;
+  border-radius: 6px;
+  overflow: hidden;
+  color-scheme: light;
+}
+.downloaded img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: none;
+}

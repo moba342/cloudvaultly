@@ -1,6 +1,8 @@
 "use client";
 import Link from "next/link";
 import brandStyles from "./branding.module.css";
+import providerLogoManifest from "@/public/assets/logos/manifest.json";
+import providerLogoStyles from "./provider-logo.module.css";
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
 import {
@@ -237,6 +239,28 @@ export function ProviderIcon({
   className?: string;
 }) {
   const provider = providers.find((p) => p.slug === id);
+  const asset = providerLogoManifest.providers.find((p) => p.id === id)?.asset;
+  if (asset) {
+    const downloaded =
+      providerLogoManifest.providers.find((p) => p.id === id)?.status ===
+      "authentic-provider-asset-downloaded";
+    return (
+      <span
+        className={`provider-icon ${id} ${downloaded ? providerLogoStyles.downloaded : ""} ${className}`}
+        aria-hidden="true"
+        data-provider-logo={id}
+      >
+        <img
+          src={asset}
+          loading="lazy"
+          decoding="async"
+          alt=""
+          width="32"
+          height="32"
+        />
+      </span>
+    );
+  }
   if (provider && "monogram" in provider) {
     return (
       <span
