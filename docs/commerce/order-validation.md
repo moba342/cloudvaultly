@@ -17,3 +17,7 @@
 The real encrypted order store and authenticated management API are connected. No per-provider authorization document references were supplied, so the server-only eligibility configuration has no active records. Owner-confirmed availability is retained; it does not substitute for authorization. Those selections remain blocked from real order submission until genuine records are configured.
 
 The manual USDT/BEP-20 receiving address and Telegram/WhatsApp support links are preserved/configured. No merchant gateway, exact token contract, USD-to-USDT invoice feed, on-chain payment verifier or transactional email service is connected. Pending-payment orders are supported for eligible offerings, but no payment-success or fulfillment claim is made. See customer-ordering.md for operational capacity, recovery and initialization.
+
+## Vercel adapter compatibility
+
+The first remote attempt compiled Next successfully, then failed because the optional local inspection copier ran after Vercel consumed its pre-rendered HTML (`index.html` no longer existed in the local build path). The copier now runs only outside Vercel; hosted builds deploy native Next output and all API functions. This does not bypass compilation or TypeScript checks. Local inspection, SEO and browser validation remain enabled.

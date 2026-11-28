@@ -1,6 +1,6 @@
 # Guest customer ordering
 
-The storefront now uses the Next.js server runtime. `out/` contains copies of actual pre-rendered HTML solely for existing SEO, link and asset inspection. Deploy the Next.js project, not `out/`. All existing canonical routes, catalog IDs, designs and asset files remain unchanged.
+The storefront now uses the Next.js server runtime. `out/` contains copies of actual pre-rendered HTML solely for existing SEO, link and asset inspection. Deploy the Next.js project, not `out/`. Vercel’s Next adapter consumes pre-rendered artifacts during `onBuildComplete`; the local-only inspection copier therefore exits on Vercel after the native Next build succeeds. It must not copy files that the adapter has relocated. All existing canonical routes, catalog IDs, designs and asset files remain unchanged.
 
 ## Eligibility and inventory
 

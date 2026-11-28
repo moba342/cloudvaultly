@@ -2,6 +2,14 @@
 // Production runs Next.js; out/ is inspection output, never the API host.
 import fs from "node:fs/promises";
 import path from "node:path";
+// Vercel's Next adapter consumes/relocates prerendered files during
+// onBuildComplete. It deploys native Next artifacts; out/ is only for local audits.
+if (process.env.VERCEL) {
+  console.log(
+    "Vercel uses native Next.js output; local inspection copies are not deployed.",
+  );
+  process.exit(0);
+}
 const manifest = JSON.parse(
   await fs.readFile(".next/prerender-manifest.json", "utf8"),
 );
