@@ -47,7 +47,8 @@ test("amber card grid aligns actions and respects reduced motion at all breakpoi
   page,
 }) => {
   for (const [width, columns] of [
-    [1600, 4],
+    [1920, 3],
+    [1600, 3],
     [1440, 3],
     [1024, 2],
     [820, 2],

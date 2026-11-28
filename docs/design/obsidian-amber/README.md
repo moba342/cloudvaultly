@@ -19,6 +19,6 @@ Availability is unverified because no authoritative inventory evidence is connec
 
 ## Verification
 
-See `desktop.png` and `mobile.png` for actual rendered cards. Browser checks cover exact catalog prices, absence of dropdowns, configuration-before-cart behavior, related/provider cards, responsive 4/3/2/1-column grids, aligned button positions, keyboard controls and reduced motion. Existing image and product-info DOM hooks are preserved for regression tests. No tests are skipped and no assertions are weakened to hide failures.
+See `desktop.png` and `mobile.png` for actual rendered cards. Browser checks cover exact catalog prices, absence of dropdowns, configuration-before-cart behavior, related/provider cards, responsive 3/2/1-column grids (desktop remains three columns even at 1600px and 1920px), aligned button positions, keyboard controls and reduced motion. Existing image and product-info DOM hooks are preserved for regression tests. No tests are skipped and no assertions are weakened to hide failures.
 
 Final checks (2026-11-28): strict TypeScript passed; production build passed; SEO audit passed with no errors; 28 unit tests and 54 browser tests passed, with zero failures or skipped tests. Formatting and diff whitespace checks passed. No application dependencies were added. Production publication follows the automatic workflow in AGENTS.md, without a local commit.
