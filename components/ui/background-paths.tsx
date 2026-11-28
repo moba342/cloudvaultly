@@ -1,73 +1,67 @@
 "use client";
 
-import { memo, useEffect, useRef, useState } from "react";
-import {
-  motion,
-  useAnimationControls,
-  useInView,
-  useReducedMotion,
-} from "framer-motion";
+import { memo, useEffect, useRef, useState, type CSSProperties } from "react";
+import { useInView } from "framer-motion";
+import styles from "./background-paths.module.css";
 
-function FloatingPaths({
+const FloatingPaths = memo(function FloatingPaths({
   position,
-  active,
 }: {
   position: number;
-  active: boolean;
 }) {
-  const controls = useAnimationControls();
-  useEffect(() => {
-    if (active) {
-      void controls.start((i: number) => ({
-        pathLength: 1,
-        opacity: [0.3, 0.6, 0.3],
-        pathOffset: [0, 1, 0],
-        transition: {
-          duration: 20 + ((i * 7) % 11),
-          repeat: Number.POSITIVE_INFINITY,
-          ease: "linear",
-        },
-      }));
-    } else controls.stop();
-    return () => controls.stop();
-  }, [active, controls]);
-
   return (
     <svg viewBox="0 0 696 316" fill="none" focusable="false">
       {Array.from({ length: 36 }, (_, i) => (
-        <motion.path
+        <path
           key={i}
-          custom={i}
           d={`M-${380 - i * 5 * position} -${189 + i * 6}C-${380 - i * 5 * position} -${189 + i * 6} -${312 - i * 5 * position} ${216 - i * 6} ${152 - i * 5 * position} ${343 - i * 6}C${616 - i * 5 * position} ${470 - i * 6} ${684 - i * 5 * position} ${875 - i * 6} ${684 - i * 5 * position} ${875 - i * 6}`}
           stroke="currentColor"
           strokeWidth={0.5 + i * 0.03}
           strokeOpacity={0.1 + i * 0.03}
           opacity={0.3}
-          initial={false}
-          animate={controls}
+          pathLength={1}
+          strokeDasharray="1 1"
+          data-animated={i % 3 === 0 ? "true" : undefined}
+          data-mobile-animated={i % 6 === 0 ? "true" : undefined}
+          style={
+            i % 3 === 0
+              ? ({
+                  "--path-duration": `${20 + ((i * 7) % 11)}s`,
+                } as CSSProperties)
+              : undefined
+          }
         />
       ))}
     </svg>
   );
-}
+});
 
-/** Decorative paths from the supplied component, without its demo page layout. */
+/** Preserve all 72 paths, with bounded CSS motion instead of per-frame React/SVG writes. */
 export const BackgroundPaths = memo(function BackgroundPaths() {
   const root = useRef<HTMLDivElement>(null);
   const inView = useInView(root);
-  const reduceMotion = useReducedMotion();
-  const [visible, setVisible] = useState(true);
+  const [allowed, setAllowed] = useState(false);
   useEffect(() => {
-    const update = () => setVisible(!document.hidden);
+    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const update = () => setAllowed(!document.hidden && !preference.matches);
     update();
     document.addEventListener("visibilitychange", update);
-    return () => document.removeEventListener("visibilitychange", update);
+    preference.addEventListener("change", update);
+    return () => {
+      document.removeEventListener("visibilitychange", update);
+      preference.removeEventListener("change", update);
+    };
   }, []);
-  const active = inView && visible && reduceMotion === false;
+  const active = inView && allowed;
   return (
-    <div ref={root} className="hero-background-paths" aria-hidden="true">
-      <FloatingPaths position={1} active={active} />
-      <FloatingPaths position={-1} active={active} />
+    <div
+      ref={root}
+      className={`hero-background-paths ${styles.paths}`}
+      data-active={active}
+      aria-hidden="true"
+    >
+      <FloatingPaths position={1} />
+      <FloatingPaths position={-1} />
     </div>
   );
 });

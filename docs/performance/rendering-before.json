@@ -1,0 +1,28 @@
+[
+  {
+    "width": 1440,
+    "cpuThrottle": 1,
+    "frames": 301,
+    "fps": 60.00199342170836,
+    "p95FrameMs": 16.700000000000728,
+    "maxFrameMs": 16.800000000000182,
+    "estimatedMissed60HzIntervals": 0,
+    "heroAttributeMutations": 65232,
+    "longTasks": 0,
+    "taskSeconds": 0.374204,
+    "scriptSeconds": 0.071808
+  },
+  {
+    "width": 390,
+    "cpuThrottle": 4,
+    "frames": 172,
+    "fps": 34.173090677898756,
+    "p95FrameMs": 33.400000000000546,
+    "maxFrameMs": 33.5,
+    "estimatedMissed60HzIntervals": 130,
+    "heroAttributeMutations": 37368,
+    "longTasks": 0,
+    "taskSeconds": 0.9558620000000001,
+    "scriptSeconds": 0.18849899999999997
+  }
+]

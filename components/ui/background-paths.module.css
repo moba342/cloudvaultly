@@ -1,0 +1,31 @@
+.paths {
+  --path-state: paused;
+}
+.paths[data-active="true"] {
+  --path-state: running;
+}
+.paths path[data-animated="true"] {
+  animation: path-flow var(--path-duration, 24s) linear infinite;
+  animation-play-state: var(--path-state);
+}
+@keyframes path-flow {
+  0%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.3;
+  }
+  50% {
+    stroke-dashoffset: -1;
+    opacity: 0.6;
+  }
+}
+@media (max-width: 767px), (pointer: coarse) {
+  .paths path[data-animated="true"]:not([data-mobile-animated="true"]) {
+    animation: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .paths path[data-animated="true"] {
+    animation: none;
+  }
+}
