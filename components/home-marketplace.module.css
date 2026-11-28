@@ -9,7 +9,7 @@
   align-items: end;
   margin-bottom: 24px;
 }
-.home :global(.section-heading h1) {
+.home :global(.section-heading h2) {
   max-width: 700px;
   font-size: clamp(32px, 3.2vw, 46px);
   margin: 14px 0;
@@ -692,7 +692,7 @@
   .home :global(.section-heading .text-link) {
     margin-top: 18px;
   }
-  .home :global(.section-heading h1) {
+  .home :global(.section-heading h2) {
     font-size: 32px;
   }
   .home :global(.catalog-status) {

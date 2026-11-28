@@ -82,15 +82,21 @@ test("showcase reduced motion keeps all products readable and clickable", async 
   await expect(showcase.getByText("From $15", { exact: true })).toBeVisible();
 });
 
-test("homepage removes the hero and its background animation work", async ({
+test("homepage Hero is text-led and preserves the product collection", async ({
   page,
 }) => {
   await page.goto("/", { waitUntil: "networkidle" });
   await expect(
-    page.locator(".hero, .hero-background-paths, .infrastructure"),
+    page.locator(".hero-background-paths, .infrastructure"),
   ).toHaveCount(0);
+  const hero = page.getByTestId("homepage-hero");
+  await expect(hero).toBeVisible();
   await expect(
-    page.locator("main > section, main > :first-child").first(),
-  ).toHaveAttribute("id", "marketplace");
+    hero.getByRole("link", { name: "Browse Products", exact: true }),
+  ).toHaveAttribute("href", "#marketplace");
+  await expect(
+    hero.getByRole("link", { name: "View Catalog", exact: true }),
+  ).toHaveAttribute("href", "/catalog/");
+  await expect(hero.locator("dl > div")).toHaveCount(3);
   await expect(page.locator(".product-card")).toHaveCount(20);
 });

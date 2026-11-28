@@ -1,22 +1,20 @@
+import { seoFor } from "@/lib/seo-keywords";
+import { seoMetadata } from "@/lib/seo";
 import { Catalog } from "@/components/catalog";
 import { LayoutSwitcher } from "@/components/ui/animated-collection";
 import { products, providerFor } from "@/lib/catalog";
 import { startingPrice } from "@/lib/pricing";
 import { Breadcrumb, PageHeading } from "@/components/commerce";
-export const metadata = {
-  title: "Cloud services marketplace",
-  alternates: { canonical: "/catalog/" },
-  description:
-    "Browse all published cloud products by AWS, Microsoft Azure, Google Cloud, Amazon SES, and other product categories.",
-};
+export const metadata = seoMetadata("/catalog/");
 export default function Page() {
+  const seo = seoFor("/catalog/");
   return (
     <div className="wrap page-body">
       <Breadcrumb items={[{ label: "Marketplace" }]} />
       <PageHeading
         label="BUILT FOR WHAT YOU’RE BUILDING"
-        title="Find your next cloud service."
-        description="Compare platforms. Choose a configuration. Define your scope."
+        title={seo.h1}
+        description={seo.openingParagraph}
       />
       <LayoutSwitcher
         items={products

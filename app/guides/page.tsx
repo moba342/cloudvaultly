@@ -1,20 +1,18 @@
+import { seoFor } from "@/lib/seo-keywords";
+import { seoMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { Breadcrumb, PageHeading } from "@/components/commerce";
 
-export const metadata = {
-  title: "Marketplace guides",
-  description:
-    "Learn how to find cloud products, compare configurations, read listed pricing, and prepare a service request on Saphry.",
-  alternates: { canonical: "/guides/" },
-};
+export const metadata = seoMetadata("/guides/");
 export default function Page() {
+  const seo = seoFor("/guides/");
   return (
     <div className="wrap page-body">
       <Breadcrumb items={[{ label: "Guides" }]} />
       <PageHeading
         label="A CLEARER NEXT STEP"
-        title="Know your way around the marketplace."
-        description="Practical guides to finding, comparing, and configuring your next cloud service."
+        title={seo.h1}
+        description={seo.openingParagraph}
       />
       <div className="policy-content">
         <section id="find-products">

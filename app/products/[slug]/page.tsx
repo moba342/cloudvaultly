@@ -1,3 +1,4 @@
+import { seoMetadata } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { productRedirects } from "@/lib/product-redirects";
 import { products, providerFor } from "@/lib/catalog";
@@ -22,18 +23,12 @@ export async function generateMetadata({
       alternates: { canonical: destination },
     };
   const p = products.find((p) => p.slug === slug);
-  return {
-    title: p?.name || "Service",
-    description: p?.description,
-    openGraph: {
-      title: p?.name,
-      description: p?.description,
-      images: ["/share.png"],
-    },
-    ...(process.env.NEXT_PUBLIC_SITE_URL
-      ? { alternates: { canonical: `/products/${slug}/` } }
-      : {}),
-  };
+  if (!p)
+    return {
+      title: "Product not found",
+      robots: { index: false, follow: false },
+    };
+  return seoMetadata(`/products/${slug}/`, p.image);
 }
 export default async function Page({
   params,

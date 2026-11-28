@@ -3,8 +3,7 @@ const config: NextConfig = {
   output: "export",
   env: {
     NEXT_PUBLIC_SITE_URL:
-      process.env.NEXT_PUBLIC_SITE_URL ||
-      "https://saphry-cloud-marketplace.giftedcondor8.chatgpt.site",
+      process.env.NEXT_PUBLIC_SITE_URL || "https://www.cloudvaultly.com",
   },
   trailingSlash: true,
   images: { unoptimized: true },

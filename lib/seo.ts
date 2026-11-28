@@ -1,0 +1,33 @@
+import type { Metadata } from "next";
+import { seoFor } from "./seo-keywords";
+
+export function seoMetadata(url: string, image = "/share.png"): Metadata {
+  const page = seoFor(url);
+  return {
+    title: { absolute: page.seoTitle },
+    description: page.metaDescription,
+    alternates: { canonical: url },
+    robots: { index: true, follow: true },
+    openGraph: {
+      type: "website",
+      title: page.seoTitle,
+      description: page.metaDescription,
+      url,
+      siteName: "Saphry",
+      images: [
+        {
+          url: image,
+          width: image === "/share.png" ? 1200 : 768,
+          height: image === "/share.png" ? 630 : 512,
+          alt: page.h1,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: page.seoTitle,
+      description: page.metaDescription,
+      images: [image],
+    },
+  };
+}

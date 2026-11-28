@@ -1,8 +1,6 @@
+import { seoMetadata } from "@/lib/seo";
 import { FAQPage } from "@/components/commerce";
-export const metadata = {
-  alternates: { canonical: "/faq/" },
-  title: "Frequently asked questions",
-};
+export const metadata = seoMetadata("/faq/");
 export default function Page() {
   return <FAQPage />;
 }

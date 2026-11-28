@@ -1,0 +1,248 @@
+[
+  {
+    "url": "/",
+    "title": "Saphry \u2014 Cloud infrastructure for your next build",
+    "description": "Compare cloud accounts, vCPU configurations, AI account products, and cloud credit options across leading providers.",
+    "h1": "Your next configuration starts here."
+  },
+  {
+    "url": "/catalog/",
+    "title": "Cloud services marketplace | Saphry",
+    "description": "Browse all published cloud products by AWS, Microsoft Azure, Google Cloud, Amazon SES, and other product categories.",
+    "h1": "Find your next cloud service."
+  },
+  {
+    "url": "/categories/",
+    "title": "Product categories | Saphry",
+    "description": "Browse AWS, Microsoft Azure, Google Cloud, Amazon SES, and other cloud product categories.",
+    "h1": "A category for your next build."
+  },
+  {
+    "url": "/providers/",
+    "title": "Cloud providers | Saphry",
+    "description": "Compare cloud accounts, vCPU configurations, AI account products, and cloud credit options across leading providers.",
+    "h1": "Your preferred cloud. Your next step."
+  },
+  {
+    "url": "/guides/",
+    "title": "Marketplace guides | Saphry",
+    "description": "Learn how to find cloud products, compare configurations, read listed pricing, and prepare a service request on Saphry.",
+    "h1": "Know your way around the marketplace."
+  },
+  {
+    "url": "/faq/",
+    "title": "Frequently asked questions | Saphry",
+    "description": "Compare cloud accounts, vCPU configurations, AI account products, and cloud credit options across leading providers.",
+    "h1": "Questions about cloud services."
+  },
+  {
+    "url": "/contact/",
+    "title": "Contact support | Saphry",
+    "description": "Compare cloud accounts, vCPU configurations, AI account products, and cloud credit options across leading providers.",
+    "h1": "A human for your next question."
+  },
+  {
+    "url": "/compare/",
+    "title": "Compare cloud services | Saphry",
+    "description": "Compare cloud accounts, vCPU configurations, AI account products, and cloud credit options across leading providers.",
+    "h1": "Compare your cloud options."
+  },
+  {
+    "url": "/products/cloud-hosting/",
+    "title": "Cloud hosting | Saphry",
+    "description": "Select cloud hosting for your website, application, or business platform.",
+    "h1": "Cloud hosting"
+  },
+  {
+    "url": "/products/ibm-cloud-consulting/",
+    "title": "Cloud credit consulting | Saphry",
+    "description": "Understand legitimate cloud credit programs and application requirements.",
+    "h1": "Cloud credit consulting"
+  },
+  {
+    "url": "/products/aws-vcpu-accounts/",
+    "title": "AWS vCPU Accounts | Saphry",
+    "description": "Compare listed AWS vCPU Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "AWS vCPU Accounts"
+  },
+  {
+    "url": "/products/aws-credit-accounts/",
+    "title": "AWS Credits Accounts | Saphry",
+    "description": "Compare listed AWS Credits Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "AWS Credits Accounts"
+  },
+  {
+    "url": "/products/aws-bedrock-ai-accounts/",
+    "title": "AWS Bedrock AI Accounts | Saphry",
+    "description": "Compare listed AWS Bedrock AI Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "AWS Bedrock AI Accounts"
+  },
+  {
+    "url": "/products/azure-accounts/",
+    "title": "Azure Accounts | Saphry",
+    "description": "Compare listed Azure Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Azure Accounts"
+  },
+  {
+    "url": "/products/azure-gpt-ai-accounts/",
+    "title": "Azure GPT AI Accounts | Saphry",
+    "description": "Compare listed Azure GPT AI Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Azure GPT AI Accounts"
+  },
+  {
+    "url": "/products/digital-ocean-accounts/",
+    "title": "Digital Ocean Accounts | Saphry",
+    "description": "Compare listed Digital Ocean Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Digital Ocean Accounts"
+  },
+  {
+    "url": "/products/google-cloud-accounts/",
+    "title": "Google Cloud Accounts | Saphry",
+    "description": "Compare listed Google Cloud Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Google Cloud Accounts"
+  },
+  {
+    "url": "/products/gcp-gemini-ai-accounts/",
+    "title": "GCP VT Gemini AI Accounts | Saphry",
+    "description": "Compare listed GCP VT Gemini AI Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "GCP VT Gemini AI Accounts"
+  },
+  {
+    "url": "/products/hetzner-accounts/",
+    "title": "Hetzner Accounts | Saphry",
+    "description": "Compare listed Hetzner Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Hetzner Accounts"
+  },
+  {
+    "url": "/products/kamatera-accounts/",
+    "title": "Kamatera Accounts | Saphry",
+    "description": "Compare listed Kamatera Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Kamatera Accounts"
+  },
+  {
+    "url": "/products/linode-accounts/",
+    "title": "Linode Accounts | Saphry",
+    "description": "Compare listed Linode Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Linode Accounts"
+  },
+  {
+    "url": "/products/oracle-cloud-accounts/",
+    "title": "Oracle Cloud Accounts | Saphry",
+    "description": "Compare listed Oracle Cloud Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Oracle Cloud Accounts"
+  },
+  {
+    "url": "/products/ovhcloud-accounts/",
+    "title": "OVHcloud Account | Saphry",
+    "description": "Compare listed OVHcloud Account configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "OVHcloud Account"
+  },
+  {
+    "url": "/products/amazon-ses-accounts/",
+    "title": "Amazon SES Account | Saphry",
+    "description": "Compare listed Amazon SES Account configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Amazon SES Account"
+  },
+  {
+    "url": "/products/upcloud-accounts/",
+    "title": "Upcloud Accounts | Saphry",
+    "description": "Compare listed Upcloud Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Upcloud Accounts"
+  },
+  {
+    "url": "/products/ibm-cloud-accounts/",
+    "title": "IBM Cloud Accounts | Saphry",
+    "description": "Compare listed IBM Cloud Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "IBM Cloud Accounts"
+  },
+  {
+    "url": "/products/heroku-cloud-accounts/",
+    "title": "Heroku Cloud Accounts | Saphry",
+    "description": "Compare listed Heroku Cloud Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Heroku Cloud Accounts"
+  },
+  {
+    "url": "/products/vultr-cloud-accounts/",
+    "title": "Vultr Cloud Accounts | Saphry",
+    "description": "Compare listed Vultr Cloud Accounts configurations and select the option for your request. Provider eligibility, limits, and access require confirmation.",
+    "h1": "Vultr Cloud Accounts"
+  },
+  {
+    "url": "/providers/aws/",
+    "title": "Amazon AWS services | Saphry",
+    "description": "AWS vCPU account configurations, credit account options, and Bedrock AI account products.",
+    "h1": "Amazon AWS, for your next build."
+  },
+  {
+    "url": "/providers/azure/",
+    "title": "Microsoft Azure services | Saphry",
+    "description": "Azure account configurations and GPT AI account options for Microsoft cloud workloads.",
+    "h1": "Microsoft Azure, for your next build."
+  },
+  {
+    "url": "/providers/google-cloud/",
+    "title": "Google Cloud services | Saphry",
+    "description": "Google Cloud account and VT Gemini AI account configurations.",
+    "h1": "Google Cloud, for your next build."
+  },
+  {
+    "url": "/providers/ibm/",
+    "title": "IBM Cloud services | Saphry",
+    "description": "Infrastructure selection and cloud account consulting for IBM Cloud.",
+    "h1": "IBM Cloud, for your next build."
+  },
+  {
+    "url": "/providers/digital-ocean/",
+    "title": "DigitalOcean services | Saphry",
+    "description": "Explore listed DigitalOcean account configurations. Provider eligibility and service scope require confirmation.",
+    "h1": "DigitalOcean, for your next build."
+  },
+  {
+    "url": "/providers/hetzner/",
+    "title": "Hetzner services | Saphry",
+    "description": "Explore listed Hetzner account configurations. Provider eligibility and service scope require confirmation.",
+    "h1": "Hetzner, for your next build."
+  },
+  {
+    "url": "/providers/kamatera/",
+    "title": "Kamatera services | Saphry",
+    "description": "Explore listed Kamatera account configurations. Provider eligibility and service scope require confirmation.",
+    "h1": "Kamatera, for your next build."
+  },
+  {
+    "url": "/providers/linode/",
+    "title": "Linode services | Saphry",
+    "description": "Explore listed Linode account configurations. Provider eligibility and service scope require confirmation.",
+    "h1": "Linode, for your next build."
+  },
+  {
+    "url": "/providers/oracle-cloud/",
+    "title": "Oracle Cloud services | Saphry",
+    "description": "Explore listed Oracle Cloud account configurations. Provider eligibility and service scope require confirmation.",
+    "h1": "Oracle Cloud, for your next build."
+  },
+  {
+    "url": "/providers/ovhcloud/",
+    "title": "OVHcloud services | Saphry",
+    "description": "Explore listed OVHcloud account configurations. Provider eligibility and service scope require confirmation.",
+    "h1": "OVHcloud, for your next build."
+  },
+  {
+    "url": "/providers/upcloud/",
+    "title": "UpCloud services | Saphry",
+    "description": "Explore listed UpCloud account configurations. Provider eligibility and service scope require confirmation.",
+    "h1": "UpCloud, for your next build."
+  },
+  {
+    "url": "/providers/heroku/",
+    "title": "Heroku services | Saphry",
+    "description": "Explore listed Heroku account configurations. Provider eligibility and service scope require confirmation.",
+    "h1": "Heroku, for your next build."
+  },
+  {
+    "url": "/providers/vultr/",
+    "title": "Vultr services | Saphry",
+    "description": "Explore listed Vultr account configurations. Provider eligibility and service scope require confirmation.",
+    "h1": "Vultr, for your next build."
+  }
+]

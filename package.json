@@ -8,9 +8,10 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.mjs",
     "format": "prettier --write app components lib tests next.config.ts",
-    "start": "serve out --no-clipboard",
+    "start": "serve out --config ../serve.json --no-clipboard",
     "test:browser": "playwright test",
-    "check:format": "prettier --check app components lib tests next.config.ts playwright.config.ts styles"
+    "check:format": "prettier --check app components lib tests next.config.ts playwright.config.ts styles",
+    "test:seo": "node scripts/audit-seo.mjs"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",

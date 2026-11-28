@@ -20,9 +20,11 @@ import {
 } from "./home-sections";
 import styles from "./home-marketplace.module.css";
 import { Catalog } from "./catalog";
+import { HomeHero } from "./home-hero";
 export function Home() {
   return (
     <>
+      <HomeHero />
       <>
         <section
           className={`marketplace-section ${styles.home}`}
@@ -33,9 +35,9 @@ export function Home() {
             <div className="section-heading">
               <div>
                 <p className="eyebrow">THE PRODUCT COLLECTION</p>
-                <h1 id="marketplace-title">
+                <h2 id="marketplace-title">
                   Your next configuration starts here.
-                </h1>
+                </h2>
                 <p>Choose a platform. Explore the details. Find your fit.</p>
               </div>
               <Link prefetch={false} href="/catalog/" className="text-link">

@@ -1,22 +1,20 @@
+import { seoFor } from "@/lib/seo-keywords";
+import { seoMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { productCategories } from "@/lib/product-categories";
 import { ProviderIcon } from "@/components/shell";
 import { Breadcrumb, PageHeading } from "@/components/commerce";
 
-export const metadata = {
-  title: "Product categories",
-  description:
-    "Browse AWS, Microsoft Azure, Google Cloud, Amazon SES, and other cloud product categories.",
-  alternates: { canonical: "/categories/" },
-};
+export const metadata = seoMetadata("/categories/");
 export default function Page() {
+  const seo = seoFor("/categories/");
   return (
     <div className="wrap page-body">
       <Breadcrumb items={[{ label: "Product categories" }]} />
       <PageHeading
         label="FIND YOUR FOCUS"
-        title="A category for your next build."
-        description="Browse by product platform, then compare configurations and exact catalog prices."
+        title={seo.h1}
+        description={seo.openingParagraph}
       />
       <div className="provider-grid directory-grid">
         {productCategories.map((category) => (

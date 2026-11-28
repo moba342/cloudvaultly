@@ -1,5 +1,7 @@
 "use client";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { seoFor } from "@/lib/seo-keywords";
 import { useState, type FormEvent } from "react";
 import {
   ArrowRight,
@@ -38,24 +40,47 @@ export function Breadcrumb({
 }: {
   items: { label: string; href?: string }[];
 }) {
+  const pathname = usePathname();
+  const origin =
+    process.env.NEXT_PUBLIC_SITE_URL || "https://www.cloudvaultly.com";
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [{ label: "Home", href: "/" }, ...items].map(
+      (item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: item.label,
+        item: new URL(item.href || pathname, origin).href,
+      }),
+    ),
+  };
   return (
-    <nav className="breadcrumbs" aria-label="Breadcrumb">
-      <Link prefetch={false} href="/">
-        Home
-      </Link>
-      {items.map((i, n) => (
-        <span key={n}>
-          <ChevronRight size={12} />
-          {i.href ? (
-            <Link prefetch={false} href={i.href}>
-              {i.label}
-            </Link>
-          ) : (
-            <span aria-current="page">{i.label}</span>
-          )}
-        </span>
-      ))}
-    </nav>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(data).replace(/</g, "\u003c"),
+        }}
+      />
+      <nav className="breadcrumbs" aria-label="Breadcrumb">
+        <Link prefetch={false} href="/">
+          Home
+        </Link>
+        {items.map((i, n) => (
+          <span key={n}>
+            <ChevronRight size={12} />
+            {i.href ? (
+              <Link prefetch={false} href={i.href}>
+                {i.label}
+              </Link>
+            ) : (
+              <span aria-current="page">{i.label}</span>
+            )}
+          </span>
+        ))}
+      </nav>
+    </>
   );
 }
 export function ProductDetail({ product: p }: { product: Product }) {
@@ -243,6 +268,7 @@ export function ProductDetail({ product: p }: { product: Product }) {
   );
 }
 export function Comparison() {
+  const seo = seoFor("/compare/");
   const { compare, toggleCompare } = useStore();
   const chosen = products.filter((p) => compare.includes(p.slug));
   return (
@@ -250,8 +276,8 @@ export function Comparison() {
       <Breadcrumb items={[{ label: "Compare services" }]} />
       <PageHeading
         label="MAKE AN INFORMED CHOICE"
-        title="Compare your cloud options."
-        description="Review up to three services side by side. Choose based on your workload."
+        title={seo.h1}
+        description={seo.openingParagraph}
       />
       {chosen.length === 0 ? (
         <Empty
@@ -641,14 +667,15 @@ export function Checkout() {
   );
 }
 export function Contact() {
+  const seo = seoFor("/contact/");
   const [downloaded, setDownloaded] = useState(false);
   return (
     <div className="wrap page-body">
       <Breadcrumb items={[{ label: "Contact" }]} />
       <PageHeading
         label="LET’S TALK INFRASTRUCTURE"
-        title="A human for your next question."
-        description="Tell us what you’re building, or ask about an existing service."
+        title={seo.h1}
+        description={seo.openingParagraph}
       />
       <div className="contact-layout">
         <form
@@ -785,13 +812,14 @@ export function OrderTracking() {
   );
 }
 export function FAQPage() {
+  const seo = seoFor("/faq/");
   return (
     <div className="wrap page-body">
       <Breadcrumb items={[{ label: "FAQ" }]} />
       <PageHeading
         label="BEFORE YOU COMMIT"
-        title="Questions about cloud services."
-        description="Understand the process, your account, and what to expect before purchasing."
+        title={seo.h1}
+        description={seo.openingParagraph}
       />
       <div className="full-faq">
         {faqs.map(([q, a]) => (

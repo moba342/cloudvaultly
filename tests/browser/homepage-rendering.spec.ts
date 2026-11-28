@@ -13,14 +13,14 @@ for (const width of [1768, 820, 390, 320]) {
     await page.route("**/fonts/**", (route) => route.abort());
     await page.goto(`${baseURL}/`, { waitUntil: "load" });
     const heading = page.getByRole("heading", { level: 1 });
-    await expect(heading).toContainText("Your next configuration starts here.");
+    await expect(heading).toContainText("Premium Cloud Products Marketplace");
     await expect(heading).toBeInViewport();
     await expect(
       page
         .getByRole("banner")
         .getByRole("link", { name: "Saphry home", exact: true }),
     ).toBeVisible();
-    await expect(page.locator(".hero")).toHaveCount(0);
+    await expect(page.getByTestId("homepage-hero")).toBeVisible();
     await expect(page.locator(".product-card")).toHaveCount(20);
     expect(
       await page.evaluate(
@@ -36,11 +36,11 @@ for (const width of [1768, 820, 390, 320]) {
   });
 }
 
-test("product-led homepage remains visible after navigation and under reduced motion", async ({
+test("homepage Hero remains visible after navigation and under reduced motion", async ({
   page,
 }) => {
   await page.goto("/", { waitUntil: "domcontentloaded" });
-  await expect(page.locator("#marketplace-title")).toBeInViewport();
+  await expect(page.locator("#home-hero-title")).toBeInViewport();
   await page
     .getByRole("banner")
     .getByRole("link", { name: "All Products", exact: true })
@@ -50,7 +50,7 @@ test("product-led homepage remains visible after navigation and under reduced mo
     .getByRole("link", { name: "Home", exact: true })
     .click();
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await expect(page.locator("#marketplace-title")).toBeInViewport();
-  await expect(page.locator(".hero")).toHaveCount(0);
+  await expect(page.locator("#home-hero-title")).toBeInViewport();
+  await expect(page.getByTestId("homepage-hero")).toBeVisible();
   await expect(page.locator(".product-card")).toHaveCount(20);
 });

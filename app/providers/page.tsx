@@ -1,19 +1,19 @@
+import { seoFor } from "@/lib/seo-keywords";
+import { seoMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { providers } from "@/lib/catalog";
 import { ProviderIcon } from "@/components/shell";
 import { Breadcrumb, PageHeading } from "@/components/commerce";
-export const metadata = {
-  title: "Cloud providers",
-  alternates: { canonical: "/providers/" },
-};
+export const metadata = seoMetadata("/providers/");
 export default function Page() {
+  const seo = seoFor("/providers/");
   return (
     <div className="wrap page-body">
       <Breadcrumb items={[{ label: "Cloud providers" }]} />
       <PageHeading
         label="A PLATFORM FOR YOUR PROJECT"
-        title="Your preferred cloud. Your next step."
-        description="Find service planning, infrastructure, and consulting across the supported cloud platforms."
+        title={seo.h1}
+        description={seo.openingParagraph}
       />
       <div className="provider-grid directory-grid">
         {providers.map((p) => (

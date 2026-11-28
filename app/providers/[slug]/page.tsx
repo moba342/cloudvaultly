@@ -1,3 +1,5 @@
+import { seoMetadata } from "@/lib/seo";
+import { seoFor } from "@/lib/seo-keywords";
 import { notFound } from "next/navigation";
 import { providers } from "@/lib/catalog";
 import { ProviderIcon } from "@/components/shell";
@@ -13,16 +15,12 @@ export async function generateMetadata({
 }) {
   const { slug } = await params;
   const p = providers.find((p) => p.slug === slug);
-  return {
-    title: p ? `${p.name} services` : "Provider",
-    description: p?.description,
-    openGraph: {
-      title: p ? `${p.name} services` : "Cloud services",
-      description: p?.description,
-      images: ["/share.png"],
-    },
-    alternates: { canonical: `/providers/${slug}/` },
-  };
+  if (!p)
+    return {
+      title: "Provider not found",
+      robots: { index: false, follow: false },
+    };
+  return seoMetadata(`/providers/${slug}/`);
 }
 export default async function Page({
   params,
@@ -32,6 +30,7 @@ export default async function Page({
   const { slug } = await params;
   const p = providers.find((p) => p.slug === slug);
   if (!p) notFound();
+  const seo = seoFor(`/providers/${slug}/`);
   return (
     <div className="wrap page-body">
       <Breadcrumb
@@ -41,8 +40,8 @@ export default async function Page({
         <ProviderIcon id={p.icon} />
         <PageHeading
           label="PROVIDER SERVICES"
-          title={`${p.name}, for your next build.`}
-          description={p.description}
+          title={seo.h1}
+          description={seo.openingParagraph}
         />
       </div>
       <Catalog provider={p.slug} />

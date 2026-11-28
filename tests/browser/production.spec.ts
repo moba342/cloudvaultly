@@ -84,10 +84,10 @@ for (const viewport of viewports) {
     const actual = layoutOnly(await captureVisualContract(page));
     const expected = layoutOnly(baseline[viewport.width]);
     expect(actual[".site-header"]).toEqual(expected[".site-header"]);
-    await expect(page.locator(".hero")).toHaveCount(0);
+    await expect(page.getByTestId("homepage-hero")).toBeVisible();
     await expect(
       page.getByRole("heading", {
-        level: 1,
+        level: 2,
         name: "Your next configuration starts here.",
         exact: true,
       }),
@@ -557,9 +557,7 @@ for (const width of [1440, 1024, 390]) {
       "Microsoft Azure",
     );
     await page.goto("/guides/", { waitUntil: "networkidle" });
-    await expect(page.locator("h1")).toHaveText(
-      "Know your way around the marketplace.",
-    );
+    await expect(page.locator("h1")).toHaveText("Cloud Product Buying Guide");
     await expect(page.locator(".policy-content section")).toHaveCount(3);
   });
 }

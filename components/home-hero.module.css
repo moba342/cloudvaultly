@@ -1,0 +1,236 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding: clamp(64px, 7vw, 104px) 0 0;
+  background: var(--p-bg);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 78% 15%, #ff7e0010, transparent 52%),
+    radial-gradient(ellipse at 100% 70%, #00f0ff08, transparent 48%);
+}
+.inner {
+  position: relative;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border: 1px solid #ff7e0038;
+  border-radius: 999px;
+  color: var(--p-muted);
+  background: #ff7e0006;
+  box-shadow: 0 0 24px #ff7e0008;
+  font-size: 12px;
+}
+.badge > span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--p-accent);
+  box-shadow: 0 0 12px #ff7e0055;
+}
+.title {
+  max-width: 1080px;
+  margin: 28px 0 24px;
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5.1vw, 72px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+.title > span {
+  background: linear-gradient(105deg, #fff5ec, #ffb873 45%, #ff7e00);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.description {
+  max-width: 720px;
+  color: var(--p-muted);
+  font-size: 18px;
+  line-height: 1.75;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+.actions > a {
+  border-radius: 999px;
+  min-height: 50px;
+  padding: 0 24px;
+}
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 28px 0 32px;
+  margin: 52px 0 0;
+  border-top: 1px solid var(--p-border, #2a2d38);
+  border-bottom: 1px solid #2a2d3880;
+}
+.facts > div {
+  padding: 0 28px;
+  border-left: 1px solid #2a2d38;
+}
+.facts > div:first-child {
+  padding-left: 0;
+  border: 0;
+}
+.facts dt {
+  color: var(--p-muted);
+  font-size: 12px;
+}
+.facts dd {
+  margin: 6px 0;
+  color: var(--p-ink);
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.facts p {
+  color: var(--p-muted);
+  font-size: 12px;
+}
+.facts a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  margin: -10px 0;
+}
+.facts a:hover {
+  color: var(--p-accent);
+}
+.ambient {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.ambient i {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--p-accent);
+  opacity: 0.2;
+}
+.ambient i:nth-child(1) {
+  left: 65%;
+  top: 16%;
+}
+.ambient i:nth-child(2) {
+  left: 86%;
+  top: 28%;
+}
+.ambient i:nth-child(3) {
+  left: 94%;
+  top: 58%;
+}
+.ambient i:nth-child(4) {
+  left: 77%;
+  top: 70%;
+}
+.ambient i:nth-child(5) {
+  left: 55%;
+  top: 80%;
+}
+.ambient i:nth-child(6) {
+  left: 43%;
+  top: 8%;
+}
+.ambient i:nth-child(7) {
+  left: 89%;
+  top: 84%;
+}
+.ambient i:nth-child(8) {
+  left: 70%;
+  top: 44%;
+  background: var(--p-infra-accent, #00f0ff);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .badge,
+  .title,
+  .description,
+  .actions {
+    animation: arrive 700ms ease-out;
+  }
+  .badge > span {
+    animation: status 2.2s ease-in-out 2;
+  }
+  .ambient i {
+    animation: drift 4.8s ease-out both;
+  }
+}
+@keyframes arrive {
+  from {
+    transform: translateY(12px);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes drift {
+  from {
+    transform: translateY(28px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 0.2;
+  }
+}
+@keyframes status {
+  50% {
+    box-shadow: 0 0 18px #ff7e0088;
+  }
+}
+@media (max-width: 767px) {
+  .hero {
+    padding-top: 48px;
+  }
+  .title {
+    font-size: clamp(36px, 7.3vw, 52px);
+    margin-top: 24px;
+  }
+  .description {
+    font-size: 16px;
+  }
+  .facts {
+    gap: 24px;
+    grid-template-columns: 1fr;
+    margin-top: 36px;
+  }
+  .facts > div {
+    padding: 0;
+    border: 0;
+  }
+  .facts dd {
+    font-size: 20px;
+  }
+}
+@media (max-width: 420px) {
+  .badge {
+    font-size: 10px;
+    padding: 8px 10px;
+    gap: 7px;
+  }
+  .actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .actions > a {
+    width: 100%;
+  }
+}
