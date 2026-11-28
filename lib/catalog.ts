@@ -57,7 +57,7 @@ export const providers = [
 export const products: Product[] = [
   {
     slug: "cloud-hosting",
-    image: "/assets/products/digital-ocean-accounts.webp",
+    image: "/assets/products/cloud-hosting.webp",
     name: "Cloud hosting",
     provider: "aws",
     category: "Cloud hosting",
@@ -86,7 +86,7 @@ export const products: Product[] = [
   },
   {
     slug: "ibm-cloud-consulting",
-    image: "/assets/products/ibm-cloud-accounts.webp",
+    image: "/assets/products/ibm-cloud-consulting.webp",
     name: "Cloud credit consulting",
     provider: "ibm",
     category: "Setup & consulting",

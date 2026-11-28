@@ -1,0 +1,31 @@
+{
+  "status": "used-as-visual-reference-for-complete-product-image-set",
+  "generator": "Built-in imagegen",
+  "product": "aws-vcpu-accounts",
+  "original": "docs/assets/templates/aws-vcpu-hero-template.png",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "exports": [
+    "/assets/products/templates/aws-vcpu-hero-template-768.webp",
+    "/assets/products/templates/aws-vcpu-hero-template-480.webp",
+    "/assets/products/templates/aws-vcpu-hero-template-320.webp"
+  ],
+  "text": [
+    "Amazon AWS",
+    "Availability unverified",
+    "8\u20131,920 vCPU tiers",
+    "9 configurations",
+    "Free trial option",
+    "USD PRICING \u00b7 COMPARE CONFIGURATIONS"
+  ],
+  "palette": [
+    "#000000",
+    "#1A1C23",
+    "#FF7E00",
+    "#00F0FF"
+  ],
+  "prompt": "Original premium landscape 3:2 product hero inspired by supplied reference: dark rounded graphite panel, platinum hairline border, orange halo, central raised AWS tile, fine orbit lines, three floating feature pills, restrained cyan nodes, factual availability label and bottom USD pricing/configuration bar. Exact catalog-backed text is listed above. No Official, in-stock, verified delivery, warranty or unsupported service claims. Concept mark must be checked against authentic approved SVG before final production export.",
+  "activeStorefrontReplacement": false
+}

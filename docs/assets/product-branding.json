@@ -1,0 +1,172 @@
+{
+  "generator": "Built-in imagegen",
+  "style": "Orange Orbit configuration hero",
+  "palette": [
+    "#000000",
+    "#1A1C23",
+    "#FF7E00",
+    "#00F0FF"
+  ],
+  "products": [
+    {
+      "slug": "aws-vcpu-accounts",
+      "provider": "aws",
+      "image": "/assets/products/aws-vcpu-accounts.webp",
+      "original": "docs/assets/product-heroes/aws-vcpu-accounts.png",
+      "branding": "retained-authentic-svg-overlay",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "cloud-hosting",
+      "provider": "aws",
+      "image": "/assets/products/cloud-hosting.webp",
+      "original": "docs/assets/product-heroes/cloud-hosting.png",
+      "branding": "retained-authentic-svg-overlay",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "aws-credit-accounts",
+      "provider": "aws",
+      "image": "/assets/products/aws-credit-accounts.webp",
+      "original": "docs/assets/product-heroes/aws-credit-accounts.png",
+      "branding": "retained-authentic-svg-overlay",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "aws-bedrock-ai-accounts",
+      "provider": "aws",
+      "image": "/assets/products/aws-bedrock-ai-accounts.webp",
+      "original": "docs/assets/product-heroes/aws-bedrock-ai-accounts.png",
+      "branding": "retained-authentic-svg-overlay",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "azure-accounts",
+      "provider": "azure",
+      "image": "/assets/products/azure-accounts.webp",
+      "original": "docs/assets/product-heroes/azure-accounts.png",
+      "branding": "retained-authentic-svg-overlay",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "ibm-cloud-consulting",
+      "provider": "ibm",
+      "image": "/assets/products/ibm-cloud-consulting.webp",
+      "original": "docs/assets/product-heroes/ibm-cloud-consulting.png",
+      "branding": "retained-authentic-svg-overlay",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "azure-gpt-ai-accounts",
+      "provider": "azure",
+      "image": "/assets/products/azure-gpt-ai-accounts.webp",
+      "original": "docs/assets/product-heroes/azure-gpt-ai-accounts.png",
+      "branding": "retained-authentic-svg-overlay",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "digital-ocean-accounts",
+      "provider": "digital-ocean",
+      "image": "/assets/products/digital-ocean-accounts.webp",
+      "original": "docs/assets/product-heroes/digital-ocean-accounts.png",
+      "branding": "plain-platform-name-no-fabricated-trademark",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "google-cloud-accounts",
+      "provider": "google-cloud",
+      "image": "/assets/products/google-cloud-accounts.webp",
+      "original": "docs/assets/product-heroes/google-cloud-accounts.png",
+      "branding": "retained-authentic-svg-overlay",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "gcp-gemini-ai-accounts",
+      "provider": "google-cloud",
+      "image": "/assets/products/gcp-gemini-ai-accounts.webp",
+      "original": "docs/assets/product-heroes/gcp-gemini-ai-accounts.png",
+      "branding": "retained-authentic-svg-overlay",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "kamatera-accounts",
+      "provider": "kamatera",
+      "image": "/assets/products/kamatera-accounts.webp",
+      "original": "docs/assets/product-heroes/kamatera-accounts.png",
+      "branding": "plain-platform-name-no-fabricated-trademark",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "hetzner-accounts",
+      "provider": "hetzner",
+      "image": "/assets/products/hetzner-accounts.webp",
+      "original": "docs/assets/product-heroes/hetzner-accounts.png",
+      "branding": "plain-platform-name-no-fabricated-trademark",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "linode-accounts",
+      "provider": "linode",
+      "image": "/assets/products/linode-accounts.webp",
+      "original": "docs/assets/product-heroes/linode-accounts.png",
+      "branding": "plain-platform-name-no-fabricated-trademark",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "oracle-cloud-accounts",
+      "provider": "oracle-cloud",
+      "image": "/assets/products/oracle-cloud-accounts.webp",
+      "original": "docs/assets/product-heroes/oracle-cloud-accounts.png",
+      "branding": "plain-platform-name-no-fabricated-trademark",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "ovhcloud-accounts",
+      "provider": "ovhcloud",
+      "image": "/assets/products/ovhcloud-accounts.webp",
+      "original": "docs/assets/product-heroes/ovhcloud-accounts.png",
+      "branding": "plain-platform-name-no-fabricated-trademark",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "upcloud-accounts",
+      "provider": "upcloud",
+      "image": "/assets/products/upcloud-accounts.webp",
+      "original": "docs/assets/product-heroes/upcloud-accounts.png",
+      "branding": "plain-platform-name-no-fabricated-trademark",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "ibm-cloud-accounts",
+      "provider": "ibm",
+      "image": "/assets/products/ibm-cloud-accounts.webp",
+      "original": "docs/assets/product-heroes/ibm-cloud-accounts.png",
+      "branding": "retained-authentic-svg-overlay",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "amazon-ses-accounts",
+      "provider": "aws",
+      "image": "/assets/products/amazon-ses-accounts.webp",
+      "original": "docs/assets/product-heroes/amazon-ses-accounts.png",
+      "branding": "plain-platform-name-no-fabricated-trademark",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "heroku-cloud-accounts",
+      "provider": "heroku",
+      "image": "/assets/products/heroku-cloud-accounts.webp",
+      "original": "docs/assets/product-heroes/heroku-cloud-accounts.png",
+      "branding": "plain-platform-name-no-fabricated-trademark",
+      "newlyGenerated": true
+    },
+    {
+      "slug": "vultr-cloud-accounts",
+      "provider": "vultr",
+      "image": "/assets/products/vultr-cloud-accounts.webp",
+      "original": "docs/assets/product-heroes/vultr-cloud-accounts.png",
+      "branding": "plain-platform-name-no-fabricated-trademark",
+      "newlyGenerated": true
+    }
+  ]
+}

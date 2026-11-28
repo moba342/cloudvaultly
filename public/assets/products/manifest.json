@@ -1,96 +1,227 @@
 {
   "generator": "Built-in imagegen",
-  "style": "Temporal Resonance Array: graphite, orange, cyan",
+  "style": "Orange Orbit configuration hero",
   "assets": [
     {
       "file": "aws-vcpu-accounts.webp",
       "product": "aws-vcpu-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Create a landscape 3:2 editorial technology illustration of a modular graphite compute tower with nine neatly stacked capacity trays, fine copper-orange circuit connections and tiny icy cyan status lights, representing scalable AWS vCPU account configurations. Pure near-black background #000000, graphite #1A1C23, platinum edges, restrained #FF7E00 and #00F0FF accents. Sophisticated precise isometric perspective, soft studio lighting, excellent negative space around centered hardware, crisp readable silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork; no provider trademark."
+      "features": [
+        "8–1,920 vCPU tiers",
+        "9 configurations",
+        "Free trial option"
+      ],
+      "prompt": "First selected AWS template: rounded graphite panel, orange ambient halo, central AWS tile, orbital rings, three catalog-backed floating pills, factual availability label and USD pricing information strip.",
+      "branding": "retained-authentic-svg-overlay"
     },
     {
-      "file": "azure-accounts.webp",
-      "product": "azure-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A precise graphite architectural cloud portal with two stacked compute platforms and a cyan edge-lit center; account setup."
+      "file": "cloud-hosting.webp",
+      "product": "cloud-hosting",
+      "features": [
+        "Website hosting",
+        "Application hosting",
+        "Scope-based quote"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Amazon AWS / cloud-hosting. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Amazon AWS\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Amazon AWS\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Website hosting\", \"Application hosting\", \"Scope-based quote\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "retained-authentic-svg-overlay"
     },
     {
       "file": "aws-credit-accounts.webp",
       "product": "aws-credit-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A graphite cloud-shaped vault with four floating translucent credit tiles, small orange inlays, cyan circuitry; cloud credit planning."
+      "features": [
+        "5K–100K credit tiers",
+        "4 configurations",
+        "USD pricing"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Amazon AWS / aws-credit-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Amazon AWS\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Amazon AWS\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"5K–100K credit tiers\", \"4 configurations\", \"USD pricing\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "retained-authentic-svg-overlay"
     },
     {
       "file": "aws-bedrock-ai-accounts.webp",
       "product": "aws-bedrock-ai-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A central inference processor surrounded by layered model modules connected with flowing orange data paths and cyan pin lights; AI API capacity."
+      "features": [
+        "Bedrock options",
+        "9 configurations",
+        "Listed RPM tiers"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Amazon AWS / aws-bedrock-ai-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Amazon AWS\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Amazon AWS\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Bedrock options\", \"9 configurations\", \"Listed RPM tiers\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "retained-authentic-svg-overlay"
+    },
+    {
+      "file": "azure-accounts.webp",
+      "product": "azure-accounts",
+      "features": [
+        "Trial & paid options",
+        "4 configurations",
+        "Credit options"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Microsoft Azure / azure-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Microsoft Azure\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Microsoft Azure\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Trial & paid options\", \"4 configurations\", \"Credit options\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "retained-authentic-svg-overlay"
+    },
+    {
+      "file": "ibm-cloud-consulting.webp",
+      "product": "ibm-cloud-consulting",
+      "features": [
+        "Program eligibility",
+        "Cloud cost planning",
+        "Scope-based quote"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for IBM Cloud / ibm-cloud-consulting. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"IBM Cloud\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"IBM Cloud\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Program eligibility\", \"Cloud cost planning\", \"Scope-based quote\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "retained-authentic-svg-overlay"
     },
     {
       "file": "azure-gpt-ai-accounts.webp",
       "product": "azure-gpt-ai-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: Four stepped graphite inference platforms connected to an elegant luminous cyan neural lattice with small orange connection nodes; AI quotas and credit configurations."
-    },
-    {
-      "file": "gcp-gemini-ai-accounts.webp",
-      "product": "gcp-gemini-ai-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: Two intertwined graphite orbital processors with delicate cyan neural threads and orange input-output nodes, representing Gemini inference configurations."
+      "features": [
+        "GPT-labelled options",
+        "5K–100K credit tiers",
+        "4 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Microsoft Azure / azure-gpt-ai-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Microsoft Azure\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Microsoft Azure\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"GPT-labelled options\", \"5K–100K credit tiers\", \"4 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "retained-authentic-svg-overlay"
     },
     {
       "file": "digital-ocean-accounts.webp",
       "product": "digital-ocean-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A sculptural cluster of graphite droplet-shaped virtual compute pods on a circular floating platform; cyan seams and orange links."
+      "features": [
+        "3–500 Droplet tiers",
+        "4 configurations",
+        "Trial options"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for DigitalOcean / digital-ocean-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"DigitalOcean\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"DigitalOcean\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"3–500 Droplet tiers\", \"4 configurations\", \"Trial options\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "plain-platform-name-no-fabricated-trademark"
     },
     {
       "file": "google-cloud-accounts.webp",
       "product": "google-cloud-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A small architectural cloud assembled from graphite cubes above a credit-card-shaped glass tile and orange circuit tracks."
+      "features": [
+        "Trial & paid options",
+        "300–25K credit tiers",
+        "6 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Google Cloud / google-cloud-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Google Cloud\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Google Cloud\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Trial & paid options\", \"300–25K credit tiers\", \"6 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "retained-authentic-svg-overlay"
     },
     {
-      "file": "hetzner-accounts.webp",
-      "product": "hetzner-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A disciplined rack of compact graphite dedicated servers with crisp orange ventilation slots and cyan status lamps."
+      "file": "gcp-gemini-ai-accounts.webp",
+      "product": "gcp-gemini-ai-accounts",
+      "features": [
+        "Gemini-labelled options",
+        "2K–25K credit tiers",
+        "4 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Google Cloud / gcp-gemini-ai-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Google Cloud\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Google Cloud\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Gemini-labelled options\", \"2K–25K credit tiers\", \"4 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "retained-authentic-svg-overlay"
     },
     {
       "file": "kamatera-accounts.webp",
       "product": "kamatera-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: Two elevated graphite compute platforms linked by an illuminated network bridge with an elegant open gateway port motif."
+      "features": [
+        "Free trial option",
+        "Port 25 option",
+        "2 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Kamatera / kamatera-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Kamatera\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Kamatera\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Free trial option\", \"Port 25 option\", \"2 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "plain-platform-name-no-fabricated-trademark"
+    },
+    {
+      "file": "hetzner-accounts.webp",
+      "product": "hetzner-accounts",
+      "features": [
+        "Free trial option",
+        "50-server option",
+        "2 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Hetzner / hetzner-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Hetzner\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Hetzner\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Free trial option\", \"50-server option\", \"2 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "plain-platform-name-no-fabricated-trademark"
     },
     {
       "file": "linode-accounts.webp",
       "product": "linode-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A graphite server hub with a branching grid of small floating IP endpoint cubes, cyan links and orange route markers."
+      "features": [
+        "10 & 50 IP options",
+        "Port 25 options",
+        "3 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Linode / linode-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Linode\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Linode\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"10 & 50 IP options\", \"Port 25 options\", \"3 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "plain-platform-name-no-fabricated-trademark"
     },
     {
       "file": "oracle-cloud-accounts.webp",
       "product": "oracle-cloud-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A circular graphite cloud gateway surrounding a floating compute tile and two fine concentric cyan circuit rings with orange contacts."
-    },
-    {
-      "file": "amazon-ses-accounts.webp",
-      "product": "amazon-ses-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: Three graphite message envelopes transformed into precise sculptural modules radiating from a central mail relay hub along cyan pathways and orange route nodes."
+      "features": [
+        "Free trial option",
+        "Pay as you go",
+        "2 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Oracle Cloud / oracle-cloud-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Oracle Cloud\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Oracle Cloud\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Free trial option\", \"Pay as you go\", \"2 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "plain-platform-name-no-fabricated-trademark"
     },
     {
       "file": "ovhcloud-accounts.webp",
       "product": "ovhcloud-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A pair of robust graphite server towers on a stepped industrial platform, orange cooling fins and cyan network connections."
+      "features": [
+        "34 vCPU options",
+        "Trial & paid options",
+        "2 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for OVHcloud / ovhcloud-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"OVHcloud\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"OVHcloud\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"34 vCPU options\", \"Trial & paid options\", \"2 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "plain-platform-name-no-fabricated-trademark"
     },
     {
       "file": "upcloud-accounts.webp",
       "product": "upcloud-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A floating graphite cloud platform elevated above three thin stacked infrastructure layers, upward cyan routes and small orange contact points."
-    },
-    {
-      "file": "heroku-cloud-accounts.webp",
-      "product": "heroku-cloud-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A sculptural graphite application container platform, three upright modular deployment blocks and a single orange pipeline with cyan status nodes."
+      "features": [
+        "Free trial option",
+        "Paid account option",
+        "2 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for UpCloud / upcloud-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"UpCloud\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"UpCloud\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Free trial option\", \"Paid account option\", \"2 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "plain-platform-name-no-fabricated-trademark"
     },
     {
       "file": "ibm-cloud-accounts.webp",
       "product": "ibm-cloud-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: An ordered lattice of graphite enterprise compute cubes linked by fine cyan cross-connections, anchored by a warm orange central core."
+      "features": [
+        "Trial & paid options",
+        "Port 25 option",
+        "3 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for IBM Cloud / ibm-cloud-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"IBM Cloud\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"IBM Cloud\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Trial & paid options\", \"Port 25 option\", \"3 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "retained-authentic-svg-overlay"
+    },
+    {
+      "file": "amazon-ses-accounts.webp",
+      "product": "amazon-ses-accounts",
+      "features": [
+        "50K–100K daily tiers",
+        "3-region option",
+        "3 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Amazon SES / amazon-ses-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Amazon SES\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Amazon SES\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"50K–100K daily tiers\", \"3-region option\", \"3 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "plain-platform-name-no-fabricated-trademark"
+    },
+    {
+      "file": "heroku-cloud-accounts.webp",
+      "product": "heroku-cloud-accounts",
+      "features": [
+        "Free trial option",
+        "Port 25 options",
+        "2 configurations"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Heroku / heroku-cloud-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Heroku\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Heroku\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"Free trial option\", \"Port 25 options\", \"2 configurations\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "plain-platform-name-no-fabricated-trademark"
     },
     {
       "file": "vultr-cloud-accounts.webp",
       "product": "vultr-cloud-accounts",
-      "prompt": "Use case: stylized-concept. Asset type: premium cloud marketplace product illustration. Landscape 3:2, centered isometric sculptural technology illustration, near-black #000000 background, graphite #1A1C23 materials, platinum edges, restrained orange #FF7E00 circuit accents and cyan #00F0FF status lights. Sophisticated soft studio lighting, generous negative space, crisp silhouette at small card sizes. No text, letters, logos, numbers, people, watermark, borders or interface. Original artwork. Subject: A compact angular graphite cloud compute cluster above three floating glass credit tiles, orange circuit inlays and cyan edge lighting."
+      "features": [
+        "95–250 credit tiers",
+        "3 configurations",
+        "USD pricing"
+      ],
+      "prompt": "Use case: ads-marketing. Create ONE original premium product hero image, landscape 3:2 high resolution, for Vultr / vultr-cloud-accounts. The provided AWS sample is a visual-system reference: maintain the same rounded dark graphite panel, fine platinum border, orange ambient halo, raised central rounded-square platform tile, delicate orbital rings with tiny cyan nodes, top-left provider badge, top-right neutral availability badge, three clean floating feature pills, and bottom information bar. Change orbital geometry and ambient light placement subtly for a distinct composition; keep the same coherent proportions and premium style. Background #000000, graphite #1A1C23, orange #FF7E00, tiny #00F0FF accents and platinum type. No blue/purple, no server towers or clutter. Center tile: use the exact plain text \"Vultr\" in refined white sans-serif as a readable platform-name identity, not an invented emblem and not the AWS mark from the reference. Top-left text \"Vultr\". Top-right text \"Availability unverified\". Three feature pills, exact text: \"95–250 credit tiers\", \"3 configurations\", \"USD pricing\". Bottom exact text \"USD PRICING  ·  COMPARE CONFIGURATIONS\". Text must be crisp, spelled correctly and legible, clean luxury enterprise UI finish. Features are supplied catalog labels, not verified entitlements. Do not add stock, verified delivery, fast delivery, warranty, partner, Official, guaranteed access or secure-access claims. Do not add other words, product prices or fabricated logos. This is an illustration asset, not an entire webpage screenshot. Keep all text inside safe margins.",
+      "branding": "plain-platform-name-no-fabricated-trademark"
     }
-  ]
+  ],
+  "availability": "Unverified; source labels are not entitlements or stock guarantees."
 }

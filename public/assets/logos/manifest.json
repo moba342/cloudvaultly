@@ -1,0 +1,133 @@
+{
+  "note": "Existing authentic artwork is retained, not a claim of permission, partnership or endorsement. Unresolved providers use plain text, never fabricated logos.",
+  "providers": [
+    {
+      "id": "aws",
+      "name": "Amazon AWS",
+      "asset": "/assets/logos/aws.svg",
+      "status": "existing-authentic-artwork-retained",
+      "source": "public/icons/icons-credits.json",
+      "endorsement": false
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure",
+      "asset": "/assets/logos/azure.svg",
+      "status": "existing-authentic-artwork-retained",
+      "source": "public/icons/icons-credits.json",
+      "endorsement": false
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "asset": "/assets/logos/google-cloud.svg",
+      "status": "existing-authentic-artwork-retained",
+      "source": "public/icons/icons-credits.json",
+      "endorsement": false
+    },
+    {
+      "id": "ibm",
+      "name": "IBM Cloud",
+      "asset": "/assets/logos/ibm.svg",
+      "status": "existing-authentic-artwork-retained",
+      "source": "public/icons/icons-credits.json",
+      "endorsement": false
+    },
+    {
+      "id": "digital-ocean",
+      "name": "DigitalOcean",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    },
+    {
+      "id": "hetzner",
+      "name": "Hetzner",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    },
+    {
+      "id": "kamatera",
+      "name": "Kamatera",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    },
+    {
+      "id": "linode",
+      "name": "Linode",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    },
+    {
+      "id": "oracle-cloud",
+      "name": "Oracle Cloud",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    },
+    {
+      "id": "ovhcloud",
+      "name": "OVHcloud",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    },
+    {
+      "id": "amazon-ses",
+      "name": "Amazon SES",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    },
+    {
+      "id": "upcloud",
+      "name": "UpCloud",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    },
+    {
+      "id": "heroku",
+      "name": "Heroku",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    },
+    {
+      "id": "vultr",
+      "name": "Vultr",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    },
+    {
+      "id": "alibaba-cloud",
+      "name": "Alibaba Cloud",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    },
+    {
+      "id": "atlantic-cloud",
+      "name": "Atlantic Cloud",
+      "asset": null,
+      "status": "text-reference-only-pending-cleared-asset",
+      "source": null,
+      "endorsement": false
+    }
+  ]
+}
