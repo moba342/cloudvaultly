@@ -1,3 +1,4 @@
+import { chainerRequested, chainerConfig } from "@/lib/payments/chainerpay";
 import { configuredWallets, directQuote } from "@/lib/direct-payments.mjs";
 import { products } from "@/lib/catalog";
 import { placeOrder, publicOrder, privateOrders } from "@/lib/orders/core";
@@ -17,6 +18,8 @@ export const dynamic = "force-dynamic";
 export async function POST(request: Request) {
   try {
     const input = await readBody(request);
+    const gateway = chainerRequested();
+    if (gateway) chainerConfig();
     const key = request.headers.get("idempotency-key") || "";
     const code = accessCode(key);
     const network =
@@ -34,13 +37,17 @@ export async function POST(request: Request) {
       accessCode: code,
       eligibility,
       rateKey: rateKey(request),
-      paymentQuote: (total) => directQuote(total, network || ""),
+      ...(gateway
+        ? { paymentIntent: "chainerpay-test" as const }
+        : {
+            paymentQuote: (total: number) => directQuote(total, network || ""),
+          }),
     });
     return Response.json(
       {
         order: publicOrder(order),
         recoveryCode: code,
-        paymentAvailable: configuredWallets().length > 0,
+        paymentAvailable: gateway || configuredWallets().length > 0,
       },
       {
         status: 201,

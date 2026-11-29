@@ -28,6 +28,24 @@ export type Order = {
   expiresAt: string;
   status: "pending-payment" | "confirmed" | "cancelled";
   paymentStatus: "unpaid" | "paid" | "failed" | "refunded";
+  paymentIntent?: "chainerpay-test";
+  chainerPayment?: {
+    mode: "test" | "live";
+    network: "bep20_usdt" | "trc20_usdt";
+    recipient: string;
+    creationTimestamp: number;
+    requestBody: string;
+    creation: "creating" | "ready" | "uncertain";
+    invoiceId?: string;
+    storeId?: number;
+    checkoutUrl?: string;
+    expectedAmount?: string;
+    providerStatus?: string;
+    verifiedAt?: string;
+    reference?: string;
+    receivedAmount?: string;
+    eventId?: string;
+  };
   payment?: SandboxPayment;
   manualPayment?: DirectQuote;
   manualVerification?: {
@@ -195,6 +213,7 @@ export async function placeOrder(options: {
   rateKey: string;
   now?: number;
   paymentQuote?: (totalCents: number) => DirectQuote | null;
+  paymentIntent?: "chainerpay-test";
 }) {
   const now = options.now ?? Date.now();
   if (!/^[0-9a-f-]{36}$/i.test(options.key))
@@ -206,6 +225,9 @@ export async function placeOrder(options: {
   const requestHash = digest(
     JSON.stringify({
       ...validated,
+      ...(options.paymentIntent
+        ? { paymentIntent: options.paymentIntent }
+        : {}),
       ...(manualPayment ? { manualPayment } : {}),
     }),
   );
@@ -266,6 +288,9 @@ export async function placeOrder(options: {
     }
     const order: Order = {
       ...validated,
+      ...(options.paymentIntent
+        ? { paymentIntent: options.paymentIntent }
+        : {}),
       id: `CV-${randomBytes(12).toString("hex").toUpperCase()}`,
       createdAt: new Date(now).toISOString(),
       expiresAt: new Date(now + 86400000).toISOString(),
@@ -299,6 +324,18 @@ export function publicOrder(order: Order, now = Date.now()) {
             ? "expired"
             : "pending-payment",
     paymentStatus: order.paymentStatus,
+    paymentIntent: order.paymentIntent,
+    chainerPayment: order.chainerPayment
+      ? {
+          mode: order.chainerPayment.mode,
+          creation: order.chainerPayment.creation,
+          checkoutUrl: order.chainerPayment.checkoutUrl,
+          invoiceId: order.chainerPayment.invoiceId,
+          providerStatus: order.chainerPayment.providerStatus,
+          verifiedAt: order.chainerPayment.verifiedAt,
+          reference: order.chainerPayment.reference,
+        }
+      : undefined,
     manualPayment: order.manualPayment,
     manualVerification: order.manualVerification
       ? {
@@ -377,6 +414,11 @@ export function holdsReservation(order: Order, now = Date.now()) {
     )
   )
     return false;
+  // Keep active or ambiguous gateway reservations until verified terminal reconciliation.
+  if (order.chainerPayment)
+    return !["expired", "unavailable"].includes(
+      order.chainerPayment.providerStatus || "",
+    );
   if (order.payment) return true;
   return Date.parse(order.expiresAt) > now;
 }

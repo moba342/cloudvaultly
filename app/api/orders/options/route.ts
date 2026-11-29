@@ -1,3 +1,4 @@
+import { chainerRequested, chainerReady } from "@/lib/payments/chainerpay";
 import { configuredWallets } from "@/lib/direct-payments.mjs";
 import { products } from "@/lib/catalog";
 import {
@@ -23,6 +24,7 @@ export async function GET() {
       /* Closed until durable store is reachable. */
     }
   }
+  if (chainerRequested() && !chainerReady()) ready = false;
   const inventory = Object.fromEntries(
     products.flatMap((product) =>
       product.variations.map((variation) => {
@@ -54,7 +56,7 @@ export async function GET() {
       ready,
       eligible,
       inventory,
-      paymentMode: "direct-wallet",
+      paymentMode: chainerRequested() ? "chainerpay-test" : "direct-wallet",
       wallets: configuredWallets(),
     },
     { headers: responseHeaders },

@@ -50,6 +50,12 @@ export async function POST(request: Request) {
       if (!order) throw new OrderError(404, "Order not found.");
       if (
         order.stockCommittedAt ||
+        Boolean(
+          order.chainerPayment &&
+          !["expired", "unavailable"].includes(
+            order.chainerPayment.providerStatus || "",
+          ),
+        ) ||
         !["unpaid", "failed"].includes(order.paymentStatus) ||
         (order.payment &&
           !(

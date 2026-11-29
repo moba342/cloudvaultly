@@ -97,18 +97,21 @@ test("private order refresh reflects merchant-reviewed payment without a public 
     page.getByRole("region", { name: "Your private orders" }),
   ).toContainText("Payment verified by merchant");
 });
-test("direct checkout has no payment processor client or webhook endpoint", async ({
+test("legacy callback is removed and unauthenticated paid claims cannot create an invoice", async ({
   request,
 }) => {
-  for (const path of [
-    "/api/payments/nowpayments/ipn/",
+  const removed = await request.post("/api/payments/nowpayments/ipn/", {
+    data: { payment_status: "finished" },
+  });
+  expect([404, 405]).toContain(removed.status());
+  const protectedPayment = await request.post(
     "/api/orders/" + id + "/payment/",
-  ]) {
-    const response = await request.post(path, {
+    {
+      headers: { Origin: "http://127.0.0.1:4178" },
       data: { payment_status: "finished" },
-    });
-    expect([404, 405]).toContain(response.status());
-  }
+    },
+  );
+  expect(protectedPayment.status()).toBe(404);
 });
 test("an expired order does not expose active payment instructions", async ({
   page,

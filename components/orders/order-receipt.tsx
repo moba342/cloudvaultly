@@ -24,9 +24,45 @@ export function OrderReceipt({
   useEffect(() => setCurrent(order), [order]);
   useEffect(() => title.current?.focus({ preventScroll: true }), [order.id]);
   const quote = current.manualPayment;
-  const historicalSandbox = current.payment?.mode === "sandbox";
+  const chainerTest = current.paymentIntent === "chainerpay-test";
+  const historicalSandbox = current.payment?.mode === "sandbox" || chainerTest;
   const confirmed =
     current.status === "confirmed" && current.paymentStatus === "paid";
+  async function payWithChainer() {
+    setBusy(true);
+    setFailure("");
+    try {
+      const response = await fetch(
+        `/api/orders/${encodeURIComponent(current.id)}/payment/`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: "{}",
+        },
+      );
+      const data = await response.json();
+      if (!response.ok || data.order?.id !== current.id)
+        throw new Error(
+          data.error || "Test checkout is temporarily unavailable.",
+        );
+      setCurrent(data.order);
+      const url = data.order.chainerPayment?.checkoutUrl;
+      if (
+        typeof url !== "string" ||
+        !/^https:\/\/chainerpay\.com\/pay\/inv_[a-zA-Z0-9]+$/.test(url)
+      )
+        throw new Error("Test checkout is not ready. Retry this order.");
+      window.location.assign(url);
+    } catch (error) {
+      setFailure(
+        error instanceof Error
+          ? error.message
+          : "Test checkout is unavailable.",
+      );
+    } finally {
+      setBusy(false);
+    }
+  }
   async function refresh() {
     setBusy(true);
     setFailure("");
@@ -56,7 +92,9 @@ export function OrderReceipt({
       <h2 id="saved-order-title" ref={title} tabIndex={-1}>
         {confirmed
           ? historicalSandbox
-            ? "Historical sandbox order confirmed"
+            ? chainerTest
+              ? "Test order confirmed"
+              : "Historical sandbox order confirmed"
             : "Order confirmed"
           : current.paymentStatus === "refunded"
             ? "Payment refunded"
@@ -69,7 +107,9 @@ export function OrderReceipt({
       <p>
         {confirmed
           ? historicalSandbox
-            ? "This is a historical sandbox record, not a live payment."
+            ? chainerTest
+              ? "ChainerPay verified this test payment. No real funds were received; do not fulfill this test order."
+              : "This is a historical sandbox record, not a live payment."
             : "The merchant has recorded payment verification for this order."
           : "Your order was saved. Payment is pending verification."}
       </p>
@@ -95,7 +135,9 @@ export function OrderReceipt({
           <dd>
             {current.paymentStatus === "paid"
               ? historicalSandbox
-                ? "Historical sandbox payment"
+                ? chainerTest
+                  ? "ChainerPay test payment verified"
+                  : "Historical sandbox payment"
                 : "Payment verified by merchant"
               : current.paymentStatus === "failed"
                 ? "Failed"
@@ -122,7 +164,25 @@ export function OrderReceipt({
           </li>
         ))}
       </ul>
-      {quote && current.status === "pending-payment" ? (
+      {chainerTest && current.status === "pending-payment" ? (
+        <section className={styles.draft} aria-label="ChainerPay test checkout">
+          <div>
+            <h3>USDT BEP-20 · Test mode</h3>
+            <p>
+              No real funds. ChainerPay confirms the test payment server-side;
+              returning here does not confirm payment.
+            </p>
+            <button
+              type="button"
+              className="btn primary"
+              disabled={busy}
+              onClick={payWithChainer}
+            >
+              Continue to ChainerPay test checkout
+            </button>
+          </div>
+        </section>
+      ) : quote && current.status === "pending-payment" ? (
         <section
           className={styles.draft}
           aria-label="Direct USDT payment instructions"

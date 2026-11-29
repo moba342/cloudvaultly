@@ -536,14 +536,26 @@ export function Checkout() {
                 <Wallet size={22} aria-hidden="true" />
                 <div>
                   <h2 id="checkout-payment-title">Payment method</h2>
-                  <p>Direct USDT wallet transfer.</p>
+                  <p>
+                    {ordering.paymentMode === "chainerpay-test"
+                      ? "ChainerPay test checkout — no real funds."
+                      : "Direct USDT wallet transfer."}
+                  </p>
                 </div>
                 <span>02</span>
               </div>
-              <PaymentMethod
-                selected={paymentNetwork}
-                onSelect={setPaymentNetwork}
-              />
+              {ordering.paymentMode === "chainerpay-test" ? (
+                <p>
+                  USDT · BNB Smart Chain (BEP-20). After saving your test order,
+                  continue to ChainerPay. Test confirmation does not authorize
+                  delivery.
+                </p>
+              ) : (
+                <PaymentMethod
+                  selected={paymentNetwork}
+                  onSelect={setPaymentNetwork}
+                />
+              )}
             </section>
             <section className={styles.terms}>
               <CheckoutDisclosures />
