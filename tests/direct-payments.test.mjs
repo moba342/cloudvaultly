@@ -267,7 +267,7 @@ test("failed Telegram delivery retries durably without changing Paid or stock; r
     (await f.repository.read()).state.orders[0].paidNotification.deliveredAt,
   );
 });
-test("missing credentials, non-private destinations and unpaid orders never send; expired claims recover", async () => {
+test("missing credentials, malformed destinations and unpaid orders never send; expired claims recover", async () => {
   const f = await fixture();
   let calls = 0;
   const send = async () => {
@@ -279,7 +279,7 @@ test("missing credentials, non-private destinations and unpaid orders never send
   await deliverPaidNotifications(f.repository, {}, send);
   await deliverPaidNotifications(
     f.repository,
-    { ...telegram, chatId: "-123" },
+    { ...telegram, chatId: "invalid-chat" },
     send,
   );
   assert.equal(calls, 0);
@@ -325,4 +325,79 @@ test("network exceptions are retried without leaking errors or downgrading Paid"
     ).delivered,
     1,
   );
+});
+
+test("owner-selected public channel receives one alert without customer data", async () => {
+  const f = await fixture();
+  await recordManualPayment(f.repository, f.order.id, proof, () => 2);
+  let calls = 0;
+  const send = async (_url, request) => {
+    calls++;
+    const payload = JSON.parse(request.body);
+    assert.equal(payload.chat_id, "@cloudvaultly");
+    assert.ok(!payload.text.includes("buyer@example"));
+    return Response.json({
+      ok: true,
+      result: {
+        message_id: 55,
+        chat: { id: -100123, type: "channel", username: "cloudvaultly" },
+      },
+    });
+  };
+  const settings = { ...telegram, chatId: "@cloudvaultly" };
+  assert.equal(
+    (await deliverPaidNotifications(f.repository, settings, send)).delivered,
+    1,
+  );
+  await deliverPaidNotifications(f.repository, settings, send);
+  assert.equal(calls, 1);
+});
+test("numeric groups are supported; wrong destination acknowledgments remain queued without changing Paid", async () => {
+  for (const chatId of ["-100123", "@cloudvaultly"]) {
+    const f = await fixture();
+    await recordManualPayment(f.repository, f.order.id, proof, () => 2);
+    const settings = { ...telegram, chatId };
+    let now = Date.now() + 1;
+    const wrong = async () =>
+      Response.json({
+        ok: true,
+        result: {
+          message_id: 1,
+          chat: { id: -100999, type: "channel", username: "wrongchannel" },
+        },
+      });
+    assert.equal(
+      (await deliverPaidNotifications(f.repository, settings, wrong, () => now))
+        .deferred,
+      1,
+    );
+    assert.equal(
+      (await f.repository.read()).state.orders[0].paymentStatus,
+      "paid",
+    );
+    now += 30001;
+    const correct = async () =>
+      Response.json({
+        ok: true,
+        result: {
+          message_id: 2,
+          chat: {
+            id: -100123,
+            type: chatId.startsWith("@") ? "channel" : "supergroup",
+            username: "cloudvaultly",
+          },
+        },
+      });
+    assert.equal(
+      (
+        await deliverPaidNotifications(
+          f.repository,
+          settings,
+          correct,
+          () => now,
+        )
+      ).delivered,
+      1,
+    );
+  }
 });

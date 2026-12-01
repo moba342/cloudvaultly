@@ -56,7 +56,11 @@ export async function GET() {
       ready,
       eligible,
       inventory,
-      paymentMode: chainerRequested() ? "chainerpay-test" : "direct-wallet",
+      paymentMode: chainerRequested()
+        ? process.env.CHAINERPAY_MODE === "live"
+          ? "chainerpay-live"
+          : "chainerpay-test"
+        : "direct-wallet",
       wallets: configuredWallets(),
     },
     { headers: responseHeaders },

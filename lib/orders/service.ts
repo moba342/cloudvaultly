@@ -1,3 +1,4 @@
+import processorApproval from "../../data/internal/chainerpay-approvals.json";
 import { createHmac, randomBytes } from "node:crypto";
 import { products } from "../catalog";
 import { getAvailability, canOrderQuantity } from "../availability";
@@ -29,6 +30,9 @@ export function eligibility(line: Line, now = Date.now()) {
   return {
     allowed:
       isAuthorized(evidence, now) &&
+      (process.env.CHAINERPAY_ENABLED !== "true" ||
+        process.env.CHAINERPAY_MODE !== "live" ||
+        processorApproved(line, now)) &&
       canOrderQuantity(availability, line.quantity) &&
       Number.isSafeInteger(variation?.priceCents) &&
       variation!.priceCents! > 0,
@@ -218,4 +222,19 @@ export function inventoryFor(
         schemaAvailability: "https://schema.org/OutOfStock",
       }
     : { ...availability, quantity };
+}
+
+export function processorApproved(line: Line, now = Date.now()) {
+  const records: Record<
+    string,
+    { evidenceReference: string; expiresAt?: string }
+  > = processorApproval.variations;
+  const record = records[`${line.slug}:${line.variation}`];
+  return Boolean(
+    processorApproval.approvalReference &&
+    processorApproval.approvalReference ===
+      process.env.CHAINERPAY_LIVE_APPROVAL_REFERENCE &&
+    record?.evidenceReference?.trim() &&
+    (!record.expiresAt || Date.parse(record.expiresAt) > now),
+  );
 }

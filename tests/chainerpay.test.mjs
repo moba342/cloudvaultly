@@ -288,7 +288,7 @@ test("pending, underpaid and expired events never confirm; late settlement check
     );
   assert.equal(
     (await f.repository.read()).state.orders[0].paymentStatus,
-    "unpaid",
+    "failed",
   );
   await assert.rejects(
     () =>
@@ -371,4 +371,238 @@ test("server client uses official signed transport and redacts provider failures
         : (process.env[n] = previous[i]),
     );
   }
+});
+
+test("provider simulation references are accepted only for verified test-mode simulated payments", async () => {
+  const f = await ready();
+  const data = paid(f.order);
+  data.payment.tx_hash = "test_" + "a".repeat(56);
+  data.payment.simulated = true;
+  const confirmed = await pay.reconcileChainerPayment(
+    f.repository,
+    data,
+    "whd_simulated",
+    () => 2,
+    now,
+  );
+  assert.equal(confirmed.paymentStatus, "paid");
+  assert.equal(confirmed.chainerPayment.reference, data.payment.tx_hash);
+  const g = await ready();
+  await assert.rejects(() =>
+    pay.reconcileChainerPayment(
+      g.repository,
+      { ...paid(g.order), payment: { ...data.payment, simulated: false } },
+      "whd_false",
+      () => 2,
+      now,
+    ),
+  );
+});
+test("verified unpaid expiry releases stock; expiry with an observed transfer retains it for reconciliation", async () => {
+  for (const observed of [false, true]) {
+    const f = await ready();
+    const result = await pay.reconcileChainerPayment(
+      f.repository,
+      {
+        ...invoice(f.order),
+        status: "expired",
+        payment: observed ? paid(f.order).payment : null,
+      },
+      "whd_expired",
+      () => 2,
+      now,
+    );
+    assert.equal(result.paymentStatus, "failed");
+    assert.equal(!!result.chainerPayment.reservationReleasedAt, !observed);
+    assert.equal(core.holdsReservation(result, now + 86400000), observed);
+    assert.equal(
+      core.publicOrder(result, now + 86400000).status,
+      observed ? "pending-payment" : "expired",
+    );
+  }
+});
+test("missed callbacks reconcile through throttled server lookup with concurrent workers", async () => {
+  const f = await ready();
+  let requests = 0;
+  const get = async () => {
+    requests++;
+    return { ...invoice(f.order), status: "confirming" };
+  };
+  await Promise.all([
+    pay.syncChainerPayment(f.repository, f.order.id, () => 2, get, now),
+    pay.syncChainerPayment(f.repository, f.order.id, () => 2, get, now),
+  ]);
+  assert.equal(requests, 1);
+  await pay.syncChainerPayment(
+    f.repository,
+    f.order.id,
+    () => 2,
+    get,
+    now + 1000,
+  );
+  assert.equal(requests, 1);
+  await pay.syncChainerPayment(
+    f.repository,
+    f.order.id,
+    () => 2,
+    async () => paid(f.order),
+    now + 16000,
+  );
+  assert.equal(
+    (await f.repository.read()).state.orders[0].paymentStatus,
+    "paid",
+  );
+});
+test("operator recovery attaches only an independently fetched matching invoice without another POST", async () => {
+  const f = await fixture();
+  await assert.rejects(() =>
+    pay.startChainerPayment(
+      f.repository,
+      f.order.id,
+      () => true,
+      async () => {
+        throw Error("lost response");
+      },
+      now,
+    ),
+  );
+  await assert.rejects(() =>
+    pay.attachChainerInvoice(
+      f.repository,
+      f.order.id,
+      { ...invoice(f.order), amount: "1.00" },
+      now,
+    ),
+  );
+  await pay.attachChainerInvoice(
+    f.repository,
+    f.order.id,
+    invoice(f.order),
+    now,
+  );
+  await pay.reconcileChainerPayment(
+    f.repository,
+    paid(f.order),
+    "operator-lookup",
+    () => 2,
+    now,
+  );
+  assert.equal(
+    (await f.repository.read()).state.orders[0].paymentStatus,
+    "paid",
+  );
+});
+test("unavailable plan invoices are saved as failed and never expose a payable invoice", async () => {
+  const f = await fixture();
+  const result = await pay.startChainerPayment(
+    f.repository,
+    f.order.id,
+    () => true,
+    async () => ({
+      ...invoice(f.order),
+      status: "unavailable",
+      payment_options: [],
+    }),
+    now,
+  );
+  assert.equal(result.paymentStatus, "failed");
+  assert.equal(result.chainerPayment.providerStatus, "unavailable");
+  assert.equal(core.holdsReservation(result, now), false);
+});
+
+test("live configuration requires distinct live keys, activation approval, store identity and production namespace", () => {
+  const keys = [
+    "CHAINERPAY_ENABLED",
+    "CHAINERPAY_MODE",
+    "CHAINERPAY_TEST_PUBLIC_KEY",
+    "CHAINERPAY_TEST_SECRET_KEY",
+    "CHAINERPAY_LIVE_PUBLIC_KEY",
+    "CHAINERPAY_LIVE_SECRET_KEY",
+    "CHAINERPAY_LIVE_ENABLED",
+    "CHAINERPAY_LIVE_APPROVAL_REFERENCE",
+    "CHAINERPAY_MERCHANT_STORE_ID",
+    "CHAINERPAY_SITE_ORIGIN",
+    "ORDER_STORE_NAMESPACE",
+  ];
+  const old = keys.map((k) => process.env[k]);
+  try {
+    Object.assign(process.env, {
+      CHAINERPAY_ENABLED: "true",
+      CHAINERPAY_MODE: "live",
+      CHAINERPAY_LIVE_PUBLIC_KEY: "pk_fixture",
+      CHAINERPAY_LIVE_SECRET_KEY: "sk_fixture",
+      CHAINERPAY_LIVE_ENABLED: "true",
+      CHAINERPAY_LIVE_APPROVAL_REFERENCE: "fixture-approval-only",
+      CHAINERPAY_MERCHANT_STORE_ID: "1",
+      CHAINERPAY_SITE_ORIGIN: "https://cloudvaultly.com",
+      ORDER_STORE_NAMESPACE: "production",
+    });
+    assert.equal(pay.chainerConfig().mode, "live");
+    for (const [key, value] of [
+      ["CHAINERPAY_LIVE_ENABLED", "false"],
+      ["CHAINERPAY_LIVE_APPROVAL_REFERENCE", ""],
+      ["CHAINERPAY_LIVE_PUBLIC_KEY", "pk_test_fixture"],
+      ["CHAINERPAY_LIVE_SECRET_KEY", "sk_test_fixture"],
+      ["CHAINERPAY_MERCHANT_STORE_ID", "0"],
+      ["ORDER_STORE_NAMESPACE", "sandbox/chainerpay"],
+      ["CHAINERPAY_SITE_ORIGIN", "https://preview.example.com"],
+    ]) {
+      const saved = process.env[key];
+      process.env[key] = value;
+      assert.equal(pay.chainerReady(), false);
+      process.env[key] = saved;
+    }
+  } finally {
+    keys.forEach((k, i) =>
+      old[i] === undefined ? delete process.env[k] : (process.env[k] = old[i]),
+    );
+  }
+});
+test("verified mainnet records require real transaction references and enqueue one real notification", async () => {
+  const f = await ready();
+  let { state, version } = await f.repository.read();
+  const order = state.orders[0];
+  order.paymentIntent = "chainerpay-live";
+  order.chainerPayment.mode = "live";
+  await f.repository.write(state, version);
+  const live = { ...paid(f.order), mode: "mainnet", livemode: true };
+  for (const change of [
+    { mode: "test", livemode: false },
+    { payment: { ...live.payment, simulated: true } },
+    {
+      payment: {
+        ...live.payment,
+        tx_hash: "test_" + "a".repeat(56),
+        simulated: true,
+      },
+    },
+  ])
+    await assert.rejects(() =>
+      pay.reconcileChainerPayment(
+        f.repository,
+        { ...live, ...change },
+        "whd_live_fixture",
+        () => 2,
+        now,
+      ),
+    );
+  const result = await pay.reconcileChainerPayment(
+    f.repository,
+    live,
+    "whd_live_fixture",
+    () => 2,
+    now,
+  );
+  assert.equal(result.paymentStatus, "paid");
+  assert.equal(result.paidNotification.amount, "15.0041");
+  await pay.reconcileChainerPayment(
+    f.repository,
+    live,
+    "whd_live_fixture",
+    () => 2,
+    now + 1000,
+  );
+  const saved = (await f.repository.read()).state.orders[0];
+  assert.equal(saved.paidNotification.nextAttemptAt, now);
+  assert.equal(saved.stockCommittedAt, result.stockCommittedAt);
 });

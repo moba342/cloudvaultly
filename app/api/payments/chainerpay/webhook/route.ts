@@ -12,7 +12,7 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 export async function POST(request: Request) {
   try {
-    const { secret } = chainerConfig();
+    const { secret, mode } = chainerConfig();
     const reader = request.body?.getReader();
     if (!reader) throw new OrderError(400, "Missing event.");
     let size = 0;
@@ -44,31 +44,38 @@ export async function POST(request: Request) {
       throw new OrderError(400, "Invalid event.");
     }
     if (
-      event.livemode !== false ||
+      !event ||
+      typeof event !== "object" ||
+      event.livemode !== (mode === "live") ||
       !/^whd_[a-zA-Z0-9]+$/.test(event.id || "") ||
       event.id !== request.headers.get("x-webhook-id") ||
       event.type !== request.headers.get("x-webhook-event")
     )
-      throw new OrderError(400, "Invalid test event.");
-    if (event.type !== "invoice.paid")
-      return Response.json({ received: true }, { headers: responseHeaders });
+      throw new OrderError(400, "Invalid payment event.");
     if (
-      !/^inv_[a-zA-Z0-9]+$/.test(event.data?.id || "") ||
-      !/^CV-[A-F0-9]{24}$/.test(event.data?.order_id || "")
+      ![
+        "invoice.paid",
+        "invoice.underpaid",
+        "invoice.expired",
+        "merchant.plan_inactive",
+      ].includes(event.type)
+    )
+      return Response.json({ received: true }, { headers: responseHeaders });
+    const data =
+      event.type === "merchant.plan_inactive"
+        ? event.data?.invoice
+        : event.data;
+    if (
+      !/^inv_[a-zA-Z0-9]+$/.test(data?.id || "") ||
+      !/^CV-[A-F0-9]{24}$/.test(data?.order_id || "")
     )
       throw new OrderError(400, "Invalid invoice reference.");
     const { state } = await repository.read();
-    const order = state.orders.find((o) => o.id === event.data.order_id);
-    if (
-      !order?.chainerPayment ||
-      order.chainerPayment.invoiceId !== event.data.id
-    )
+    const order = state.orders.find((o) => o.id === data.order_id);
+    if (!order?.chainerPayment || order.chainerPayment.invoiceId !== data.id)
       throw new OrderError(409, "Invoice is not yet reconciled; retry event.");
-    const invoice = await chainerRequest(`/api/v1/invoices/${event.data.id}`);
-    if (
-      invoice.order_id !== event.data.order_id ||
-      invoice.id !== event.data.id
-    )
+    const invoice = await chainerRequest(`/api/v1/invoices/${data.id}`);
+    if (invoice.order_id !== data.order_id || invoice.id !== data.id)
       throw new OrderError(409, "Retrieved invoice does not match event.");
     await reconcileChainerPayment(
       repository,

@@ -666,6 +666,10 @@
     {
       "path": "/api/internal/notifications/telegram/",
       "schedule": "0 0 * * *"
+    },
+    {
+      "path": "/api/internal/payments/chainerpay/",
+      "schedule": "30 0 * * *"
     }
   ]
 }

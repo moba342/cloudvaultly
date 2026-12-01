@@ -122,9 +122,76 @@ test("test checkout button uses the owned order endpoint and only redirects to o
   await page.goto(`/orders/?order=${id}`);
   await page
     .getByRole("button", {
-      name: "Continue to ChainerPay test checkout",
+      name: "Proceed to Payment — ChainerPay test checkout",
       exact: true,
     })
     .click();
   await expect(page).toHaveURL("https://chainerpay.com/pay/inv_fixture");
+});
+test("underpaid gateway state disables payment retries and shows reconciliation guidance", async ({
+  page,
+}) => {
+  const order = {
+    ...receipt(),
+    chainerPayment: {
+      mode: "test",
+      creation: "ready",
+      providerStatus: "underpaid",
+      invoiceId: "inv_fixture",
+    },
+  };
+  await page.route("**/api/orders/", (r) =>
+    r.fulfill({ json: { orders: [order] } }),
+  );
+  await page.route(`**/api/orders/${id}/`, (r) =>
+    r.fulfill({ json: { order } }),
+  );
+  await page.goto(`/orders/?order=${id}`);
+  await expect(
+    page.getByRole("button", {
+      name: "Proceed to Payment — ChainerPay test checkout",
+      exact: true,
+    }),
+  ).toBeDisabled();
+  await expect(
+    page.getByText(/Payment is short of the invoice amount/),
+  ).toBeVisible();
+  await expect(page.locator("[data-payment-status]")).toHaveAttribute(
+    "data-payment-status",
+    "unpaid",
+  );
+});
+test("live receipt presentation never labels a server-verified mainnet order as a test or merchant manual payment", async ({
+  page,
+}) => {
+  const order = {
+    ...receipt(true),
+    paymentIntent: "chainerpay-live",
+    chainerPayment: {
+      mode: "live",
+      creation: "ready",
+      providerStatus: "paid",
+      invoiceId: "inv_fixture",
+      reference: "0x" + "b".repeat(64),
+    },
+  };
+  await page.route("**/api/orders/", (r) =>
+    r.fulfill({ json: { orders: [order] } }),
+  );
+  await page.route(`**/api/orders/${id}/`, (r) =>
+    r.fulfill({ json: { order } }),
+  );
+  await page.goto(`/orders/?order=${id}`);
+  await expect(
+    page.getByRole("heading", { name: "Order confirmed", exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByText("Payment verified by ChainerPay", { exact: true }).first(),
+  ).toBeVisible();
+  await expect(
+    page.getByText("Transaction reference", { exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByText("Test order confirmed", { exact: true }),
+  ).toHaveCount(0);
 });

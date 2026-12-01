@@ -19,3 +19,6 @@ playwright-report/**
 .env*
 !.env.example
 *.tsbuildinfo
+
+.DS_Store
+**/.DS_Store

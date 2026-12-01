@@ -12,7 +12,8 @@
     "test:browser": "playwright test",
     "check:format": "prettier --check app components lib tests next.config.ts playwright.config.ts styles",
     "test:seo": "node scripts/audit-seo.mjs",
-    "test:urls": "node scripts/audit-primary-urls.mjs"
+    "test:urls": "node scripts/audit-primary-urls.mjs",
+    "test:payments:chainerpay": "node scripts/test-chainerpay-sandbox.mjs"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",

@@ -35,6 +35,8 @@ export async function POST(
       undefined,
       Date.now(),
       config.origin,
+      config.mode,
+      config.merchantStoreId,
     );
     return Response.json(
       { order: publicOrder(result) },

@@ -17,11 +17,12 @@ export async function deliverPaidNotifications(
   clock = Date.now,
 ) {
   const { token, chatId } = settings;
-  // Positive numeric IDs designate private user chats, never groups/channels/usernames.
+  // The owner may explicitly choose a private chat, group, or public channel.
   if (
     !token ||
+    !chatId ||
     !/^\d+:[A-Za-z0-9_-]+$/.test(token) ||
-    !/^[1-9]\d*$/.test(chatId || "")
+    !/^(?:-?[1-9]\d*|@[A-Za-z][A-Za-z0-9_]{4,31})$/.test(chatId || "")
   )
     return { configured: false, delivered: 0, deferred: 0 };
   let delivered = 0,
@@ -78,12 +79,20 @@ export async function deliverPaidNotifications(
         },
       );
       const body = await response.json();
+      const chat = body.result?.chat;
+      const destinationMatches = chatId.startsWith("@")
+        ? ["channel", "supergroup"].includes(chat?.type) &&
+          typeof chat?.username === "string" &&
+          chat.username.toLowerCase() === chatId.slice(1).toLowerCase()
+        : String(chat?.id) === chatId &&
+          (chatId.startsWith("-")
+            ? ["group", "supergroup", "channel"].includes(chat?.type)
+            : chat?.type === "private");
       success =
         response.ok &&
         body.ok === true &&
         Number.isSafeInteger(body.result?.message_id) &&
-        body.result?.chat?.type === "private" &&
-        String(body.result.chat.id) === chatId;
+        destinationMatches;
       if (
         Number.isSafeInteger(body.parameters?.retry_after) &&
         body.parameters.retry_after > 0

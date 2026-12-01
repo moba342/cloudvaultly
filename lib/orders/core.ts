@@ -28,7 +28,7 @@ export type Order = {
   expiresAt: string;
   status: "pending-payment" | "confirmed" | "cancelled";
   paymentStatus: "unpaid" | "paid" | "failed" | "refunded";
-  paymentIntent?: "chainerpay-test";
+  paymentIntent?: "chainerpay-test" | "chainerpay-live";
   chainerPayment?: {
     mode: "test" | "live";
     network: "bep20_usdt" | "trc20_usdt";
@@ -45,6 +45,9 @@ export type Order = {
     reference?: string;
     receivedAmount?: string;
     eventId?: string;
+    checkedAt?: number;
+    syncLeaseUntil?: number;
+    reservationReleasedAt?: string;
   };
   payment?: SandboxPayment;
   manualPayment?: DirectQuote;
@@ -213,7 +216,7 @@ export async function placeOrder(options: {
   rateKey: string;
   now?: number;
   paymentQuote?: (totalCents: number) => DirectQuote | null;
-  paymentIntent?: "chainerpay-test";
+  paymentIntent?: "chainerpay-test" | "chainerpay-live";
 }) {
   const now = options.now ?? Date.now();
   if (!/^[0-9a-f-]{36}$/i.test(options.key))
@@ -415,10 +418,7 @@ export function holdsReservation(order: Order, now = Date.now()) {
   )
     return false;
   // Keep active or ambiguous gateway reservations until verified terminal reconciliation.
-  if (order.chainerPayment)
-    return !["expired", "unavailable"].includes(
-      order.chainerPayment.providerStatus || "",
-    );
+  if (order.chainerPayment) return !order.chainerPayment.reservationReleasedAt;
   if (order.payment) return true;
   return Date.parse(order.expiresAt) > now;
 }

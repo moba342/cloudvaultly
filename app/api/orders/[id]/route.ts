@@ -1,3 +1,5 @@
+import { chainerReady, syncChainerPayment } from "@/lib/payments/chainerpay";
+import { getAvailability } from "@/lib/availability";
 import { publicOrder, OrderError } from "@/lib/orders/core";
 import { repository } from "@/lib/orders/repository";
 import {
@@ -20,9 +22,17 @@ export async function GET(
     )
       throw new OrderError(404, "Order not found or access denied.");
     const { state } = await repository.read();
-    const order = state.orders.find((o) => o.id === id);
+    let order = state.orders.find((o) => o.id === id);
     if (!order || !ownsOrder(request, id, order.accessHash))
       throw new OrderError(404, "Order not found or access denied.");
+    if (order.chainerPayment && chainerReady()) {
+      const updated = await syncChainerPayment(
+        repository,
+        id,
+        (line) => getAvailability(line.slug, line.variation).quantity,
+      );
+      if (updated) order = updated;
+    }
     return Response.json(
       { order: publicOrder(order) },
       { headers: responseHeaders },

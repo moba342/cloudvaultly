@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "approvalReference": null,
+  "description": "No verified ChainerPay merchant/category approvals supplied. Populate only from genuine processor approval, without changing catalog data or provider permissions.",
+  "variations": {}
+}

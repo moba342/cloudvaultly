@@ -63,6 +63,8 @@ export function Checkout() {
   const ordering = useOrdering(
     lines.map((line) => `${line.slug}:${line.variation}`).join(","),
   );
+  const gatewayMode = ordering.paymentMode.startsWith("chainerpay-");
+  const gatewayTest = ordering.paymentMode === "chainerpay-test";
   const [paymentNetwork, setPaymentNetwork] = useState(
     configuredWallets()[0]?.id || "",
   );
@@ -537,19 +539,33 @@ export function Checkout() {
                 <div>
                   <h2 id="checkout-payment-title">Payment method</h2>
                   <p>
-                    {ordering.paymentMode === "chainerpay-test"
-                      ? "ChainerPay test checkout — no real funds."
+                    {gatewayMode
+                      ? gatewayTest
+                        ? "ChainerPay test checkout — no real funds."
+                        : "Secure ChainerPay hosted checkout."
                       : "Direct USDT wallet transfer."}
                   </p>
                 </div>
                 <span>02</span>
               </div>
-              {ordering.paymentMode === "chainerpay-test" ? (
-                <p>
-                  USDT · BNB Smart Chain (BEP-20). After saving your test order,
-                  continue to ChainerPay. Test confirmation does not authorize
-                  delivery.
-                </p>
+              {gatewayMode ? (
+                <div>
+                  <label>
+                    <input
+                      type="radio"
+                      name="gateway-method"
+                      value="chainerpay-bep20"
+                      checked
+                      readOnly
+                    />{" "}
+                    ChainerPay · USDT BEP-20 {gatewayTest ? "(Test mode)" : ""}
+                  </label>
+                  <p>
+                    USDT · BNB Smart Chain (BEP-20). After saving your test
+                    order, continue to ChainerPay. Test confirmation does not
+                    authorize delivery.
+                  </p>
+                </div>
               ) : (
                 <PaymentMethod
                   selected={paymentNetwork}

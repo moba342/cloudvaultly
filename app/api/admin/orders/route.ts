@@ -51,10 +51,7 @@ export async function POST(request: Request) {
       if (
         order.stockCommittedAt ||
         Boolean(
-          order.chainerPayment &&
-          !["expired", "unavailable"].includes(
-            order.chainerPayment.providerStatus || "",
-          ),
+          order.chainerPayment && !order.chainerPayment.reservationReleasedAt,
         ) ||
         !["unpaid", "failed"].includes(order.paymentStatus) ||
         (order.payment &&

@@ -19,7 +19,7 @@ export async function POST(request: Request) {
   try {
     const input = await readBody(request);
     const gateway = chainerRequested();
-    if (gateway) chainerConfig();
+    const gatewayConfig = gateway ? chainerConfig() : undefined;
     const key = request.headers.get("idempotency-key") || "";
     const code = accessCode(key);
     const network =
@@ -38,7 +38,12 @@ export async function POST(request: Request) {
       eligibility,
       rateKey: rateKey(request),
       ...(gateway
-        ? { paymentIntent: "chainerpay-test" as const }
+        ? {
+            paymentIntent:
+              gatewayConfig?.mode === "live"
+                ? ("chainerpay-live" as const)
+                : ("chainerpay-test" as const),
+          }
         : {
             paymentQuote: (total: number) => directQuote(total, network || ""),
           }),

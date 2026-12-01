@@ -24,8 +24,15 @@ export function OrderReceipt({
   useEffect(() => setCurrent(order), [order]);
   useEffect(() => title.current?.focus({ preventScroll: true }), [order.id]);
   const quote = current.manualPayment;
+  const chainerGateway =
+    current.paymentIntent === "chainerpay-test" ||
+    current.paymentIntent === "chainerpay-live";
   const chainerTest = current.paymentIntent === "chainerpay-test";
   const historicalSandbox = current.payment?.mode === "sandbox" || chainerTest;
+  const gatewayStatus = current.chainerPayment?.providerStatus;
+  const gatewayPayable = !["expired", "unavailable", "underpaid"].includes(
+    gatewayStatus || "",
+  );
   const confirmed =
     current.status === "confirmed" && current.paymentStatus === "paid";
   async function payWithChainer() {
@@ -82,6 +89,24 @@ export function OrderReceipt({
       setBusy(false);
     }
   }
+  useEffect(() => {
+    if (
+      !chainerGateway ||
+      current.status !== "pending-payment" ||
+      current.paymentStatus === "paid"
+    )
+      return;
+    const update = () => {
+      if (document.visibilityState === "visible") void refresh();
+    };
+    const timer = window.setInterval(update, 15000);
+    window.addEventListener("focus", update);
+    return () => {
+      window.clearInterval(timer);
+      window.removeEventListener("focus", update);
+    };
+    // The order ID is stable for this polling lifecycle; verified state comes from the server.
+  }, [current.id, current.status, current.paymentStatus, chainerGateway]);
   return (
     <section
       className={`${styles.panel} ${styles.confirmation}`}
@@ -110,7 +135,9 @@ export function OrderReceipt({
             ? chainerTest
               ? "ChainerPay verified this test payment. No real funds were received; do not fulfill this test order."
               : "This is a historical sandbox record, not a live payment."
-            : "The merchant has recorded payment verification for this order."
+            : chainerGateway
+              ? "ChainerPay has verified full payment for this order."
+              : "The merchant has recorded payment verification for this order."
           : "Your order was saved. Payment is pending verification."}
       </p>
       <dl className={styles.statusRows}>
@@ -138,7 +165,9 @@ export function OrderReceipt({
                 ? chainerTest
                   ? "ChainerPay test payment verified"
                   : "Historical sandbox payment"
-                : "Payment verified by merchant"
+                : chainerGateway
+                  ? "Payment verified by ChainerPay"
+                  : "Payment verified by merchant"
               : current.paymentStatus === "failed"
                 ? "Failed"
                 : current.paymentStatus === "refunded"
@@ -146,6 +175,18 @@ export function OrderReceipt({
                   : "Unpaid"}
           </dd>
         </div>
+        {current.chainerPayment?.providerStatus && (
+          <div>
+            <dt>Gateway status</dt>
+            <dd>{current.chainerPayment.providerStatus}</dd>
+          </div>
+        )}
+        {current.chainerPayment?.reference && (
+          <div>
+            <dt>Transaction reference</dt>
+            <dd>{current.chainerPayment.reference}</dd>
+          </div>
+        )}
         <div>
           <dt>Catalog subtotal</dt>
           <dd>{formatUSD(current.subtotalCents)} USD</dd>
@@ -164,22 +205,36 @@ export function OrderReceipt({
           </li>
         ))}
       </ul>
-      {chainerTest && current.status === "pending-payment" ? (
-        <section className={styles.draft} aria-label="ChainerPay test checkout">
+      {chainerGateway && current.status === "pending-payment" ? (
+        <section
+          className={styles.draft}
+          aria-label={
+            chainerTest ? "ChainerPay test checkout" : "ChainerPay checkout"
+          }
+        >
           <div>
-            <h3>USDT BEP-20 · Test mode</h3>
+            <h3>USDT BEP-20 {chainerTest ? "· Test mode" : ""}</h3>
             <p>
-              No real funds. ChainerPay confirms the test payment server-side;
-              returning here does not confirm payment.
+              {chainerTest
+                ? "No real funds. ChainerPay confirms the test payment server-side; returning here does not confirm payment."
+                : "Continue to secure hosted checkout. Returning here does not confirm payment; verification happens on the server."}
             </p>
             <button
               type="button"
               className="btn primary"
-              disabled={busy}
+              disabled={busy || !gatewayPayable}
               onClick={payWithChainer}
             >
-              Continue to ChainerPay test checkout
+              Proceed to Payment — ChainerPay{" "}
+              {chainerTest ? "test checkout" : "checkout"}
             </button>
+            {!gatewayPayable && (
+              <p role="status">
+                {gatewayStatus === "underpaid"
+                  ? "Payment is short of the invoice amount. Contact support for reconciliation; no order has been confirmed."
+                  : "This payment invoice is unavailable or expired. Do not send funds or reuse its payment instructions."}
+              </p>
+            )}
           </div>
         </section>
       ) : quote && current.status === "pending-payment" ? (

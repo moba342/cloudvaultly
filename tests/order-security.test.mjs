@@ -15,6 +15,10 @@ let source = stripTypeScriptTypes(
   { mode: "transform" },
 );
 source = source
+  .replace(
+    'import processorApproval from "../../data/internal/chainerpay-approvals.json";',
+    "const processorApproval = { approvalReference: null, variations: {} };",
+  )
   .replace('import { products } from "../catalog";', "const products = [];")
   .replace(
     'import { getAvailability, canOrderQuantity } from "../availability";',
@@ -143,4 +147,29 @@ test("Next loopback normalization preserves real same-origin checkout without ac
     () => readBody(request("http://localhost:4180", "attacker.invalid:4180")),
     /Submit this form/,
   );
+});
+
+test("live gateway cannot accept variations without processor approval records", async () => {
+  const previous = {
+    enabled: process.env.CHAINERPAY_ENABLED,
+    mode: process.env.CHAINERPAY_MODE,
+  };
+  try {
+    process.env.CHAINERPAY_ENABLED = "true";
+    process.env.CHAINERPAY_MODE = "live";
+    const { processorApproved } = await import(url(source));
+    assert.equal(
+      processorApproved({
+        slug: "aws-vcpu-accounts",
+        variation: "fixture",
+        quantity: 1,
+      }),
+      false,
+    );
+  } finally {
+    if (previous.enabled === undefined) delete process.env.CHAINERPAY_ENABLED;
+    else process.env.CHAINERPAY_ENABLED = previous.enabled;
+    if (previous.mode === undefined) delete process.env.CHAINERPAY_MODE;
+    else process.env.CHAINERPAY_MODE = previous.mode;
+  }
 });
