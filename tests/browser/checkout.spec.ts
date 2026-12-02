@@ -29,6 +29,33 @@ for (const width of [1440, 1024, 820, 768, 390, 320])
     await seed(page);
     await expect(page.locator("h1")).toHaveText("Checkout");
     await expect(page.getByTestId("checkout-subtotal")).toHaveText("$220");
+    // The supplied checkout stylesheet must preserve CloudVaultly branding and
+    // show the whole receiving address without an oversized textarea or clipping.
+    const wallet = page.getByRole("textbox", {
+      name: "USDT BEP20 receiving address",
+      exact: true,
+    });
+    await expect(wallet).toHaveValue(
+      "0x3bdb1efb243d1afcdf9780a84b5326e65dacf6c6",
+    );
+    const appearance = await wallet.evaluate((element) => {
+      const style = getComputedStyle(document.documentElement);
+      return {
+        accent: style.getPropertyValue("--accent").trim(),
+        bg: getComputedStyle(document.body).backgroundColor,
+        font: getComputedStyle(document.body).fontFamily,
+        height: element.getBoundingClientRect().height,
+        fits: element.scrollHeight <= element.clientHeight + 2,
+        rows: element instanceof HTMLTextAreaElement ? element.rows : null,
+      };
+    });
+    expect(appearance.accent).toBe("#ff7e00");
+    expect(appearance.bg).toBe("rgb(0, 0, 0)");
+    expect(appearance.font).toContain("Outfit");
+    expect(appearance.rows).toBe(1);
+    expect(appearance.height).toBeGreaterThanOrEqual(48);
+    expect(appearance.height).toBeLessThanOrEqual(100);
+    expect(appearance.fits).toBe(true);
     await page
       .getByRole("button", {
         name: "Increase AWS vCPU Accounts checkout quantity",

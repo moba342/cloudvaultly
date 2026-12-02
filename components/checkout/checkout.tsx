@@ -550,7 +550,7 @@ export function Checkout() {
               </div>
               {gatewayMode ? (
                 <div>
-                  <label>
+                  <label className="checkout-payment-option">
                     <input
                       type="radio"
                       name="gateway-method"
@@ -568,6 +568,7 @@ export function Checkout() {
                 </div>
               ) : (
                 <PaymentMethod
+                  compact
                   selected={paymentNetwork}
                   onSelect={setPaymentNetwork}
                 />

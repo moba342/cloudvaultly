@@ -3,7 +3,9 @@ import { configuredWallets } from "@/lib/direct-payments.mjs";
 export function PaymentMethod({
   selected,
   onSelect,
+  compact = false,
 }: {
+  compact?: boolean;
   selected?: string;
   onSelect?: (network: string) => void;
 }) {
@@ -45,14 +47,27 @@ export function PaymentMethod({
             <label htmlFor={`wallet-${wallet.id}`}>
               USDT receiving address — {wallet.name}
             </label>
-            <input
-              id={`wallet-${wallet.id}`}
-              aria-label={`USDT ${wallet.id.toUpperCase()} receiving address`}
-              value={wallet.address}
-              readOnly
-              autoComplete="off"
-              spellCheck={false}
-            />
+            {compact ? (
+              <textarea
+                id={`wallet-${wallet.id}`}
+                className="checkout-wallet-address"
+                aria-label={`USDT ${wallet.id.toUpperCase()} receiving address`}
+                value={wallet.address}
+                readOnly
+                rows={1}
+                autoComplete="off"
+                spellCheck={false}
+              />
+            ) : (
+              <input
+                id={`wallet-${wallet.id}`}
+                aria-label={`USDT ${wallet.id.toUpperCase()} receiving address`}
+                value={wallet.address}
+                readOnly
+                autoComplete="off"
+                spellCheck={false}
+              />
+            )}
             <p>Send USDT on {wallet.name} only.</p>
           </div>
         ))}

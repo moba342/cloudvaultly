@@ -595,3 +595,165 @@
     transition: none !important;
   }
 }
+
+/* Supplied checkout/invoice/seller hierarchy, adapted to existing CloudVaultly
+   tokens. Scope every override to checkout so private order pages stay unchanged. */
+.page .heading h1 {
+  font-size: clamp(34px, 4vw, 48px);
+}
+.page .steps {
+  gap: 28px;
+  flex-wrap: wrap;
+}
+.page .steps li > span {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+}
+.page .layout {
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 26px;
+}
+.page .form {
+  gap: 20px;
+}
+.page .panel {
+  border-radius: 8px;
+}
+.page .sectionTitle {
+  align-items: flex-start;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+}
+.page .sectionTitle > svg {
+  width: 42px;
+  height: 42px;
+  padding: 10px;
+  border: 1px solid #ff7e0050;
+  border-radius: 10px;
+  background: #ff7e000a;
+}
+.page .sectionTitle h2,
+.page .summary h2 {
+  font-size: 21px;
+}
+.page .fields {
+  gap: 18px;
+}
+.page input,
+.page textarea {
+  border-radius: 8px;
+}
+.page .summary {
+  border-radius: 14px;
+}
+.page .line {
+  padding: 18px 0;
+}
+.page .productRow > img {
+  width: 66px;
+}
+@media (max-width: 1024px) {
+  .page .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .page .heading h1 {
+    font-size: 38px;
+  }
+  .page .steps {
+    gap: 12px;
+  }
+  .page .steps li > span {
+    width: 25px;
+    height: 25px;
+  }
+  .page .layout {
+    gap: 20px;
+  }
+  .page .panel,
+  .page .summary {
+    border-radius: 8px;
+  }
+  .page .sectionTitle h2,
+  .page .summary h2 {
+    font-size: 20px;
+  }
+  .page .productRow > img {
+    width: 48px;
+  }
+}
+
+/* Compact receiving address from the supplied seller checkout layer.
+   Only checkout opts into this markup; cart and private receipts keep their structure. */
+.page :global(.checkout-wallet-address) {
+  display: block;
+  field-sizing: content;
+  height: auto;
+  min-height: 48px;
+  margin: 8px 0 0;
+  font: 12px/1.7 var(--font-mono);
+  color: #d4d4d8;
+  resize: none;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+.page input[type="radio"],
+.page input[type="checkbox"] {
+  width: 18px;
+  min-height: 18px;
+  height: 18px;
+  padding: 0;
+  margin: 0 8px 0 0;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+.page :global(.checkout-payment-option) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 76px;
+  padding: 17px 13px;
+  border: 1px solid #ff7e0050;
+  border-radius: 8px;
+  background: #ff7e000a;
+  color: var(--ink);
+}
+.page .panel {
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+.page .panel:hover {
+  border-color: #ff7e0038;
+  box-shadow: 0 12px 35px #0006;
+}
+.page :global(.checkout-payment-option):focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+@supports not (field-sizing: content) {
+  @media (max-width: 640px) {
+    .page :global(.checkout-wallet-address) {
+      min-height: 68px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page .panel {
+    transition: none;
+  }
+}
+
+/* Keep the supplied compact layout accessible without shrinking touch targets. */
+.page .productRow h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.page .terms,
+.page .actions {
+  padding-inline: 0;
+}
