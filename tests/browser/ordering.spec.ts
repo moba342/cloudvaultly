@@ -30,7 +30,7 @@ async function eligibleFixture(page: import("@playwright/test").Page) {
       json: {
         ready: true,
         eligible: [`${aws.slug}:${variation.id}`],
-        paymentMode: "pending-payment",
+        paymentMode: "chainerpay-live",
       },
     }),
   );

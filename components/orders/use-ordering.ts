@@ -16,6 +16,7 @@ export function useOrdering(watchKey = "") {
     paymentMode: "direct-wallet",
     wallets: [],
   });
+  const [loaded, setLoaded] = useState(false);
   const [revision, setRevision] = useState(0);
   const refresh = useCallback(() => setRevision((value) => value + 1), []);
   useEffect(() => {
@@ -37,7 +38,10 @@ export function useOrdering(watchKey = "") {
           ready: data.ready,
           eligible: data.eligible,
           inventory: data.inventory || {},
-          paymentMode: data.paymentMode,
+          paymentMode:
+            typeof data.paymentMode === "string"
+              ? data.paymentMode
+              : "direct-wallet",
           wallets: Array.isArray(data.wallets) ? data.wallets : [],
         });
       })
@@ -48,6 +52,9 @@ export function useOrdering(watchKey = "") {
             ready: false,
             eligible: [],
           }));
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setLoaded(true);
       });
     return () => controller.abort();
   }, [watchKey, revision]);
@@ -55,5 +62,5 @@ export function useOrdering(watchKey = "") {
     window.addEventListener("focus", refresh);
     return () => window.removeEventListener("focus", refresh);
   }, [refresh]);
-  return { ...options, refresh };
+  return { ...options, refresh, loaded };
 }

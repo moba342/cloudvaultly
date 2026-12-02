@@ -40,10 +40,28 @@ import { useStore } from "@/components/store";
 import { ProviderIcon } from "@/components/shell";
 import { Breadcrumb } from "@/components/commerce";
 import { PaymentMethod } from "@/components/payment-method";
-import { CheckoutDisclosures } from "@/components/checkout-disclosures";
+import { SellerCheckout } from "./seller-checkout";
 import styles from "./checkout.module.css";
 
 export function Checkout() {
+  const ordering = useOrdering();
+  if (!ordering.loaded)
+    return (
+      <div className="wrap page-body">
+        <h1>Checkout</h1>
+        <p role="status">Loading checkout…</p>
+        <noscript>
+          Enable JavaScript to review your cart and prepare a local request.
+        </noscript>
+      </div>
+    );
+  return ordering.paymentMode.startsWith("chainerpay-") ? (
+    <GatewayCheckout />
+  ) : (
+    <SellerCheckout />
+  );
+}
+function GatewayCheckout() {
   const {
     lines: cartLines,
     ready,
@@ -574,9 +592,10 @@ export function Checkout() {
                 />
               )}
             </section>
-            <section className={styles.terms}>
-              <CheckoutDisclosures />
-            </section>
+            <p className={styles.note}>
+              Review the displayed prices and confirm availability, payment
+              instructions, delivery and refund terms before payment.
+            </p>
             {Object.keys(errors).length > 0 && (
               <p role="alert" className={styles.error}>
                 Check the highlighted contact details.

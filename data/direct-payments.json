@@ -14,6 +14,12 @@
     {
       "id": "trc20",
       "name": "TRON (TRC20)",
+      "address": "TG8xgXfm7UFoek1VTFZasvdC4fhus2M89j",
+      "enabled": true
+    },
+    {
+      "id": "erc20",
+      "name": "Ethereum (ERC20)",
       "address": null,
       "enabled": false
     }

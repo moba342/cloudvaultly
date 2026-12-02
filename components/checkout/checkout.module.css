@@ -714,7 +714,7 @@
   align-items: center;
   gap: 10px;
   min-height: 76px;
-  padding: 17px 13px;
+  padding: 17px 40px 17px 13px;
   border: 1px solid #ff7e0050;
   border-radius: 8px;
   background: #ff7e000a;
@@ -756,4 +756,221 @@
 .page .terms,
 .page .actions {
   padding-inline: 0;
+}
+
+/* Seller-request checkout: same palette, real catalog data, no automatic message submission. */
+.requestFlow {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.page .sectionTitle > .requestStep {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin: 0;
+  flex-shrink: 0;
+  border: 1px solid #ff7e0050;
+  border-radius: 8px;
+  color: var(--accent);
+  background: #ff7e000a;
+  font: 11px var(--font-mono);
+}
+.networks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  border: 0;
+  padding: 0;
+  margin: 0 0 20px;
+  min-width: 0;
+}
+.networks legend {
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+.page .networks label {
+  position: relative;
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  min-height: 78px;
+  padding: 17px 40px 17px 13px;
+  margin: 0;
+  border: 1px solid #ffffff24;
+  border-radius: 8px;
+  background: #080809;
+  cursor: pointer;
+}
+.page .networks label[data-selected="true"] {
+  border-color: var(--accent);
+  background: #ff7e000a;
+  box-shadow: inset 2px 0 var(--accent);
+}
+.page .networks input {
+  position: absolute;
+  inset: 18px 12px auto auto;
+  width: 18px;
+  height: 18px;
+  min-height: 18px;
+  padding: 0;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.page .networks label:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.page .networks label[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.page .networks strong {
+  font-size: 13px;
+}
+.page .networks span,
+.page .networks small {
+  color: var(--muted);
+  font-size: 11px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.receivingWallet {
+  padding: 20px;
+  border: 1px solid #ffffff24;
+  border-radius: 8px;
+  background: #080809;
+  min-width: 0;
+}
+.receivingWallet h3 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+.receivingWallet p {
+  color: var(--muted);
+  font-size: 13px;
+}
+.copyWallet {
+  width: 100%;
+  margin-top: 12px;
+}
+.checkAmount {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px;
+  margin: 20px 0;
+  border: 1px solid #ff7e0038;
+  border-radius: 8px;
+  background: #ff7e000a;
+  font-size: 13px;
+}
+.checkAmount strong {
+  color: var(--accent);
+  font-size: 22px;
+  overflow-wrap: anywhere;
+}
+.requestProduct {
+  display: grid;
+  grid-template-columns: 66px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+  min-width: 0;
+}
+.requestProduct img {
+  width: 66px;
+  height: auto;
+  border-radius: 8px;
+}
+.requestProduct > div {
+  min-width: 0;
+}
+.requestProduct a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
+}
+.requestProduct p {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+.requestProduct > strong {
+  font-size: 15px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.requestProduct .quantity {
+  width: max-content;
+}
+.page .requestAgreement {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 24px 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.page .requestAgreement input {
+  margin: 3px 0 0;
+  flex-shrink: 0;
+}
+.page .requestAgreement span {
+  margin: 0;
+  color: var(--ink);
+}
+.prepareRequest {
+  width: 100%;
+}
+.preparedRequest {
+  margin-top: 24px;
+  min-width: 0;
+}
+.preparedRequest textarea {
+  margin: 12px 0;
+  font: 12px/1.7 var(--font-mono);
+  min-height: 250px;
+  overflow-wrap: anywhere;
+}
+.requestActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.requestFlow aside h2 {
+  font-size: 21px;
+  margin: 0;
+}
+@media (max-width: 640px) {
+  .networks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .receivingWallet {
+    padding: 14px;
+  }
+  .requestProduct {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 10px;
+  }
+  .requestProduct img {
+    width: 48px;
+  }
+  .requestProduct > strong {
+    grid-column: 2;
+    text-align: left;
+  }
+  .requestActions > * {
+    width: 100%;
+  }
+  .page .sectionTitle > .requestStep {
+    display: grid;
+  }
 }

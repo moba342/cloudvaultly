@@ -284,26 +284,23 @@ test("mobile search, configurations, comparison, cart, and quote download work",
   await expect(page.locator(".cart-count")).toHaveText("3");
   await page.getByRole("link", { name: "Continue to checkout" }).click();
   await page
-    .getByRole("textbox", { name: "Full name" })
+    .getByRole("textbox", { name: "Your name" })
     .fill("Production Smoke Test");
   await page
     .getByRole("textbox", { name: "Email address" })
     .fill("qa@example.com");
   await page
-    .getByRole("textbox", { name: "Project requirements" })
+    .getByRole("textbox", { name: "Order notes (optional)" })
     .fill(
       "Verify configured service request download without submitting an order.",
     );
-  const downloadPromise = page.waitForEvent("download");
-  await page.getByRole("button", { name: "Download quote request" }).click();
-  const download = await downloadPromise;
-  expect(download.suggestedFilename()).toBe("cloudvaultly-quote-request.txt");
-  const file = await download.path();
-  expect(file).not.toBeNull();
-  if (!file) throw new Error("Quote download file missing");
-  expect(readFileSync(file, "utf8")).toContain(
-    "AWS 64vCPUs accounts / Quantity: 2",
-  );
+  await page.getByRole("checkbox").check();
+  await page
+    .getByRole("button", { name: "Prepare order request", exact: true })
+    .click();
+  await expect(
+    page.getByRole("textbox", { name: "Prepared order request", exact: true }),
+  ).toHaveValue(/AWS 64vCPUs accounts × 2 — \$220/);
   await page.goto("/compare-cloud-service-prices/", {
     waitUntil: "networkidle",
   });
@@ -396,21 +393,22 @@ test("account selection updates prices, cart quantities, and downloaded request"
     .click();
   await expect(page.locator(".summary-price strong")).toHaveText("$220");
   await page.goto("/checkout/");
-  await page.getByRole("textbox", { name: "Full name" }).fill("Account Buyer");
+  await page.getByRole("textbox", { name: "Your name" }).fill("Account Buyer");
   await page
     .getByRole("textbox", { name: "Email address" })
     .fill("buyer@example.com");
   await page
-    .getByRole("textbox", { name: "Project requirements" })
+    .getByRole("textbox", { name: "Order notes (optional)" })
     .fill("Please confirm region and availability for this configuration.");
-  const downloadPromise = page.waitForEvent("download");
-  await page.getByRole("button", { name: "Download quote request" }).click();
-  const download = await downloadPromise;
-  const file = await download.path();
-  expect(file).toBeTruthy();
-  const text = readFileSync(file!, "utf8");
-  expect(text).toContain("Unit: $110 USD / Line: $220 USD");
-  expect(text).toContain("Listed configuration subtotal: $220 USD");
+  await page.getByRole("checkbox").check();
+  await page
+    .getByRole("button", { name: "Prepare order request", exact: true })
+    .click();
+  const text = await page
+    .getByRole("textbox", { name: "Prepared order request", exact: true })
+    .inputValue();
+  expect(text).toContain("AWS 64vCPUs accounts × 2 — $220");
+  expect(text).toContain("Total: $220 USD");
 });
 
 test("new product illustrations load and long account labels fit on mobile", async ({
@@ -438,7 +436,7 @@ test("new product illustrations load and long account labels fit on mobile", asy
   await expect(page.locator(".product-card")).toHaveCount(1);
 });
 
-test("request drafts do not require contact information or manual confirmation", async ({
+test("seller requests require contact details and explicit review without claiming payment", async ({
   page,
 }) => {
   await page.goto("/products/buy-aws-ec2-setup/");
@@ -447,28 +445,33 @@ test("request drafts do not require contact information or manual confirmation",
     .click();
   await page.goto("/checkout/");
   await expect(
-    page.getByRole("textbox", { name: "Full name" }),
-  ).not.toHaveAttribute("required", "");
+    page.getByRole("textbox", { name: "Your name", exact: true }),
+  ).toHaveAttribute("required", "");
   await expect(
-    page.getByRole("textbox", { name: "Email address" }),
-  ).not.toHaveAttribute("required", "");
+    page.getByRole("textbox", { name: "Email address", exact: true }),
+  ).toHaveAttribute("required", "");
   await expect(
-    page.getByRole("textbox", { name: "Project requirements" }),
+    page.getByRole("textbox", { name: "Order notes (optional)", exact: true }),
   ).not.toHaveAttribute("required", "");
-  await expect(page.getByRole("checkbox")).toHaveCount(0);
-  await expect(page.locator("#purchase-terms")).toContainText(
-    "refund eligibility",
-  );
-  const downloadPromise = page.waitForEvent("download");
-  await page.getByRole("button", { name: "Download quote request" }).click();
-  const download = await downloadPromise;
-  const file = await download.path();
-  expect(file).toBeTruthy();
-  const text = readFileSync(file!, "utf8");
-  expect(text).toContain("Name: Not provided");
-  expect(text).toContain("Email: Not provided");
-  expect(text).toContain("Unit: $15 USD / Line: $15 USD");
-  expect(text).toContain("No payment has been collected");
+  await page
+    .getByRole("button", { name: "Prepare order request", exact: true })
+    .click();
+  await expect(
+    page.getByRole("textbox", { name: "Prepared order request", exact: true }),
+  ).toHaveCount(0);
+  await page.getByLabel("Your name", { exact: true }).fill("Guest Buyer");
+  await page
+    .getByLabel("Email address", { exact: true })
+    .fill("buyer@example.com");
+  await page.getByRole("checkbox").check();
+  await page
+    .getByRole("button", { name: "Prepare order request", exact: true })
+    .click();
+  const text = await page
+    .getByRole("textbox", { name: "Prepared order request", exact: true })
+    .inputValue();
+  expect(text).toContain("AWS Free Trial accounts × 1 — $15");
+  expect(text).toContain("This request is not proof of payment.");
 });
 
 test("internal master reconciliation matches every existing owner variation exactly", () => {

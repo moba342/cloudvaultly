@@ -28,7 +28,7 @@ async function eligible(page: Page) {
         eligible: aws.variations.map(
           (variation) => `${aws.slug}:${variation.id}`,
         ),
-        paymentMode: "pending-payment",
+        paymentMode: "chainerpay-live",
       },
     }),
   );
@@ -190,7 +190,7 @@ test("selection refreshes reservation-adjusted stock and prevents ordering a dep
             orderable: remaining > 0,
           },
         },
-        paymentMode: "pending-payment",
+        paymentMode: "chainerpay-live",
       },
     }),
   );
